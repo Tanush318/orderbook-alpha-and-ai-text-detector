@@ -1,0 +1,665 @@
+metric OK (== official metric.py)
+features + augmentation OK
+find_test picks the largest real test file OK
+split + normaliser OK
+-- every input file (MB) --
+        0.0 C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\sample_submission.csv
+        0.1 C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv
+        0.6 C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\train.csv
+        0.8 C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\train_adversarial.csv
+files: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\train.csv C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\train_adversarial.csv | test: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv
+train rows 3,240 (A 1,440, B 1,800)
+ids unique: train True
+test rows 300; columns ['id', 'text']; ids unique True
+
+-- humans / machines per set and domain --
+set         A         B     
+label       0    1    0    1
+domain                      
+abstracts  30  150  150  750
+books      30  150    0    0
+news       30  150    0    0
+poetry     30  150    0    0
+recipes    30  150  150  750
+reddit     30  150    0    0
+reviews    30  150    0    0
+wiki       30  150    0    0
+
+-- generators --
+set             A    B
+model                 
+chatgpt       240  300
+gpt2          240  300
+gpt4          240  300
+human         240  300
+llama-chat    240  300
+mistral-chat  240  300
+
+-- attacks (Set B) --
+label              0    1
+attack                   
+homoglyph         60  300
+synonym           60  300
+upper_lower       60  300
+whitespace        60  300
+zero_width_space  60  300
+
+-- decoding --
+decoding  repetition_penalty
+greedy    no                    3240
+
+-- text length (characters) --
+            count   mean   std    min     5%    50%    95%    max
+set label                                                        
+A   0       240.0  292.0  36.0  237.0  251.0  280.0  361.0  386.0
+    1      1200.0  345.0  23.0  272.0  308.0  345.0  383.0  429.0
+B   0       300.0  300.0  46.0  236.0  244.0  284.0  379.0  438.0
+    1      1500.0  355.0  34.0  280.0  308.0  350.0  418.0  469.0
+
+-- share of non-ASCII characters by attack (mean) --
+attack
+homoglyph           0.1557
+none                0.0000
+synonym             0.0000
+upper_lower         0.0000
+whitespace          0.0000
+zero_width_space    0.1781
+test length: {'count': 300.0, 'mean': 321.0, 'std': 49.0, 'min': 239.0, '5%': 256.0, '50%': 321.0, '95%': 412.0, 'max': 435.0}
+test non-ASCII share: mean 0.068 | texts with any: 0.4
+
+source docs: 240 | texts per source median 6.0 | sources with >1 domain: 0 | humans per source: {1: 180, 6: 60}
+learned 2 look-alike characters, e.g. {'е': 'e', 'а': 'a'}
+normalised in 0s; non-ASCII share after: train 0.0000
+domains: ['abstracts', 'books', 'news', 'poetry', 'recipes', 'reddit', 'reviews', 'wiki']
+generators: ['chatgpt', 'gpt2', 'gpt4', 'llama-chat', 'mistral-chat']
+HOLDOUT domain: news | generator: mistral-chat
+    part  rows  human  machine  setA  setB  sources  domains  generators
+0  train  2155    431     1724   880  1275      176        7           5
+1    val   654    109      545   384   270       64        8           6
+training rows after subsampling: 2,155 (humans 431)
+
+===== text: fit 1s, scored 654 val texts, total 2s =====
+{'name': 'text', 'tpr@5%fpr': 0.7982, 'auroc': 0.96, 'n': 654}
+set  n_machine    tpr  n_human    fpr
+  A        320 0.7500       64 0.0156
+  B        225 0.8667       45 0.0444
+           slice  n_machine    tpr  n_human    fpr
+            seen        316 0.8418       79 0.0253
+     unseen_both         30 0.7000        0    NaN
+   unseen_domain        120 0.6333       30 0.0333
+unseen_generator         79 0.9114        0    NaN
+          attack  n_machine    tpr  n_human    fpr
+       homoglyph         45 0.8667        9 0.0000
+            none        320 0.7500       64 0.0156
+         synonym         45 0.8667        9 0.1111
+     upper_lower         45 0.8667        9 0.0000
+      whitespace         45 0.8667        9 0.0000
+zero_width_space         45 0.8667        9 0.1111
+   domain  n_machine    tpr  n_human    fpr
+abstracts        120 1.0000       24 0.0417
+    books         15 1.0000        3 0.0000
+     news        150 0.6467       30 0.0333
+   poetry         25 0.7600        5 0.0000
+  recipes        150 0.7600       30 0.0333
+   reddit         20 1.0000        4 0.0000
+  reviews         35 0.7429        7 0.0000
+     wiki         30 0.8000        6 0.0000
+       model  n_machine    tpr  n_human    fpr
+     chatgpt        109 0.7706        0    NaN
+        gpt2        109 0.7156        0    NaN
+        gpt4        109 0.8532        0    NaN
+       human          0    NaN      109 0.0275
+  llama-chat        109 0.7982        0    NaN
+mistral-chat        109 0.8532        0    NaN
+
+===== text_norm: fit 1s, scored 654 val texts, total 1s =====
+{'name': 'text_norm', 'tpr@5%fpr': 0.8, 'auroc': 0.9582, 'n': 654}
+set  n_machine    tpr  n_human    fpr
+  A        320 0.7594       64 0.0156
+  B        225 0.8578       45 0.0444
+           slice  n_machine    tpr  n_human    fpr
+            seen        316 0.8354       79 0.0253
+     unseen_both         30 0.7333        0    NaN
+   unseen_domain        120 0.6500       30 0.0333
+unseen_generator         79 0.9114        0    NaN
+          attack  n_machine    tpr  n_human    fpr
+       homoglyph         45 0.8667        9 0.0000
+            none        320 0.7594       64 0.0156
+         synonym         45 0.8667        9 0.1111
+     upper_lower         45 0.8667        9 0.0000
+      whitespace         45 0.8667        9 0.0000
+zero_width_space         45 0.8222        9 0.1111
+   domain  n_machine    tpr  n_human    fpr
+abstracts        120 1.0000       24 0.0417
+    books         15 1.0000        3 0.0000
+     news        150 0.6667       30 0.0333
+   poetry         25 0.7600        5 0.0000
+  recipes        150 0.7467       30 0.0333
+   reddit         20 1.0000        4 0.0000
+  reviews         35 0.7429        7 0.0000
+     wiki         30 0.8000        6 0.0000
+       model  n_machine    tpr  n_human    fpr
+     chatgpt        109 0.7706        0    NaN
+        gpt2        109 0.7156        0    NaN
+        gpt4        109 0.8440        0    NaN
+       human          0    NaN      109 0.0275
+  llama-chat        109 0.8073        0    NaN
+mistral-chat        109 0.8624        0    NaN
+     name  tpr@5%fpr  auroc   n
+     text     0.7982 0.9600 654
+text_norm     0.8000 0.9582 654
+better variant: text_norm
+metric.py not found in the inputs
+model 0.4 MB, 9,244 parameters
+submission.csv: 300 rows
+inference: 0.1s for 300 texts = 0.038s per 100 texts (normalisation not included)
+total notebook time 0.1 min
+notebook 01 dry run OK: [{'name': 'text', 'tpr@5%fpr': 0.7982, 'auroc': 0.96, 'n': 654}, {'name': 'text_norm', 'tpr@5%fpr': 0.8, 'auroc': 0.9582, 'n': 654}]
+cores: 1
+train 3,240 | test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts) | sample_submission 400 ids
+features: (3240, 61) in 2s
+
+===== split ('news', 'mistral-chat'): fit rows 1,950 (sub 1,950), early-stop rows 205, val rows 654 =====
+ part  rows  human  machine  setA  setB  sources  domains  generators
+train  2155    431     1724   880  1275      176        7           5
+  val   654    109      545   384   270       64        8           6
+A_sub: 185 trees, 0s
+A_all: 185 trees, 1s
+B_sub: 61 trees, augmented 994 copies, 2s
+{'name': 'A_sub', 'tpr@5%fpr': 0.8495, 'auroc': 0.966, 'n': 654, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.6833), 'tpr_unseen_gen': np.float64(0.9367)}
+{'name': 'A_all', 'tpr@5%fpr': 0.8495, 'auroc': 0.966, 'n': 654, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.6833), 'tpr_unseen_gen': np.float64(0.9367)}
+{'name': 'B_sub', 'tpr@5%fpr': 0.8459, 'auroc': 0.9719, 'n': 654, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.6917), 'tpr_unseen_gen': np.float64(0.8987)}
+
+A_sub feature importance (gain share), top 20:
+rarity_mean           0.2154
+word_len_mean         0.2065
+rarity_p10            0.1277
+word_len_std          0.0930
+n_chars               0.0844
+zlib_ratio            0.0477
+ttr200                0.0474
+rarity_std            0.0286
+hapax200              0.0271
+short_word_share      0.0268
+stop_share            0.0259
+pronoun_i_share       0.0214
+long_word_share       0.0151
+rep_bigram            0.0137
+line_len_mean         0.0122
+rep_word_max          0.0067
+upper_char_share      0.0002
+cap_word_share        0.0002
+allcaps_word_share    0.0000
+pronoun_you_share     0.0000
+TF-IDF: 2,155 texts, 2s
+{'name': 'TFIDF', 'tpr@5%fpr': 0.8, 'auroc': 0.9582, 'n': 654, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.65), 'tpr_unseen_gen': np.float64(0.9114)}
+
+-- blends (half 1 chooses the weight, half 2 judges) --
+features model  tfidf_w (chosen on half 1)  half1  half2 blend  half2 model alone  half2 gain
+         A_sub                         0.5 0.8732       0.8500             0.8824     -0.0324
+         A_all                         0.5 0.8732       0.8500             0.8824     -0.0324
+         B_sub                         0.3 0.8439       0.8647             0.8618      0.0029
+
+-- split 1 summary (whole validation) --
+            name  tpr@5%fpr  auroc   n  tpr_paraphrase  fpr_insert_par(h)  tpr_unseen_dom  tpr_unseen_gen
+           A_sub     0.8495 0.9660 654             NaN                NaN          0.6833          0.9367
+           A_all     0.8495 0.9660 654             NaN                NaN          0.6833          0.9367
+           B_sub     0.8459 0.9719 654             NaN                NaN          0.6917          0.8987
+           TFIDF     0.8000 0.9582 654             NaN                NaN          0.6500          0.9114
+A_sub+TFIDF w0.5     0.8550 0.9623 654             NaN                NaN          0.7667          0.9241
+A_all+TFIDF w0.5     0.8550 0.9623 654             NaN                NaN          0.7667          0.9241
+B_sub+TFIDF w0.3     0.8587 0.9698 654             NaN                NaN          0.7083          0.9367
+
+===== split ('reddit', 'gpt4'): fit rows 1,925 (sub 1,925), early-stop rows 205, val rows 684 =====
+ part  rows  human  machine  setA  setB  sources  domains  generators
+train  2130    426     1704   880  1250      176        7           5
+  val   684    114      570   384   300       64        8           6
+A_sub: 75 trees, 0s
+B_sub: 67 trees, augmented 980 copies, 2s
+{'name': 'A_sub', 'tpr@5%fpr': 0.7596, 'auroc': 0.9542, 'n': 684, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.7333), 'tpr_unseen_gen': np.float64(0.6429)}
+{'name': 'B_sub', 'tpr@5%fpr': 0.7895, 'auroc': 0.9543, 'n': 684, 'tpr_paraphrase': nan, 'fpr_insert_par(h)': nan, 'tpr_unseen_dom': np.float64(0.7583), 'tpr_unseen_gen': np.float64(0.6786)}
+
+-- split 2 summary --
+ name  tpr@5%fpr  auroc   n  tpr_paraphrase  fpr_insert_par(h)  tpr_unseen_dom  tpr_unseen_gen
+A_sub     0.7596 0.9542 684             NaN                NaN          0.7333          0.6429
+B_sub     0.7895 0.9543 684             NaN                NaN          0.7583          0.6786
+A training rows: sub (split 1: A_all 0.8495 vs A_sub 0.8495)
+final A: 3,240 rows, 204 trees, 0.5 MB, 13,872 parameters
+final B: 6,480 rows, 68 trees, 0.2 MB, 6,137 parameters
+final TF-IDF: 0.4 MB, 9,244 parameters
+submission_A.csv: 300 rows (300 with text)
+submission_B.csv: 300 rows (300 with text)
+submission.csv = model B (higher split-1 validation grade)
+inference (features + rarity + trees + TF-IDF, all from raw text): 0.185s per 100 texts -> 0.0 min for all 400 test ids
+total size of final files: 1.1 MB; parameters: {'A': 13872, 'B': 6137, 'TFIDF': 9244} (limits: 800 MB, 200M parameters)
+total notebook time 0.3 min
+notebook 02 dry run OK: {'A_sub': 0.8495, 'A_all': 0.8495, 'B_sub': 0.8459, 'TFIDF': 0.8, 'A_sub+TFIDF w0.5': 0.855, 'A_all+TFIDF w0.5': 0.855, 'B_sub+TFIDF w0.3': 0.8587}
+C leaves out: ['lines_pw', 'para_pw', 'dblspace_pw', 'line_len_mean', 'trail_space', 'starts_space']
+train 3,240 | test 300 | features + cleaning 3s
+TF-IDF (training side): 2s
+A: 185 trees; top features: {'rarity_mean': 0.215, 'word_len_mean': 0.207, 'rarity_p10': 0.128, 'word_len_std': 0.093, 'n_chars': 0.084, 'zlib_ratio': 0.048, 'ttr200': 0.047, 'rarity_std': 0.029}
+C: 181 trees; top features: {'rarity_mean': 0.2, 'word_len_mean': 0.184, 'rarity_p10': 0.158, 'word_len_std': 0.098, 'n_chars': 0.091, 'ttr200': 0.063, 'zlib_ratio': 0.046, 'rarity_std': 0.031}
+      name  tpr@5%fpr  auroc   n  paraphrase_tpr  insert_par_fpr(h)  unseen_dom
+         A     0.8495 0.9660 654             NaN                NaN      0.6833
+A+TFIDF0.2     0.8661 0.9650 654             NaN                NaN      0.7250
+         C     0.8752 0.9712 654             NaN                NaN      0.7500
+C+TFIDF0.2     0.8679 0.9704 654             NaN                NaN      0.7500
+(validation shares the blank-line artifact with training, so it favours A; the leaderboard decides)
+no test_scores_03.csv attached: writing the feature-model files only
+final A: 204 trees, 13,893 parameters
+final C: 200 trees, 13,430 parameters
+submission_A.csv: 300 rows
+submission_C.csv: 300 rows
+submission.csv = C
+total size of saved models: 1.4 MB | total time 0.2 min
+C leaves out: ['lines_pw', 'para_pw', 'dblspace_pw', 'line_len_mean', 'trail_space', 'starts_space']
+train 3,240 | test 300 | features + cleaning 3s
+TF-IDF (training side): 2s
+A: 185 trees; top features: {'rarity_mean': 0.215, 'word_len_mean': 0.207, 'rarity_p10': 0.128, 'word_len_std': 0.093, 'n_chars': 0.084, 'zlib_ratio': 0.048, 'ttr200': 0.047, 'rarity_std': 0.029}
+C: 181 trees; top features: {'rarity_mean': 0.2, 'word_len_mean': 0.184, 'rarity_p10': 0.158, 'word_len_std': 0.098, 'n_chars': 0.091, 'ttr200': 0.063, 'zlib_ratio': 0.046, 'rarity_std': 0.031}
+      name  tpr@5%fpr  auroc   n  paraphrase_tpr  insert_par_fpr(h)  unseen_dom
+         A     0.8495 0.9660 654             NaN                NaN      0.6833
+A+TFIDF0.2     0.8661 0.9650 654             NaN                NaN      0.7250
+         C     0.8752 0.9712 654             NaN                NaN      0.7500
+C+TFIDF0.2     0.8679 0.9704 654             NaN                NaN      0.7500
+(validation shares the blank-line artifact with training, so it favours A; the leaderboard decides)
+DeBERTa test scores: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\03-deberta\test_scores_03.csv
+final A: 204 trees, 13,893 parameters
+final C: 200 trees, 13,430 parameters
+rank agreement on test: A vs C 0.989 | DeBERTa vs A -0.11 | DeBERTa vs C -0.102
+submission_A.csv: 300 rows
+submission_A_deb.csv: 300 rows
+submission_C.csv: 300 rows
+submission_C_deb.csv: 300 rows
+submission.csv = C_deb
+total size of saved models: 1.4 MB | total time 0.2 min
+v3 dry run OK (with and without DeBERTa): {'A': 0.8495, 'A+TFIDF0.2': 0.8661, 'C': 0.8752, 'C+TFIDF0.2': 0.8679}
+P keeps 35 of 47 features; dropped groups: ['length', 'sentences', 'case', 'repetition']
+test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | train 3,240 | features + cleaning 3s | look-alike chars 2
+DeBERTa test scores: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\03-deberta\test_scores_03.csv
+   name  tpr@5%fpr  auroc   n  paraphrase_tpr  insert_par_fpr(h)
+A_plain     0.8495 0.9660 654             NaN                NaN
+   A_tf     0.8661 0.9650 654             NaN                NaN
+P_plain     0.8422 0.9657 654             NaN                NaN
+   P_tf     0.8404 0.9657 654             NaN                NaN
+trees: {'A': 185, 'P': 92} | reminder: validation shares the training data's quirks; the public LB decides
+final A: 204 trees
+final P: 102 trees
+rank agreement between candidates on test:
+             A_tf  A_plain   P_tf  A_tf_deb15
+A_tf        1.000    0.995  0.954       0.985
+A_plain     0.995    1.000  0.947       0.980
+P_tf        0.954    0.947  1.000       0.940
+A_tf_deb15  0.985    0.980  0.940       1.000
+submission_A_tf.csv: 300 rows
+submission_A_plain.csv: 300 rows
+submission_P_tf.csv: 300 rows
+submission_A_tf_deb15.csv: 300 rows
+submission.csv = A_tf | saved models 1.1 MB, 28,819 parameters (+ DeBERTa 141.9M if used) | total 0.2 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v4_P found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-model-pkg
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-model-pkg/v4_P (102 trees, 35 features) + v4_tfidf.pkl, TF-IDF weight 0.2
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.119s per 100 texts
+check vs submission_P_tf.csv on 300 shared texts: Spearman 0.999999 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+v4 + final_predict dry run OK (final_predict == v4 P_tf): {'A_plain': 0.8495, 'A_tf': 0.8661, 'P_plain': 0.8422, 'P_tf': 0.8404}
+structure features: ['bullet_line_share', 'numbered_line_share', 'heading_line_share', 'bold_pw', 'twospace_eol_share', 'colon_eol_share', 'list_run_max', 'short_line_share'] | chat models: ['chatgpt', 'gpt4', 'llama-chat', 'mistral-chat', 'cohere-chat', 'mpt-chat']
+test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | train 3,240 | features + cleaning 2s
+S: structure share of gain 0.0 {'bullet_line_share': 0.0, 'numbered_line_share': 0.0, 'heading_line_share': 0.0, 'bold_pw': 0.0, 'twospace_eol_share': 0.0, 'colon_eol_share': 0.0, 'list_run_max': 0.0, 'short_line_share': 0.0}
+ name  tpr@5%fpr  auroc   n  chat_only_val  paraphrase_tpr  train_rows
+ A_tf     0.8661 0.9650 654         0.8647             NaN        1950
+ S_tf     0.8661 0.9650 654         0.8647             NaN        1950
+CH_tf     0.8624 0.9674 654         0.8647             NaN        1560
+chat_only_val = grade on validation humans + chat-model texts only (closest to the test's writers)
+trees: {'A': 185, 'S': 185, 'CH': 106} | validation shares the training data's quirks; the public LB decides
+final A: 204 trees, 3,240 training rows
+final S: 204 trees, 3,240 training rows
+final CH: 117 trees, 2,700 training rows
+rank agreement between candidates on test:
+        A_tf   S_tf  CH_tf
+A_tf   1.000  1.000  0.971
+S_tf   1.000  1.000  0.971
+CH_tf  0.971  0.971  1.000
+submission_A_tf.csv: 300 rows
+submission_S_tf.csv: 300 rows
+submission_CH_tf.csv: 300 rows
+submission.csv = S_tf | saved models 1.7 MB | total 0.2 min
+v5 dry run OK (saved S model reproduces its file): {'A_tf': 0.8661, 'S_tf': 0.8661, 'CH_tf': 0.8624}
+test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | train 3,240 | features + cleaning 2s
+TF-IDF all (validation side): 2,155 texts, 1s
+TF-IDF chat (validation side): 1,724 texts, 1s
+       candidate  chat_only_val  all_val  paraphrase_tpr  features  trees
+PCH_m_lexical_tf         0.8647   0.8495             NaN        30     83
+  PCH_m_words_tf         0.8486   0.8422             NaN        31     78
+        PCH_tfCH         0.8463   0.8422             NaN        35    154
+            P_tf         0.8463   0.8404             NaN        35     92
+  PCH_m_punct_tf         0.8394   0.8367             NaN        23    154
+          PCH_tf         0.8394   0.8367             NaN        35    154
+         PCHS_tf         0.8394   0.8367             NaN        43    154
+ PCH_m_rarity_tf         0.8119   0.8055             NaN        27     97
+submit order = this table (chat_only_val), after PCH_tf; P_tf is the v4 reference, do not submit it
+final P: 102 trees, 3,240 training rows
+final PCH: 170 trees, 2,700 training rows
+final PCH_m_words: 86 trees, 2,700 training rows
+final PCH_m_punct: 170 trees, 2,700 training rows
+final PCH_m_lexical: 92 trees, 2,700 training rows
+final PCH_m_rarity: 107 trees, 2,700 training rows
+final PCHS: 170 trees, 2,700 training rows
+Spearman P_tf vs v4 submission_P_tf.csv: 0.999999
+rank agreement with PCH_tf on test: {'P_tf': np.float64(0.979), 'PCH_tf': np.float64(1.0), 'PCH_m_words_tf': np.float64(0.948), 'PCH_m_punct_tf': np.float64(1.0), 'PCH_m_lexical_tf': np.float64(0.961), 'PCH_m_rarity_tf': np.float64(0.953), 'PCHS_tf': np.float64(1.0), 'PCH_tfCH': np.float64(1.0)}
+wrote 8 submission files | submission.csv = PCH_tf | saved models 2.7 MB | total 0.2 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v6_PCH_m_lexical found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v6
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v6/v6_PCH_m_lexical (92 trees, 30 features) + v6_tfidf_all.pkl, TF-IDF weight 0.2
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.065s per 100 texts
+check vs submission_PCH_m_lexical_tf.csv on 300 shared texts: Spearman 1.000000 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v6_PCH found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v6
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v6/v6_PCH (170 trees, 35 features) + v6_tfidf_chat.pkl, TF-IDF weight 0.2
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.076s per 100 texts
+check vs submission_PCH_tfCH.csv on 300 shared texts: Spearman 1.000000 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+30 features: ['word_len_mean', 'word_len_std', 'long_word_share', 'short_word_share', 'comma_pw', 'period_pw', 'excl_pw', 'quest_pw', 'semi_pw', 'colon_pw', 'apos_pw', 'quote_pw', 'paren_pw', 'dash_pw', 'digit_share', 'other_punct_pw', 'lines_pw', 'para_pw', 'dblspace_pw', 'line_len_mean', 'trail_space', 'starts_space', 'rarity_mean', 'rarity_std', 'rarity_p10', 'oov_share', 'rarity_mean', 'rarity_std', 'rarity_p10', 'oov_share']
+train 3,240 texts | test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | look-alike chars 2 | features 2s
+{'name': 'validation split 1 (TPR at 5% FPR, official metric)', 'tpr@5%fpr': 0.8495, 'auroc': 0.9716, 'n': 654}
+validation, humans + chat models only: 0.8647
+          attack  n_machine    tpr  n_human    fpr
+       homoglyph         45 0.8667        9 0.0000
+            none        320 0.8281       64 0.0156
+         synonym         45 0.8667        9 0.0000
+     upper_lower         45 0.8667        9 0.0000
+      whitespace         45 0.8667        9 0.0000
+zero_width_space         45 0.9333        9 0.2222
+LightGBM trees chosen by early stopping: 83
+final LightGBM: 92 trees | submission.csv: 300 rows
+model size 0.5 MB, 13,713 parameters | prediction of the scored test (features already made): 0.078s per 100 texts
+sample_submission ids: 400 | covered by submission.csv: 0.750  (before the final day: public test only; on 25 Nov this must be 1.000)
+check vs C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v6\submission_PCH_m_lexical_tf.csv on 300 texts: Spearman 1.000000
+total 0.1 min
+v6 dry run OK (P_tf == v4; MAIN == PCH_m_lexical; BACKUP == PCH_tfCH; deliverable == PCH_m_lexical): [['PCH_m_lexical_tf', 0.8647], ['PCH_m_words_tf', 0.8486], ['PCH_tfCH', 0.8463], ['P_tf', 0.8463], ['PCH_m_punct_tf', 0.8394], ['PCH_tf', 0.8394], ['PCHS_tf', 0.8394], ['PCH_m_rarity_tf', 0.8119]]
+test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | train 3,240 | features + cleaning 4s
+TF-IDF all (validation side): 2,155 texts, 2s
+TF-IDF chat (validation side): 1,724 texts, 2s
+            candidate  chat_only_val  all_val  paraphrase_tpr  features  trees
+PCHL_m_lexical_tfCH35         0.8784   0.8606             NaN        38     84
+         PCHLA_tfCH35         0.8509   0.8330             NaN        45     79
+          PCHL_tfCH35         0.8486   0.8385             NaN        43    103
+                 P_tf         0.8463   0.8404             NaN        35     92
+               PCH_tf         0.8394   0.8367             NaN        35    154
+           PCH_tfCH35         0.8394   0.8330             NaN        35    154
+validation cannot judge pruning-type changes (analysis 23 Nov): the public LB decides
+final P: 102 trees, 3,240 training rows
+final PCH: 170 trees, 2,700 training rows
+final PCHL: 114 trees, 2,700 training rows
+final PCHLA: 87 trees, 2,700 training rows
+final PCHL_m_lexical: 93 trees, 2,700 training rows
+Spearman P_tf vs v4 submission_P_tf.csv: 0.999999
+rank agreement with PCH_tf on test: {'P_tf': np.float64(0.979), 'PCH_tf': np.float64(1.0), 'PCH_tfCH35': np.float64(0.995), 'PCHL_tfCH35': np.float64(0.973), 'PCHLA_tfCH35': np.float64(0.964), 'PCHL_m_lexical_tfCH35': np.float64(0.955)}
+wrote 6 submission files | submission.csv = PCHL_tfCH35 | saved models 1.9 MB | total 0.4 min
+v7 dry run OK (P_tf == v4, PCH_tf == v6): [['PCHL_m_lexical_tfCH35', 0.8784], ['PCHLA_tfCH35', 0.8509], ['PCHL_tfCH35', 0.8486], ['P_tf', 0.8463], ['PCH_tf', 0.8394], ['PCH_tfCH35', 0.8394]]
+test file C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv: 300 texts | train 3,240 | features + cleaning 4s
+TF-IDF all (validation side): 2,155 texts, 1s
+TF-IDF chat (validation side): 1,724 texts, 1s
+       candidate  chat_only_val  all_val  paraphrase_tpr features trees
+             ENS         0.8761   0.8661             NaN        -     -
+     mlex_tfCH30         0.8693   0.8514             NaN       30    83
+       mlex_tfCH         0.8670   0.8495             NaN       30    83
+PCH_m_lexical_tf         0.8647   0.8495             NaN       30    83
+    mlex_m3_tfCH         0.8578   0.8422             NaN       27    84
+        PCH_tfCH         0.8463   0.8422             NaN       35   154
+            P_tf         0.8463   0.8404             NaN       35    92
+validation cannot judge pruning-type changes (analysis 23 Nov): the public LB decides
+final P: 102 trees, 3,240 training rows
+final PCH: 170 trees, 2,700 training rows
+final MLEX: 92 trees, 2,700 training rows
+final MLEX_M3: 93 trees, 2,700 training rows
+Spearman P_tf vs v4 submission_P_tf.csv: 0.999999
+rank agreement with PCH_m_lexical_tf on test: {'P_tf': np.float64(0.963), 'PCH_tfCH': np.float64(0.961), 'PCH_m_lexical_tf': np.float64(1.0), 'mlex_tfCH': np.float64(0.999), 'mlex_tfCH30': np.float64(0.997), 'mlex_m3_tfCH': np.float64(0.981), 'ENS': np.float64(0.99)}
+wrote 7 submission files | submission.csv = mlex_tfCH | saved models 1.7 MB | total 0.2 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v8_MLEX found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8/v8_MLEX (92 trees, 30 features) + v8_tfidf_chat.pkl, TF-IDF weight 0.3
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.110s per 100 texts
+check vs submission_mlex_tfCH30.csv on 300 shared texts: Spearman 1.000000 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v8_MLEX found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8/v8_MLEX (92 trees, 30 features) + v8_tfidf_chat.pkl, TF-IDF weight 0.4
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.105s per 100 texts
+check vs submission_mlex_tfCH30.csv on 300 shared texts: Spearman 0.997305 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v8_MLEX found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8/v8_MLEX (92 trees, 30 features) + v8_tfidf_chat.pkl, TF-IDF weight 0.5
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+submission.csv: 300 rows | prediction 0s = 0.113s per 100 texts
+check vs submission_mlex_tfCH30.csv on 300 shared texts: Spearman 0.989468 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+look-alike table: homoglyph_map.json (2 chars)
+model dataset OK: v8_MLEX found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8/v8_MLEX (92 trees, 30 features) + v8_tfidf_all.pkl, TF-IDF weight 0.2
+model dataset OK: v8_PCH found in C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8
+models: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8/v8_PCH (170 trees, 35 features) + v8_tfidf_chat.pkl, TF-IDF weight 0.2
+test file: C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv (300 texts)
+ensemble of 2 models, equal-weight rank average
+submission.csv: 300 rows | prediction 1s = 0.262s per 100 texts
+check vs submission_ENS.csv on 300 shared texts: Spearman 0.999999 (1.0 when this test file = the public one)
+sample_submission ids: 400 (sample_submission.csv) | covered by submission.csv: 0.750
+NOTE: submission.csv does NOT cover every id of the sample submission. Normal before the final day (public test only). ON THE FINAL DAY this means the new competition data (full test) is not attached.
+total 0.0 min
+v8 models loaded from C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\text-final-model-v8: v8_MLEX (92 trees) + v8_tfidf_chat
+NB-SVM trained on 2,700 texts (humans + chat models) in 2s
+check: mlex_tfCH30 vs v8 file max |difference| 1.11e-16
+rank agreement with mlex_tfCH30: {'mlex_tfCH30': np.float64(1.0), 'mlex_tfCH': np.float64(0.9978), 'mlex_tfCH30_nb15': np.float64(0.9983), 'mlex_tfCH_nb15': np.float64(0.9991)}
+done in 0.0 min
+v8 dry run OK (reproduces v4 P, v6 m_lexical, v6 PCH_tfCH; ENS = rank average; final_predict_ens == ENS): [['ENS', 0.8761], ['mlex_tfCH30', 0.8693], ['mlex_tfCH', 0.867], ['PCH_m_lexical_tf', 0.8647], ['mlex_m3_tfCH', 0.8578], ['PCH_tfCH', 0.8463], ['P_tf', 0.8463]]
+train 3,240 texts | test 300 from C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv | 1 CPUs
+training pool 2,185 | validation 1,055 | LightGBM rows 1,748 (humans 437)
+word table 41 words | 26 features done | 1s
+TF-IDF trained on 2,185 texts in 3s
+  LightGBM: best 65 trees -> refit with 72 on 1,748 rows (balanced=False, human weight 1.0, seed 42)
+R0: validation LightGBM 0.7852 | TF-IDF 0.8356 | blend 0.8098 | chat-only 0.8146
+  LightGBM: best 64 trees -> refit with 70 on 1,748 rows (balanced=True, human weight 1.0, seed 42)
+R1_balanced: validation LightGBM 0.7899 | TF-IDF 0.8356 | blend 0.8103 | chat-only 0.8158
+first 10 R0 test scores: [0.891333, 0.413333, 0.876667, 0.319333, 0.662, 0.062667, 0.549333, 0.227333, 0.888667, 0.3]
+  LightGBM: best 86 trees -> refit with 95 on 2,700 rows (balanced=False, human weight 1.0, seed 42)
+R2 refit-all: LightGBM rows 2,700, TF-IDF rows 2,700 | 5s
+submission_R0.csv: 300 rows | Spearman vs R0 1.0000
+submission_R1_balanced.csv: 300 rows | Spearman vs R0 0.9886
+submission_R2_refit_all.csv: 300 rows | Spearman vs R0 0.9655
+R0 model files 0.5 MB | total 0.2 min
+v11 dry run OK: {'R0': 0.281, 'R1_balanced': 0.282, 'R2_refit_all': 0.282}
+train 3,240 texts | test 300 from C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv | 1 CPUs
+training pool 2,185 | validation 1,055 | LightGBM rows 1,748 (humans 437)
+look-alike letters learned from Set B: 2
+features [fixed]: word table 41 | 2s
+features [learned]: word table 41 | 3s
+  LightGBM: best 65 trees -> refit with 72 on 1,748 rows (balanced=False, human weight 1.0, seed 42)
+LightGBM R0: validation 0.7852 | chat-only 0.7881 | 4s
+  LightGBM: best 113 trees -> refit with 124 on 1,748 rows (balanced=False, human weight 1.0, seed 42)
+LightGBM big: validation 0.7879 | chat-only 0.7916 | 4s
+  LightGBM: best 120 trees -> refit with 132 on 1,748 rows (balanced=False, human weight 2.0, seed 42)
+  LightGBM: best 104 trees -> refit with 114 on 1,748 rows (balanced=False, human weight 2.0, seed 7)
+  LightGBM: best 97 trees -> refit with 107 on 1,748 rows (balanced=False, human weight 2.0, seed 2024)
+LightGBM big_w2_letters_3seeds: validation 0.7954 | chat-only 0.8001 | 7s
+TF-IDF all: 2,185 texts in 3s | validation alone 0.8356
+TF-IDF chat: 1,748 texts in 4s | validation alone 0.8305
+R0            : validation 0.8098 | chat-only 0.8146 | test Spearman vs R0 1.0000
+v12_main      : validation 0.8132 | chat-only 0.8181 | test Spearman vs R0 0.9784
+v12_all_ideas : validation 0.8139 | chat-only 0.8192 | test Spearman vs R0 0.9759
+v12_chat      : validation 0.8224 | chat-only 0.8277 | test Spearman vs R0 0.9777
+R0 first 10 test scores: [0.891333, 0.413333, 0.876667, 0.319333, 0.662, 0.062667, 0.549333, 0.227333, 0.888667, 0.3] (public test: must equal the 0.96070 run)
+wrote 4 submissions (300 rows each) | all model files 1.5 MB | total 0.2 min
+test 300 texts from C:\Users\Tanush\AppData\Local\Temp\tmptg405lxh\test_public.csv
+check v12_main: max |difference| vs training output 1.11e-16
+check v12_chat: max |difference| vs training output 1.11e-16
+check v12_all_ideas: max |difference| vs training output 1.11e-16
+wrote ['v12_all_ideas', 'v12_chat', 'v12_main'] | 300 texts in 1 s (0.438 s per 100 texts)
+v12 dry run OK (R0 == v11 recipe; inference notebook reproduces all 3): ['R0', 'v12_all_ideas', 'v12_chat', 'v12_main']
+-- every input file (MB) --
+        0.0 C:\Users\Tanush\AppData\Local\Temp\tmp0dlvypao\sample_submission.csv
+        0.6 C:\Users\Tanush\AppData\Local\Temp\tmp0dlvypao\train.csv
+        0.8 C:\Users\Tanush\AppData\Local\Temp\tmp0dlvypao\train_adversarial.csv
+files: C:\Users\Tanush\AppData\Local\Temp\tmp0dlvypao\train.csv C:\Users\Tanush\AppData\Local\Temp\tmp0dlvypao\train_adversarial.csv | test: NOT FOUND (not released yet?): the submission part is skipped
+train rows 3,240 (A 1,440, B 1,800)
+ids unique: train True
+
+-- humans / machines per set and domain --
+set         A         B     
+label       0    1    0    1
+domain                      
+abstracts  30  150  150  750
+books      30  150    0    0
+news       30  150    0    0
+poetry     30  150    0    0
+recipes    30  150  150  750
+reddit     30  150    0    0
+reviews    30  150    0    0
+wiki       30  150    0    0
+
+-- generators --
+set             A    B
+model                 
+chatgpt       240  300
+gpt2          240  300
+gpt4          240  300
+human         240  300
+llama-chat    240  300
+mistral-chat  240  300
+
+-- attacks (Set B) --
+label              0    1
+attack                   
+homoglyph         60  300
+synonym           60  300
+upper_lower       60  300
+whitespace        60  300
+zero_width_space  60  300
+
+-- decoding --
+decoding  repetition_penalty
+greedy    no                    3240
+
+-- text length (characters) --
+            count   mean   std    min     5%    50%    95%    max
+set label                                                        
+A   0       240.0  292.0  36.0  237.0  251.0  280.0  361.0  386.0
+    1      1200.0  345.0  23.0  272.0  308.0  345.0  383.0  429.0
+B   0       300.0  300.0  46.0  236.0  244.0  284.0  379.0  438.0
+    1      1500.0  355.0  34.0  280.0  308.0  350.0  418.0  469.0
+
+-- share of non-ASCII characters by attack (mean) --
+attack
+homoglyph           0.1557
+none                0.0000
+synonym             0.0000
+upper_lower         0.0000
+whitespace          0.0000
+zero_width_space    0.1781
+
+source docs: 240 | texts per source median 6.0 | sources with >1 domain: 0 | humans per source: {1: 180, 6: 60}
+learned 2 look-alike characters, e.g. {'е': 'e', 'а': 'a'}
+normalised in 0s; non-ASCII share after: train 0.0000
+domains: ['abstracts', 'books', 'news', 'poetry', 'recipes', 'reddit', 'reviews', 'wiki']
+generators: ['chatgpt', 'gpt2', 'gpt4', 'llama-chat', 'mistral-chat']
+HOLDOUT domain: news | generator: mistral-chat
+    part  rows  human  machine  setA  setB  sources  domains  generators
+0  train  2155    431     1724   880  1275      176        7           5
+1    val   654    109      545   384   270       64        8           6
+training rows after subsampling: 2,155 (humans 431)
+
+===== text: fit 2s, scored 654 val texts, total 2s =====
+{'name': 'text', 'tpr@5%fpr': 0.7982, 'auroc': 0.96, 'n': 654}
+set  n_machine    tpr  n_human    fpr
+  A        320 0.7500       64 0.0156
+  B        225 0.8667       45 0.0444
+           slice  n_machine    tpr  n_human    fpr
+            seen        316 0.8418       79 0.0253
+     unseen_both         30 0.7000        0    NaN
+   unseen_domain        120 0.6333       30 0.0333
+unseen_generator         79 0.9114        0    NaN
+          attack  n_machine    tpr  n_human    fpr
+       homoglyph         45 0.8667        9 0.0000
+            none        320 0.7500       64 0.0156
+         synonym         45 0.8667        9 0.1111
+     upper_lower         45 0.8667        9 0.0000
+      whitespace         45 0.8667        9 0.0000
+zero_width_space         45 0.8667        9 0.1111
+   domain  n_machine    tpr  n_human    fpr
+abstracts        120 1.0000       24 0.0417
+    books         15 1.0000        3 0.0000
+     news        150 0.6467       30 0.0333
+   poetry         25 0.7600        5 0.0000
+  recipes        150 0.7600       30 0.0333
+   reddit         20 1.0000        4 0.0000
+  reviews         35 0.7429        7 0.0000
+     wiki         30 0.8000        6 0.0000
+       model  n_machine    tpr  n_human    fpr
+     chatgpt        109 0.7706        0    NaN
+        gpt2        109 0.7156        0    NaN
+        gpt4        109 0.8532        0    NaN
+       human          0    NaN      109 0.0275
+  llama-chat        109 0.7982        0    NaN
+mistral-chat        109 0.8532        0    NaN
+
+===== text_norm: fit 2s, scored 654 val texts, total 2s =====
+{'name': 'text_norm', 'tpr@5%fpr': 0.8, 'auroc': 0.9582, 'n': 654}
+set  n_machine    tpr  n_human    fpr
+  A        320 0.7594       64 0.0156
+  B        225 0.8578       45 0.0444
+           slice  n_machine    tpr  n_human    fpr
+            seen        316 0.8354       79 0.0253
+     unseen_both         30 0.7333        0    NaN
+   unseen_domain        120 0.6500       30 0.0333
+unseen_generator         79 0.9114        0    NaN
+          attack  n_machine    tpr  n_human    fpr
+       homoglyph         45 0.8667        9 0.0000
+            none        320 0.7594       64 0.0156
+         synonym         45 0.8667        9 0.1111
+     upper_lower         45 0.8667        9 0.0000
+      whitespace         45 0.8667        9 0.0000
+zero_width_space         45 0.8222        9 0.1111
+   domain  n_machine    tpr  n_human    fpr
+abstracts        120 1.0000       24 0.0417
+    books         15 1.0000        3 0.0000
+     news        150 0.6667       30 0.0333
+   poetry         25 0.7600        5 0.0000
+  recipes        150 0.7467       30 0.0333
+   reddit         20 1.0000        4 0.0000
+  reviews         35 0.7429        7 0.0000
+     wiki         30 0.8000        6 0.0000
+       model  n_machine    tpr  n_human    fpr
+     chatgpt        109 0.7706        0    NaN
+        gpt2        109 0.7156        0    NaN
+        gpt4        109 0.8440        0    NaN
+       human          0    NaN      109 0.0275
+  llama-chat        109 0.8073        0    NaN
+mistral-chat        109 0.8624        0    NaN
+     name  tpr@5%fpr  auroc   n
+     text     0.7982 0.9600 654
+text_norm     0.8000 0.9582 654
+better variant: text_norm
+metric.py not found in the inputs
+model 0.4 MB, 9,244 parameters
+no test file: timing on 20,000 validation texts instead = 0.002s per 100 texts
+total notebook time 0.1 min
+notebook 01 dry run OK: [{'name': 'text', 'tpr@5%fpr': 0.7982, 'auroc': 0.96, 'n': 654}, {'name': 'text_norm', 'tpr@5%fpr': 0.8, 'auroc': 0.9582, 'n': 654}]
+ALL TEXT TESTS PASSED

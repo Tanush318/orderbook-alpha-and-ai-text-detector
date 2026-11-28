@@ -1,0 +1,48 @@
+10.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.4s 3 0.00s - to python to disable frozen modules.
+10.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.3s 7 0.00s - to python to disable frozen modules.
+11.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.8s 9 Writing tdata.py
+12.8s 10 Writing tmetric.py
+12.9s 11 Writing tsplit.py
+12.9s 12 Writing tnorm.py
+12.9s 13 Writing tmodel.py
+12.9s 14 Writing tfeat.py
+13.0s 15 Writing taug.py
+13.0s 16 Writing tfmodel.py
+13.2s 17 Writing official_metric.py
+816.2s 18 test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 757s
+1939.4s 19 TF-IDF all (validation side): 76,145 texts, 1090s
+2805.2s 20 TF-IDF chat (validation side): 76,145 texts, 866s
+4216.0s 21 candidate  chat_only_val  all_val  paraphrase_tpr  features  trees
+4216.0s 22 PCH_tfCH         0.9845   0.8401          0.6755        35    281
+4216.0s 23 PCH_tf         0.9705   0.8479          0.6284        35    281
+4216.0s 24 PCH_m_words_tf         0.9696   0.8521          0.6219        31    353
+4216.0s 25 PCHS_tf         0.9669   0.8421          0.6265        43    237
+4216.0s 26 PCH_m_punct_tf         0.9665   0.8494          0.5922        23    244
+4216.0s 27 PCH_m_rarity_tf         0.9645   0.8327          0.6127        27    312
+4216.0s 28 P_tf         0.9582   0.9482          0.5796        35    353
+4216.0s 29 PCH_m_lexical_tf         0.9548   0.8123          0.5577        30    431
+4216.0s 30 submit order = this table (chat_only_val), after PCH_tf; P_tf is the v4 reference, do not submit it
+5436.8s 31 final P: 389 trees, 186,570 training rows
+5573.3s 32 final PCH: 310 trees, 186,570 training rows
+5704.6s 33 final PCH_m_words: 389 trees, 186,570 training rows
+5832.5s 34 final PCH_m_punct: 269 trees, 186,570 training rows
+5963.9s 35 final PCH_m_lexical: 475 trees, 186,570 training rows
+5969.7s 36 final PCH_m_rarity: 344 trees, 186,570 training rows
+6099.6s 37 final PCHS: 261 trees, 186,570 training rows
+6100.0s 38 Spearman P_tf vs v4 submission_P_tf.csv: 1.0
+6100.1s 39 rank agreement with PCH_tf on test: {'P_tf': np.float64(0.939), 'PCH_tf': np.float64(1.0), 'PCH_m_words_tf': np.float64(0.972), 'PCH_m_punct_tf': np.float64(0.906), 'PCH_m_lexical_tf': np.float64(0.953), 'PCH_m_rarity_tf': np.float64(0.97), 'PCHS_tf': np.float64(0.948), 'PCH_tfCH': np.float64(0.995)}
+6100.2s 40 wrote 8 submission files | submission.csv = PCH_tf | saved models 72.9 MB | total 101.3 min
+6107.0s 41 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6107.0s 42 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6107.3s 43 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6107.3s 44 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6108.4s 45 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6108.5s 46 [NbConvertApp] Writing 76451 bytes to __notebook__.ipynb
+6112.5s 47 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6113.5s 48 [NbConvertApp] Writing 555741 bytes to __results__.html

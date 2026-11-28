@@ -1,0 +1,18 @@
+('news', 'mistral-chat'): augmented 41,264 of 82,384 training texts, features in 54s
+                   split              model  tpr@5%fpr  auroc     n  tpr_none  tpr_paraphrase  fpr_insert_par(h)  fpr_paraphrase(h)  tpr_unseen_domain
+('news', 'mistral-chat')      A all, no aug     0.9178 0.9823 33540    0.9329          0.5169             0.5000             0.2472             0.8571
+('news', 'mistral-chat') B all + layout aug     0.8367 0.9697 33540    0.8452          0.5152             0.2976             0.2584             0.7169
+('news', 'mistral-chat')        C no layout     0.6679 0.9198 33540    0.6681          0.5196             0.0357             0.1798             0.4862
+('reddit', 'gpt4'): augmented 42,840 of 85,918 training texts, features in 61s
+             split              model  tpr@5%fpr  auroc     n  tpr_none  tpr_paraphrase  fpr_insert_par(h)  fpr_paraphrase(h)  tpr_unseen_domain
+('reddit', 'gpt4')      A all, no aug     0.9227 0.9835 34737    0.9200          0.7418             0.7368             0.4940             0.8413
+('reddit', 'gpt4') B all + layout aug     0.8968 0.9810 34737    0.8948          0.7475             0.3895             0.3976             0.7950
+('reddit', 'gpt4')        C no layout     0.7019 0.9269 34737    0.6969          0.5866             0.0526             0.2530             0.5598
+
+                   split              model  tpr@5%fpr  auroc     n  tpr_none  tpr_paraphrase  fpr_insert_par(h)  fpr_paraphrase(h)  tpr_unseen_domain
+('news', 'mistral-chat')      A all, no aug     0.9178 0.9823 33540    0.9329          0.5169             0.5000             0.2472             0.8571
+('news', 'mistral-chat') B all + layout aug     0.8367 0.9697 33540    0.8452          0.5152             0.2976             0.2584             0.7169
+('news', 'mistral-chat')        C no layout     0.6679 0.9198 33540    0.6681          0.5196             0.0357             0.1798             0.4862
+      ('reddit', 'gpt4')      A all, no aug     0.9227 0.9835 34737    0.9200          0.7418             0.7368             0.4940             0.8413
+      ('reddit', 'gpt4') B all + layout aug     0.8968 0.9810 34737    0.8948          0.7475             0.3895             0.3976             0.7950
+      ('reddit', 'gpt4')        C no layout     0.7019 0.9269 34737    0.6969          0.5866             0.0526             0.2530             0.5598

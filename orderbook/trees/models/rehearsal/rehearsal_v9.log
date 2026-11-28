@@ -1,0 +1,22 @@
+(Kaggle log of 15_rehearsal with iml-final-v9, 17 Nov; debugger/nbconvert warnings left out)
+64.3s	stand-in: 6,000,000 rows, 5,970,300 predictions to make, built in 49s
+82.5s	LightGBM: t0 trees [495] features [600] | t1 trees [467] features [640] | 962 trees | MLP + LINEAR: t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | 795 features | compiled (numba)
+82.9s	governor: limit 40 min | fallback t0 250 trees, t1 350 trees, MLP blend [0.7, 0.8]
+83.3s	sequences in the test file: 300
+86.7s	warm-up done in 3.4s (not counted in the governor's timing)
+248.2s	  GOVERNOR: projected 40.4 min > 40 min -> the remaining 280 sequences use the fallback model
+275.4s	  25/300 row groups, 189s elapsed, ~2265s projected total
+412.1s	  50/300 row groups, 325s elapsed, ~1952s projected total
+570.9s	  75/300 row groups, 484s elapsed, ~1937s projected total
+714.6s	  100/300 row groups, 628s elapsed, ~1884s projected total
+852.1s	  125/300 row groups, 765s elapsed, ~1837s projected total
+991.4s	  150/300 row groups, 905s elapsed, ~1809s projected total
+1129.7s	  175/300 row groups, 1043s elapsed, ~1788s projected total
+1275.3s	  200/300 row groups, 1189s elapsed, ~1783s projected total
+1422.8s	  225/300 row groups, 1336s elapsed, ~1782s projected total
+1561.2s	  250/300 row groups, 1475s elapsed, ~1769s projected total
+1697.9s	  275/300 row groups, 1611s elapsed, ~1758s projected total
+1833.0s	  300/300 row groups, 1747s elapsed, ~1747s projected total
+1833.0s	done in 1747s, 5,970,300 predictions | governor switched: yes, after 20 of 300 sequences
+1872.2s	(5970300, 3)
+1872.2s	REHEARSAL TOTAL: 30.1 min from the start of the model code to submission.csv written (5,970,300 rows) | the 25 Nov window is 60 min

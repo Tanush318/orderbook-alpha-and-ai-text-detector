@@ -1,0 +1,23 @@
+test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 757s
+TF-IDF all (validation side): 76,145 texts, 1090s
+TF-IDF chat (validation side): 76,145 texts, 866s
+       candidate  chat_only_val  all_val  paraphrase_tpr  features  trees
+        PCH_tfCH         0.9845   0.8401          0.6755        35    281
+          PCH_tf         0.9705   0.8479          0.6284        35    281
+  PCH_m_words_tf         0.9696   0.8521          0.6219        31    353
+         PCHS_tf         0.9669   0.8421          0.6265        43    237
+  PCH_m_punct_tf         0.9665   0.8494          0.5922        23    244
+ PCH_m_rarity_tf         0.9645   0.8327          0.6127        27    312
+            P_tf         0.9582   0.9482          0.5796        35    353
+PCH_m_lexical_tf         0.9548   0.8123          0.5577        30    431
+submit order = this table (chat_only_val), after PCH_tf; P_tf is the v4 reference, do not submit it
+final P: 389 trees, 186,570 training rows
+final PCH: 310 trees, 186,570 training rows
+final PCH_m_words: 389 trees, 186,570 training rows
+final PCH_m_punct: 269 trees, 186,570 training rows
+final PCH_m_lexical: 475 trees, 186,570 training rows
+final PCH_m_rarity: 344 trees, 186,570 training rows
+final PCHS: 261 trees, 186,570 training rows
+Spearman P_tf vs v4 submission_P_tf.csv: 1.0
+rank agreement with PCH_tf on test: {'P_tf': np.float64(0.939), 'PCH_tf': np.float64(1.0), 'PCH_m_words_tf': np.float64(0.972), 'PCH_m_punct_tf': np.float64(0.906), 'PCH_m_lexical_tf': np.float64(0.953), 'PCH_m_rarity_tf': np.float64(0.97), 'PCHS_tf': np.float64(0.948), 'PCH_tfCH': np.float64(0.995)}
+wrote 8 submission files | submission.csv = PCH_tf | saved models 72.9 MB | total 101.3 min

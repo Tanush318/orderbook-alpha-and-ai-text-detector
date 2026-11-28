@@ -1,0 +1,92 @@
+10.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.3s 3 0.00s - to python to disable frozen modules.
+10.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.2s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.2s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.2s 7 0.00s - to python to disable frozen modules.
+11.2s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+20.1s 9 lightgbm 4.6.0 | CPUs: 4
+21.9s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-v5-submission/mlp.npz /kaggle/input/datasets/kaggle-user/mlp-swa-train/mlp_swa_train.npz ['/kaggle/input/datasets/kaggle-user/iml-v4-models', '/kaggle/input/datasets/kaggle-user/iml-v5-submission']
+21.9s 11 Writing metric.py
+21.9s 12 Writing features.py
+22.0s 13 Writing data.py
+22.0s 14 Writing mlp.py
+22.2s 15 Writing model.py
+22.2s 16 Writing postproc.py
+22.2s 17 Writing memory.py
+110.4s 18 1000 sequences, 83s
+188.4s 19 2000 sequences, 161s
+272.2s 20 3000 sequences, 245s
+354.0s 21 4000 sequences, 327s
+433.8s 22 5000 sequences, 407s
+450.2s 23 table pattern     : 245,001 keys
+450.2s 24 table transition  : 640,897 keys
+450.2s 25 table pattern_age : 245,888 keys
+450.2s 26 423s
+833.2s 27 500 sequences, 497,500 rows, 383s
+1226.4s 28 1000 sequences, 995,000 rows, 776s
+1650.9s 29 1500 sequences, 1,492,500 rows, 1200s
+2090.8s 30 2000 sequences, 1,990,000 rows, 1640s
+2476.6s 31 2500 sequences, 2,487,500 rows, 2026s
+2883.5s 32 3000 sequences, 2,985,000 rows, 2433s
+3278.1s 33 3500 sequences, 3,482,500 rows, 2828s
+3727.3s 34 4000 sequences, 3,980,000 rows, 3277s
+4158.7s 35 4500 sequences, 4,477,500 rows, 3708s
+4578.0s 36 5000 sequences, 4,975,000 rows, 4128s
+4742.8s 37 train rows 5,164,050 x 804, 4292s
+4850.8s 38 memory features on training rows (out of fold) vs early-stopping rows: mean |t0 value| 0.540 vs 0.537
+5146.3s 39 Training until validation scores don't improve for 100 rounds
+5522.4s 40 [100]	es's wpearson: 0.427621
+5839.4s 41 [200]	es's wpearson: 0.436944
+6112.3s 42 [300]	es's wpearson: 0.440437
+6357.8s 43 [400]	es's wpearson: 0.442243
+6582.2s 44 [500]	es's wpearson: 0.442482
+6601.1s 45 Early stopping, best iteration is:
+6601.1s 46 [409]	es's wpearson: 0.442817
+6601.1s 47 t0 base: best 409 trees, es score 0.4428, 1750s
+6969.0s 48 Training until validation scores don't improve for 100 rounds
+7363.0s 49 [100]	es's wpearson: 0.432006
+7671.9s 50 [200]	es's wpearson: 0.442358
+7968.9s 51 [300]	es's wpearson: 0.444712
+8144.4s 52 Early stopping, best iteration is:
+8144.4s 53 [266]	es's wpearson: 0.444933
+8144.4s 54 t0 mem: best 266 trees, es score 0.4449, 1542s
+8144.4s 55 top features by gain: [('mem_pattern_t0', np.float64(0.154)), ('mem_transition_t0', np.float64(0.143)), ('mem_pattern_age_t0', np.float64(0.057)), ('i0_dv1_ema10', np.float64(0.017)), ('i0_p3', np.float64(0.016)), ('i0_v4_dev10', np.float64(0.015)), ('i0_v4_dev100', np.float64(0.012)), ('i1_dv1_ema10', np.float64(0.012)), ('i1_dp2_ema10', np.float64(0.01)), ('i0_v4_dev1000', np.float64(0.009))]
+8556.5s 56 Training until validation scores don't improve for 100 rounds
+8981.0s 57 [100]	es's wpearson: 0.409271
+9307.6s 58 [200]	es's wpearson: 0.420562
+9616.1s 59 [300]	es's wpearson: 0.423053
+9887.2s 60 [400]	es's wpearson: 0.426049
+10142.0s 61 [500]	es's wpearson: 0.426614
+10340.6s 62 Early stopping, best iteration is:
+10340.6s 63 [486]	es's wpearson: 0.426806
+10340.6s 64 t1 base: best 486 trees, es score 0.4268, 2196s
+10758.3s 65 Training until validation scores don't improve for 100 rounds
+11179.7s 66 [100]	es's wpearson: 0.411985
+11516.0s 67 [200]	es's wpearson: 0.420909
+11825.2s 68 [300]	es's wpearson: 0.42367
+12001.2s 69 Early stopping, best iteration is:
+12001.2s 70 [267]	es's wpearson: 0.42454
+12001.2s 71 t1 mem: best 267 trees, es score 0.4245, 1659s
+12001.2s 72 top features by gain: [('mem_pattern_t1', np.float64(0.176)), ('mem_transition_t1', np.float64(0.114)), ('mem_pattern_age_t1', np.float64(0.041)), ('i0_p21_ema3', np.float64(0.026)), ('i0_dp2_ema30', np.float64(0.016)), ('i0_v15_dev1000', np.float64(0.012)), ('i0_dv1_ema30', np.float64(0.012)), ('i1_dp2_ema30', np.float64(0.01)), ('i1_dv1_ema30', np.float64(0.01)), ('i0_v4_dev100', np.float64(0.01))]
+12349.7s 73 150 sequences, 345s
+12671.3s 74 300 sequences, 667s
+12990.1s 75 450 sequences, 985s
+13311.5s 76 600 sequences, 1307s
+13634.1s 77 750 sequences, 1629s
+13638.7s 78 100-299: blend, memory features vs none WP 0.4352 (t0 0.4360, t1 0.4345) | gain: score +0.0019 [-0.0007, +0.0043] | t0 +0.0043 [+0.0005, +0.0083] | t1 -0.0005 [-0.0036, +0.0029]
+13638.7s 79 100-299: trees alone, memory vs none WP 0.4306 (t0 0.4300, t1 0.4312) | gain: score +0.0021 [-0.0013, +0.0053] | t0 +0.0055 [+0.0000, +0.0115] | t1 -0.0014 [-0.0051, +0.0029]
+13638.9s 80 LOCKED 300-749: blend, memory features vs none WP 0.4440 (t0 0.4327, t1 0.4554) | gain: score -0.0010 [-0.0036, +0.0014] | t0 -0.0029 [-0.0051, -0.0006] | t1 +0.0009 [-0.0040, +0.0048]
+13638.9s 81 LOCKED 300-749: trees alone, memory vs none WP 0.4374 (t0 0.4244, t1 0.4504) | gain: score -0.0023 [-0.0054, +0.0008] | t0 -0.0050 [-0.0082, -0.0016] | t1 +0.0004 [-0.0054, +0.0051]
+13639.2s 82 ALL 100-749: blend, memory features vs none WP 0.4415 (t0 0.4337, t1 0.4494) | gain: score -0.0001 [-0.0020, +0.0019] | t0 -0.0008 [-0.0024, +0.0011] | t1 +0.0005 [-0.0030, +0.0032]
+13639.2s 83 ALL 100-749: trees alone, memory vs none WP 0.4355 (t0 0.4262, t1 0.4448) | gain: score -0.0010 [-0.0034, +0.0015] | t0 -0.0019 [-0.0043, +0.0008] | t1 -0.0001 [-0.0043, +0.0032]
+13639.2s 84 tree counts: {'t0 base': 409, 't0 mem': 266, 't1 base': 486, 't1 mem': 267}
+13647.7s 85 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+13647.7s 86 cells[i][c] = re.sub('\\\\\|', '|', cell)
+13648.2s 87 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+13648.2s 88 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+13650.9s 89 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+13651.1s 90 [NbConvertApp] Writing 138239 bytes to __notebook__.ipynb
+13655.1s 91 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+13656.9s 92 [NbConvertApp] Writing 770611 bytes to __results__.html

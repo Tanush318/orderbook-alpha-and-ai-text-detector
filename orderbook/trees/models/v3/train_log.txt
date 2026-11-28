@@ -1,0 +1,22 @@
+v3 training run on Kaggle (02_train.ipynb, version "v3_all_data_600f"). Key lines of the log.
+
+lightgbm 4.6.0 | CPUs: 4
+number of features: 600
+train row groups: 5190 | using 5190
+train: (5164050, 600) 12.4 GB 2196s
+early-stop: (497500, 600) 2238s total
+binned the data in 225s
+t0: [50] 0.415346  [100] 0.428252  [150] 0.434523  [200] 0.438622  [250] 0.441533  [300] 0.442486  [350] 0.443228  [400] 0.443379  [450] 0.444429  [500] 0.444802  [550] 0.444286
+t0: did not meet early stopping (cap 550), best iteration [495] es wpearson 0.444907, 1530s
+t1: [50] 0.392324  [100] 0.408243  [150] 0.413594  [200] 0.416249  [250] 0.418601  [300] 0.421321  [350] 0.421804  [400] 0.422474  [450] 0.422798  [500] 0.422245  [550] 0.421915
+t1: did not meet early stopping (cap 550), best iteration [454] es wpearson 0.422975, 1545s
+VALIDATION WP = 0.4292   (t0 = 0.4277, t1 = 0.4308)   [1,990,000 rows, 170s]
+v1 on these same sequences:  0.3739 (t0 0.3715, t1 0.3763) -> public LB 0.3668
+v2 on these same sequences:  0.4158 (t0 0.4075, t1 0.4240) -> public LB 0.4162
+reference GRU on public test: 0.421 (t0 0.393, t1 0.449)
+top features t0: i0_p3 0.131, i0_p3_ema10 0.070, i0_dp1 0.022, i0_p8 0.018, i0_v4_dev10 0.015, i0_dv1_ema10 0.013, i0_p17_ema10 0.012, i0_p3_ema100 0.011, i1_dp2_ema10 0.010, i0_p0 0.010
+top features t1: i0_p20_ema10 0.073, i0_p15 0.063, i0_p16_ema10 0.043, i0_p14 0.025, i0_dv1 0.022, i1_dp2_ema10 0.021, i0_p16 0.019, i0_v4_dev10 0.015, i0_dp2_ema10 0.014, i0_p20_ema100 0.014
+model size on disk: 7.0 MB
+row-by-row vs batch max diff: 5.96e-08  ->  OK
+283 us/row | 28.3 ms per 100 rows | projected 28.3 min for 300 sequences
+total notebook run time: about 96 min

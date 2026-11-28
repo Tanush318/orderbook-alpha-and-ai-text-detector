@@ -1,0 +1,93 @@
+sample 125,320 texts, chat/human rows 74,255 | setup 14s
+split ('news', 'mistral-chat'): val 33,540, chat-only val 19,824 (humans 4,412)
+split ('reddit', 'gpt4'): val 34,737, chat-only val 20,557 (humans 4,462)
+
+=== stage 1: groups (all PCH: chat-only training, 8 machines per human) ===
+{'config': 'A_CH (all groups)', 's1_chat': 0.9759, 's1_all': 0.8436, 's1_trees': 171, 's2_chat': 0.9079, 's2_all': 0.7982, 's2_trees': 311, 'chat_mean': 0.9419} | 86s
+{'config': 'PCH', 's1_chat': 0.9648, 's1_all': 0.8274, 's1_trees': 270, 's2_chat': 0.9062, 's2_all': 0.7811, 's2_trees': 331, 'chat_mean': 0.9355} | 89s
+{'config': 'PCH - layout', 's1_chat': 0.7222, 's1_all': 0.6039, 's1_trees': 716, 's2_chat': 0.6688, 's2_all': 0.5652, 's2_trees': 976, 'chat_mean': 0.6955} | 95s
+{'config': 'PCH - words', 's1_chat': 0.9607, 's1_all': 0.821, 's1_trees': 196, 's2_chat': 0.8972, 's2_all': 0.7796, 's2_trees': 272, 'chat_mean': 0.9289} | 98s
+{'config': 'PCH - lexical', 's1_chat': 0.9476, 's1_all': 0.7843, 's1_trees': 352, 's2_chat': 0.8392, 's2_all': 0.699, 's2_trees': 363, 'chat_mean': 0.8934} | 101s
+{'config': 'PCH - punct', 's1_chat': 0.9531, 's1_all': 0.8204, 's1_trees': 294, 's2_chat': 0.9342, 's2_all': 0.8055, 's2_trees': 274, 'chat_mean': 0.9436} | 104s
+{'config': 'PCH + structure', 's1_chat': 0.9619, 's1_all': 0.8296, 's1_trees': 270, 's2_chat': 0.9119, 's2_all': 0.7881, 's2_trees': 305, 'chat_mean': 0.9369} | 107s
+{'config': 'P (all generators)', 's1_chat': 0.9471, 's1_all': 0.9413, 's1_trees': 396, 's2_chat': 0.8972, 's2_all': 0.9182, 's2_trees': 482, 'chat_mean': 0.9222} | 111s
+            config  s1_chat  s1_all  s1_trees  s2_chat  s2_all  s2_trees  chat_mean
+       PCH - punct   0.9531  0.8204       294   0.9342  0.8055       274     0.9436
+ A_CH (all groups)   0.9759  0.8436       171   0.9079  0.7982       311     0.9419
+   PCH + structure   0.9619  0.8296       270   0.9119  0.7881       305     0.9369
+               PCH   0.9648  0.8274       270   0.9062  0.7811       331     0.9355
+       PCH - words   0.9607  0.8210       196   0.8972  0.7796       272     0.9289
+P (all generators)   0.9471  0.9413       396   0.8972  0.9182       482     0.9222
+     PCH - lexical   0.9476  0.7843       352   0.8392  0.6990       363     0.8934
+      PCH - layout   0.7222  0.6039       716   0.6688  0.5652       976     0.6955
+
+=== stage 2: LightGBM settings (PCH) ===
+{'config': 'leaves 15 min_leaf 20 ff 0.5', 's1_chat': 0.9654, 's1_all': 0.8307, 's1_trees': 643, 's2_chat': 0.9043, 's2_all': 0.7823, 's2_trees': 763, 'chat_mean': 0.9348} | 115s
+{'config': 'leaves 15 min_leaf 20 ff 0.8', 's1_chat': 0.9665, 's1_all': 0.8312, 's1_trees': 568, 's2_chat': 0.9011, 's2_all': 0.7775, 's2_trees': 486, 'chat_mean': 0.9338} | 118s
+{'config': 'leaves 15 min_leaf 50 ff 0.5', 's1_chat': 0.9633, 's1_all': 0.8265, 's1_trees': 478, 's2_chat': 0.9034, 's2_all': 0.7753, 's2_trees': 698, 'chat_mean': 0.9334} | 122s
+{'config': 'leaves 15 min_leaf 50 ff 0.8', 's1_chat': 0.9661, 's1_all': 0.8294, 's1_trees': 466, 's2_chat': 0.9018, 's2_all': 0.7795, 's2_trees': 594, 'chat_mean': 0.934} | 125s
+{'config': 'leaves 15 min_leaf 200 ff 0.5', 's1_chat': 0.9664, 's1_all': 0.8352, 's1_trees': 614, 's2_chat': 0.9038, 's2_all': 0.778, 's2_trees': 532, 'chat_mean': 0.9351} | 129s
+{'config': 'leaves 15 min_leaf 200 ff 0.8', 's1_chat': 0.9652, 's1_all': 0.8405, 's1_trees': 477, 's2_chat': 0.9042, 's2_all': 0.7855, 's2_trees': 503, 'chat_mean': 0.9347} | 132s
+{'config': 'leaves 31 min_leaf 20 ff 0.5', 's1_chat': 0.9646, 's1_all': 0.8288, 's1_trees': 332, 's2_chat': 0.9177, 's2_all': 0.7883, 's2_trees': 359, 'chat_mean': 0.9411} | 136s
+{'config': 'leaves 31 min_leaf 20 ff 0.8', 's1_chat': 0.9646, 's1_all': 0.827, 's1_trees': 256, 's2_chat': 0.9095, 's2_all': 0.7813, 's2_trees': 347, 'chat_mean': 0.937} | 139s
+{'config': 'leaves 31 min_leaf 50 ff 0.5', 's1_chat': 0.9635, 's1_all': 0.8293, 's1_trees': 317, 's2_chat': 0.9153, 's2_all': 0.7854, 's2_trees': 410, 'chat_mean': 0.9394} | 143s
+{'config': 'leaves 31 min_leaf 50 ff 0.8', 's1_chat': 0.9648, 's1_all': 0.8274, 's1_trees': 270, 's2_chat': 0.9062, 's2_all': 0.7811, 's2_trees': 331, 'chat_mean': 0.9355} | 147s
+{'config': 'leaves 31 min_leaf 200 ff 0.5', 's1_chat': 0.9608, 's1_all': 0.8264, 's1_trees': 255, 's2_chat': 0.9071, 's2_all': 0.7788, 's2_trees': 313, 'chat_mean': 0.934} | 150s
+{'config': 'leaves 31 min_leaf 200 ff 0.8', 's1_chat': 0.9647, 's1_all': 0.831, 's1_trees': 277, 's2_chat': 0.9097, 's2_all': 0.7842, 's2_trees': 339, 'chat_mean': 0.9372} | 153s
+{'config': 'leaves 63 min_leaf 20 ff 0.5', 's1_chat': 0.9618, 's1_all': 0.8253, 's1_trees': 202, 's2_chat': 0.9167, 's2_all': 0.7839, 's2_trees': 241, 'chat_mean': 0.9392} | 157s
+{'config': 'leaves 63 min_leaf 20 ff 0.8', 's1_chat': 0.9613, 's1_all': 0.8239, 's1_trees': 150, 's2_chat': 0.9152, 's2_all': 0.7836, 's2_trees': 221, 'chat_mean': 0.9383} | 161s
+{'config': 'leaves 63 min_leaf 50 ff 0.5', 's1_chat': 0.9624, 's1_all': 0.8283, 's1_trees': 213, 's2_chat': 0.9174, 's2_all': 0.7844, 's2_trees': 255, 'chat_mean': 0.9399} | 165s
+{'config': 'leaves 63 min_leaf 50 ff 0.8', 's1_chat': 0.9638, 's1_all': 0.8249, 's1_trees': 192, 's2_chat': 0.9152, 's2_all': 0.7859, 's2_trees': 193, 'chat_mean': 0.9395} | 168s
+{'config': 'leaves 63 min_leaf 200 ff 0.5', 's1_chat': 0.9615, 's1_all': 0.8267, 's1_trees': 198, 's2_chat': 0.9115, 's2_all': 0.7802, 's2_trees': 241, 'chat_mean': 0.9365} | 172s
+{'config': 'leaves 63 min_leaf 200 ff 0.8', 's1_chat': 0.9671, 's1_all': 0.8334, 's1_trees': 215, 's2_chat': 0.9115, 's2_all': 0.7834, 's2_trees': 183, 'chat_mean': 0.9393} | 175s
+                       config  s1_chat  s1_all  s1_trees  s2_chat  s2_all  s2_trees  chat_mean
+ leaves 31 min_leaf 20 ff 0.5   0.9646  0.8288       332   0.9177  0.7883       359     0.9411
+ leaves 63 min_leaf 50 ff 0.5   0.9624  0.8283       213   0.9174  0.7844       255     0.9399
+ leaves 63 min_leaf 50 ff 0.8   0.9638  0.8249       192   0.9152  0.7859       193     0.9395
+ leaves 31 min_leaf 50 ff 0.5   0.9635  0.8293       317   0.9153  0.7854       410     0.9394
+leaves 63 min_leaf 200 ff 0.8   0.9671  0.8334       215   0.9115  0.7834       183     0.9393
+ leaves 63 min_leaf 20 ff 0.5   0.9618  0.8253       202   0.9167  0.7839       241     0.9392
+ leaves 63 min_leaf 20 ff 0.8   0.9613  0.8239       150   0.9152  0.7836       221     0.9383
+leaves 31 min_leaf 200 ff 0.8   0.9647  0.8310       277   0.9097  0.7842       339     0.9372
+ leaves 31 min_leaf 20 ff 0.8   0.9646  0.8270       256   0.9095  0.7813       347     0.9370
+leaves 63 min_leaf 200 ff 0.5   0.9615  0.8267       198   0.9115  0.7802       241     0.9365
+ leaves 31 min_leaf 50 ff 0.8   0.9648  0.8274       270   0.9062  0.7811       331     0.9355
+leaves 15 min_leaf 200 ff 0.5   0.9664  0.8352       614   0.9038  0.7780       532     0.9351
+ leaves 15 min_leaf 20 ff 0.5   0.9654  0.8307       643   0.9043  0.7823       763     0.9348
+leaves 15 min_leaf 200 ff 0.8   0.9652  0.8405       477   0.9042  0.7855       503     0.9347
+leaves 31 min_leaf 200 ff 0.5   0.9608  0.8264       255   0.9071  0.7788       313     0.9340
+ leaves 15 min_leaf 50 ff 0.8   0.9661  0.8294       466   0.9018  0.7795       594     0.9340
+ leaves 15 min_leaf 20 ff 0.8   0.9665  0.8312       568   0.9011  0.7775       486     0.9338
+ leaves 15 min_leaf 50 ff 0.5   0.9633  0.8265       478   0.9034  0.7753       698     0.9334
+
+=== stage 3: machine texts per human (PCH) ===
+{'config': 'per_human 4', 's1_chat': 0.9643, 's1_all': 0.827, 's1_trees': 235, 's2_chat': 0.9051, 's2_all': 0.7767, 's2_trees': 304, 'chat_mean': 0.9347} | 178s
+{'config': 'per_human 8', 's1_chat': 0.9648, 's1_all': 0.8274, 's1_trees': 270, 's2_chat': 0.9062, 's2_all': 0.7811, 's2_trees': 331, 'chat_mean': 0.9355} | 181s
+{'config': 'per_human 16', 's1_chat': 0.9645, 's1_all': 0.8267, 's1_trees': 242, 's2_chat': 0.9057, 's2_all': 0.7801, 's2_trees': 340, 'chat_mean': 0.9351} | 184s
+      config  s1_chat  s1_all  s1_trees  s2_chat  s2_all  s2_trees  chat_mean
+ per_human 4   0.9643  0.8270       235   0.9051  0.7767       304     0.9347
+ per_human 8   0.9648  0.8274       270   0.9062  0.7811       331     0.9355
+per_human 16   0.9645  0.8267       242   0.9057  0.7801       340     0.9351
+
+=== stage 4: TF-IDF (rank blend with PCH) ===
+{'config': 'PCH (for blend)', 's1_chat': 0.9648, 's1_all': 0.8274, 's1_trees': 270, 's2_chat': 0.9062, 's2_all': 0.7811, 's2_trees': 331, 'chat_mean': 0.9355} | 187s
+s1 tfidf_all: 37,101 texts, 97s
+s1 tfidf_chat: 36,637 texts, 89s
+s2 tfidf_all: 36,951 texts, 91s
+s2 tfidf_chat: 36,951 texts, 96s
+split               s1      s2    mean
+tfidf      w                          
+tfidf_all  0.0  0.9648  0.9062  0.9355
+           0.1  0.9741  0.9310  0.9526
+           0.2  0.9735  0.9381  0.9558
+           0.3  0.9670  0.9407  0.9538
+           0.4  0.9547  0.9290  0.9418
+           0.5  0.9404  0.9056  0.9230
+tfidf_chat 0.0  0.9648  0.9062  0.9355
+           0.1  0.9753  0.9300  0.9526
+           0.2  0.9796  0.9421  0.9608
+           0.3  0.9800  0.9532  0.9666
+           0.4  0.9779  0.9567  0.9673
+           0.5  0.9729  0.9545  0.9637
+
+DONE in 9.3 min

@@ -1,0 +1,86 @@
+9.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.3s 3 0.00s - to python to disable frozen modules.
+9.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.0s 7 0.00s - to python to disable frozen modules.
+10.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+18.3s 9 lightgbm 4.6.0 | CPUs: 4
+18.7s 10 /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz
+18.7s 11 model folder: /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3
+18.7s 12 model folder: /kaggle/input/datasets/kaggle-user/iml-v4-models
+18.7s 13 Writing metric.py
+18.7s 14 Writing features.py
+18.7s 15 Writing data.py
+18.8s 16 Writing mlp.py
+18.8s 17 Writing model.py
+18.8s 18 Writing postproc.py
+19.2s 19 v3: t0 495 trees, t1 454 trees
+19.2s 20 v4: t0 522 trees, t1 467 trees
+19.3s 21 795 features | 333 options (model, target, trees, weight of LightGBM)
+93.8s 22 50 sequences, 74s
+171.3s 23 100 sequences, 152s
+248.7s 24 150 sequences, 229s
+326.7s 25 200 sequences, 307s
+404.1s 26 250 sequences, 385s
+482.1s 27 300 sequences, 463s
+558.8s 28 350 sequences, 539s
+636.0s 29 400 sequences, 616s
+713.6s 30 450 sequences, 694s
+790.0s 31 500 sequences, 771s
+860.9s 32 550 sequences, 841s
+935.4s 33 600 sequences, 916s
+1006.9s 34 650 sequences, 987s
+1077.6s 35 700 sequences, 1058s
+1147.6s 36 750 sequences, 1128s
+1147.9s 37 saved speed_table.npz 11.233251 MB
+1148.0s 38 --- t0: model@trees | best weight of LightGBM (chosen on 0-299) | score 0-299 | score 300-749 | MLP off: 0-299, 300-749
+1148.0s 39 v3@100  | w 0.65 | 0.4312 | 0.4282 | off 0.4199, 0.4162
+1148.0s 40 v3@150  | w 0.70 | 0.4337 | 0.4298 | off 0.4255, 0.4208
+1148.0s 41 v3@200  | w 0.70 | 0.4352 | 0.4314 | off 0.4284, 0.4239
+1148.0s 42 v3@250  | w 0.70 | 0.4365 | 0.4325 | off 0.4309, 0.4259
+1148.0s 43 v3@300  | w 0.75 | 0.4370 | 0.4330 | off 0.4320, 0.4273
+1148.0s 44 v3@350  | w 0.75 | 0.4370 | 0.4339 | off 0.4321, 0.4288
+1148.0s 45 v3@400  | w 0.75 | 0.4368 | 0.4340 | off 0.4320, 0.4291
+1148.0s 46 v3@450  | w 0.75 | 0.4371 | 0.4345 | off 0.4326, 0.4298
+1148.0s 47 v3@495  | w 0.75 | 0.4374 | 0.4347 | off 0.4331, 0.4301
+1148.0s 48 v4@100  | w 0.65 | 0.4327 | 0.4277 | off 0.4226, 0.4155
+1148.0s 49 v4@150  | w 0.70 | 0.4337 | 0.4298 | off 0.4256, 0.4207
+1148.0s 50 v4@200  | w 0.70 | 0.4357 | 0.4302 | off 0.4294, 0.4222
+1148.0s 51 v4@250  | w 0.70 | 0.4371 | 0.4318 | off 0.4317, 0.4249
+1148.0s 52 v4@300  | w 0.75 | 0.4372 | 0.4324 | off 0.4322, 0.4263
+1148.0s 53 v4@350  | w 0.75 | 0.4380 | 0.4322 | off 0.4334, 0.4264
+1148.0s 54 v4@400  | w 0.75 | 0.4377 | 0.4327 | off 0.4331, 0.4272
+1148.0s 55 v4@450  | w 0.75 | 0.4375 | 0.4331 | off 0.4329, 0.4278
+1148.0s 56 v4@500  | w 0.75 | 0.4377 | 0.4335 | off 0.4333, 0.4283
+1148.0s 57 v4@522  | w 0.75 | 0.4377 | 0.4335 | off 0.4333, 0.4285
+1148.0s 58 --- t1: model@trees | best weight of LightGBM (chosen on 0-299) | score 0-299 | score 300-749 | MLP off: 0-299, 300-749
+1148.0s 59 v3@100  | w 0.65 | 0.4247 | 0.4448 | off 0.4124, 0.4340
+1148.0s 60 v3@150  | w 0.70 | 0.4272 | 0.4449 | off 0.4184, 0.4362
+1148.0s 61 v3@200  | w 0.70 | 0.4287 | 0.4460 | off 0.4214, 0.4385
+1148.0s 62 v3@250  | w 0.70 | 0.4298 | 0.4467 | off 0.4237, 0.4402
+1148.0s 63 v3@300  | w 0.75 | 0.4313 | 0.4467 | off 0.4260, 0.4408
+1148.0s 64 v3@350  | w 0.75 | 0.4321 | 0.4470 | off 0.4274, 0.4414
+1148.0s 65 v3@400  | w 0.75 | 0.4324 | 0.4479 | off 0.4280, 0.4427
+1148.0s 66 v3@450  | w 0.75 | 0.4332 | 0.4480 | off 0.4291, 0.4431
+1148.0s 67 v3@454  | w 0.75 | 0.4332 | 0.4482 | off 0.4291, 0.4433
+1148.0s 68 v4@100  | w 0.65 | 0.4264 | 0.4471 | off 0.4145, 0.4373
+1148.0s 69 v4@150  | w 0.70 | 0.4302 | 0.4484 | off 0.4222, 0.4410
+1148.0s 70 v4@200  | w 0.75 | 0.4331 | 0.4497 | off 0.4272, 0.4438
+1148.0s 71 v4@250  | w 0.75 | 0.4357 | 0.4504 | off 0.4312, 0.4451
+1148.0s 72 v4@300  | w 0.75 | 0.4366 | 0.4514 | off 0.4327, 0.4467
+1148.0s 73 v4@350  | w 0.80 | 0.4382 | 0.4514 | off 0.4348, 0.4472
+1148.0s 74 v4@400  | w 0.80 | 0.4386 | 0.4519 | off 0.4354, 0.4479
+1148.0s 75 v4@450  | w 0.80 | 0.4394 | 0.4522 | off 0.4365, 0.4483
+1148.0s 76 v4@467  | w 0.80 | 0.4396 | 0.4521 | off 0.4368, 0.4483
+1148.0s 77 banked model on 0-299: score 0.4384 (t0 0.4372, t1 0.4396)
+1148.0s 78 banked model on 300-749: score 0.4432 (t0 0.4343, t1 0.4521)
+1151.6s 79 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1151.6s 80 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1151.8s 81 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1151.8s 82 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1152.7s 83 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1152.8s 84 [NbConvertApp] Writing 85578 bytes to __notebook__.ipynb
+1155.8s 85 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1156.4s 86 [NbConvertApp] Writing 554392 bytes to __results__.html

@@ -1,0 +1,127 @@
+7.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.7s 3 0.00s - to python to disable frozen modules.
+7.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.3s 7 0.00s - to python to disable frozen modules.
+8.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.5s 9 Writing gru_train.py
+17.2s 10 [   0.0 min] device: cuda Tesla T4 | torch 2.11.0+cu130
+17.3s 11 [   0.0 min] train: /kaggle/input/datasets/kaggle-user/tabular/train.parquet | validation: /kaggle/input/datasets/kaggle-user/tabular/validation.parquet
+19.4s 12 [   0.0 min] disk free in /tmp/unc: 2700.0 GB, RAM available 31.3 GB -> training sequences 5190 of 5190 (23.3 GB float16, on disk)
+214.6s 13 [   3.3 min]   loaded 500/5190 sequences of train.parquet
+405.5s 14 [   6.5 min]   loaded 1000/5190 sequences of train.parquet
+596.7s 15 [   9.7 min]   loaded 1500/5190 sequences of train.parquet
+789.1s 16 [  12.9 min]   loaded 2000/5190 sequences of train.parquet
+982.3s 17 [  16.1 min]   loaded 2500/5190 sequences of train.parquet
+1174.1s 18 [  19.3 min]   loaded 3000/5190 sequences of train.parquet
+1365.9s 19 [  22.5 min]   loaded 3500/5190 sequences of train.parquet
+1556.3s 20 [  25.7 min]   loaded 4000/5190 sequences of train.parquet
+1746.8s 21 [  28.8 min]   loaded 4500/5190 sequences of train.parquet
+1942.9s 22 [  32.1 min]   loaded 5000/5190 sequences of train.parquet
+2016.4s 23 [  33.3 min] train loaded
+2078.1s 24 [  34.4 min]   loaded 500/650 sequences of validation.parquet
+2093.2s 25 [  34.6 min] validation loaded: early stopping 100 seqs, final predictions 650 seqs
+2094.7s 26 [  34.6 min] === H1_hindsight: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'H1_hindsight', 'aux_lags': [50, 100, 300], 'aux_w': 0.5, 'wavg': 0.999, 'budget_min': 90} | inputs 116 | outputs 8 | 952,840 weights (3.8 MB) | training sequences 5190
+2365.4s 27 /usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py:1449: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+2365.4s 28 result = _VF.gru(
+2365.4s 29 
+2365.4s 30 /usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py:1449: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+2365.4s 31 result = _VF.gru(
+2370.9s 32 [  39.2 min] H1_hindsight epoch 1: train loss 1.8701 | val 0-99 WP 0.3963 (t0 0.4083, t1 0.3843) | 4.5 min | lr 1.00e-03
+2635.2s 33 [  43.6 min] H1_hindsight epoch 2: train loss 1.6985 | val 0-99 WP 0.4290 (t0 0.4435, t1 0.4146) | 4.4 min | lr 1.00e-03
+2897.4s 34 [  48.0 min] H1_hindsight epoch 3: train loss 1.6658 | val 0-99 WP 0.4389 (t0 0.4518, t1 0.4261) | 4.4 min | lr 1.00e-03
+3159.1s 35 [  52.4 min] H1_hindsight epoch 4: train loss 1.6442 | val 0-99 WP 0.4449 (t0 0.4544, t1 0.4355) | 4.4 min | lr 1.00e-03
+3420.4s 36 [  56.7 min] H1_hindsight epoch 5: train loss 1.6340 | val 0-99 WP 0.4445 (t0 0.4534, t1 0.4357) | 4.4 min | lr 1.00e-03
+3684.2s 37 [  61.1 min] H1_hindsight epoch 6: train loss 1.5784 | val 0-99 WP 0.4461 (t0 0.4529, t1 0.4393) | 4.4 min | lr 5.00e-04
+3945.7s 38 [  65.5 min] H1_hindsight epoch 7: train loss 1.5367 | val 0-99 WP 0.4479 (t0 0.4527, t1 0.4432) | 4.4 min | lr 5.00e-04
+4208.0s 39 [  69.9 min] H1_hindsight epoch 8: train loss 1.4779 | val 0-99 WP 0.4343 (t0 0.4352, t1 0.4333) | 4.4 min | lr 5.00e-04
+4470.5s 40 [  74.2 min] H1_hindsight epoch 9: train loss 1.3630 | val 0-99 WP 0.4162 (t0 0.4124, t1 0.4199) | 4.4 min | lr 2.50e-04
+4732.3s 41 [  78.6 min] H1_hindsight epoch 10: train loss 1.2672 | val 0-99 WP 0.3979 (t0 0.3925, t1 0.4032) | 4.4 min | lr 1.25e-04
+4732.3s 42 [  78.6 min] H1_hindsight: early stop (best epoch 7, WP 0.4479)
+4768.9s 43 [  79.2 min] H1_hindsight BEST epoch 7: val 0-99 0.4479 | alone 100-299 0.4275 (t0 0.4271, t1 0.4278) | alone LOCKED 300-749 0.4438 (t0 0.4339, t1 0.4538)
+4780.0s 44 [  79.4 min] H1_hindsight CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.9073486328125e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 9.387731552124023e-06, "cpu_seconds_per_sequence_4_threads": 2.80005145072937}  -> 300 test sequences on CPU about 14.0 min
+4780.4s 45 [  79.4 min] === T1_tcn128: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'rnn': 'tcn', 'hidden': 128, 'layers': 0, 'ema': False, 'loss': 'mse', 'name': 'T1_tcn128', 'levels': 10, 'budget_min': 90} | inputs 116 | outputs 2 | 706,050 weights (2.8 MB) | training sequences 5190
+4992.1s 46 [  82.9 min] T1_tcn128 epoch 1: train loss 1.4345 | val 0-99 WP 0.3896 (t0 0.3987, t1 0.3806) | 3.5 min | lr 1.00e-03
+5201.9s 47 [  86.4 min] T1_tcn128 epoch 2: train loss 1.3862 | val 0-99 WP 0.3983 (t0 0.4141, t1 0.3825) | 3.5 min | lr 1.00e-03
+5411.9s 48 [  89.9 min] T1_tcn128 epoch 3: train loss 1.3726 | val 0-99 WP 0.4059 (t0 0.4135, t1 0.3982) | 3.5 min | lr 1.00e-03
+5621.3s 49 [  93.4 min] T1_tcn128 epoch 4: train loss 1.3627 | val 0-99 WP 0.4110 (t0 0.4161, t1 0.4058) | 3.5 min | lr 1.00e-03
+5830.8s 50 [  96.9 min] T1_tcn128 epoch 5: train loss 1.3606 | val 0-99 WP 0.4213 (t0 0.4350, t1 0.4077) | 3.5 min | lr 1.00e-03
+6039.9s 51 [ 100.4 min] T1_tcn128 epoch 6: train loss 1.3546 | val 0-99 WP 0.4176 (t0 0.4227, t1 0.4126) | 3.5 min | lr 1.00e-03
+6248.9s 52 [ 103.9 min] T1_tcn128 epoch 7: train loss 1.3352 | val 0-99 WP 0.4317 (t0 0.4370, t1 0.4264) | 3.5 min | lr 5.00e-04
+6457.7s 53 [ 107.3 min] T1_tcn128 epoch 8: train loss 1.3254 | val 0-99 WP 0.4314 (t0 0.4409, t1 0.4218) | 3.5 min | lr 5.00e-04
+6666.9s 54 [ 110.8 min] T1_tcn128 epoch 9: train loss 1.3029 | val 0-99 WP 0.4297 (t0 0.4326, t1 0.4268) | 3.5 min | lr 2.50e-04
+6876.2s 55 [ 114.3 min] T1_tcn128 epoch 10: train loss 1.2865 | val 0-99 WP 0.4174 (t0 0.4189, t1 0.4160) | 3.5 min | lr 1.25e-04
+6876.2s 56 [ 114.3 min] T1_tcn128: early stop (best epoch 7, WP 0.4317)
+6901.7s 57 [ 114.7 min] T1_tcn128 BEST epoch 7: val 0-99 0.4317 | alone 100-299 0.4296 (t0 0.4290, t1 0.4303) | alone LOCKED 300-749 0.4465 (t0 0.4360, t1 0.4569)
+6913.0s 58 [ 114.9 min] T1_tcn128 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 8.344650268554688e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 1.1473894119262695e-06, "cpu_seconds_per_sequence_4_threads": 0.504286527633667}  -> 300 test sequences on CPU about 2.5 min
+6913.5s 59 [ 114.9 min] === R1_b3_reg: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'R1_b3_reg', 'dropout': 0.1, 'wavg': 0.999, 'budget_min': 90} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+7166.2s 60 [ 119.2 min] R1_b3_reg epoch 1: train loss 1.4343 | val 0-99 WP 0.3869 (t0 0.3968, t1 0.3771) | 4.2 min | lr 1.00e-03
+7416.6s 61 [ 123.3 min] R1_b3_reg epoch 2: train loss 1.3698 | val 0-99 WP 0.4274 (t0 0.4382, t1 0.4167) | 4.2 min | lr 1.00e-03
+7668.2s 62 [ 127.5 min] R1_b3_reg epoch 3: train loss 1.3525 | val 0-99 WP 0.4382 (t0 0.4466, t1 0.4297) | 4.2 min | lr 1.00e-03
+7921.3s 63 [ 131.7 min] R1_b3_reg epoch 4: train loss 1.3378 | val 0-99 WP 0.4426 (t0 0.4478, t1 0.4374) | 4.2 min | lr 1.00e-03
+8173.4s 64 [ 135.9 min] R1_b3_reg epoch 5: train loss 1.3312 | val 0-99 WP 0.4443 (t0 0.4495, t1 0.4391) | 4.2 min | lr 1.00e-03
+8428.0s 65 [ 140.2 min] R1_b3_reg epoch 6: train loss 1.3199 | val 0-99 WP 0.4445 (t0 0.4483, t1 0.4406) | 4.2 min | lr 1.00e-03
+8683.2s 66 [ 144.4 min] R1_b3_reg epoch 7: train loss 1.3108 | val 0-99 WP 0.4476 (t0 0.4509, t1 0.4444) | 4.3 min | lr 1.00e-03
+8938.6s 67 [ 148.7 min] R1_b3_reg epoch 8: train loss 1.2959 | val 0-99 WP 0.4449 (t0 0.4481, t1 0.4416) | 4.3 min | lr 1.00e-03
+9194.6s 68 [ 153.0 min] R1_b3_reg epoch 9: train loss 1.2472 | val 0-99 WP 0.4424 (t0 0.4436, t1 0.4412) | 4.3 min | lr 5.00e-04
+9452.3s 69 [ 157.3 min] R1_b3_reg epoch 10: train loss 1.1814 | val 0-99 WP 0.4377 (t0 0.4365, t1 0.4388) | 4.3 min | lr 2.50e-04
+9452.3s 70 [ 157.3 min] R1_b3_reg: early stop (best epoch 7, WP 0.4476)
+9488.0s 71 [ 157.9 min] R1_b3_reg BEST epoch 7: val 0-99 0.4476 | alone 100-299 0.4416 (t0 0.4444, t1 0.4387) | alone LOCKED 300-749 0.4501 (t0 0.4422, t1 0.4579)
+9499.2s 72 [ 158.0 min] R1_b3_reg CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.430511474609375e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 1.3589859008789062e-05, "cpu_seconds_per_sequence_4_threads": 2.8771235942840576}  -> 300 test sequences on CPU about 14.4 min
+9499.6s 73 [ 158.0 min] === W1_gru512: {'batch': 32, 'chunk': 2000, 'lr': 0.0005, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'rnn': 'gru', 'hidden': 512, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'W1_gru512', 'wavg': 0.999, 'budget_min': 150} | inputs 116 | outputs 2 | 3,737,602 weights (15.0 MB) | training sequences 5190
+9807.9s 74 [ 163.2 min] W1_gru512 epoch 1: train loss 1.4340 | val 0-99 WP 0.3839 (t0 0.3929, t1 0.3749) | 5.1 min | lr 5.00e-04
+10116.1s 75 [ 168.3 min] W1_gru512 epoch 2: train loss 1.3687 | val 0-99 WP 0.4241 (t0 0.4349, t1 0.4132) | 5.1 min | lr 5.00e-04
+10421.7s 76 [ 173.4 min] W1_gru512 epoch 3: train loss 1.3470 | val 0-99 WP 0.4377 (t0 0.4478, t1 0.4276) | 5.1 min | lr 5.00e-04
+10725.6s 77 [ 178.5 min] W1_gru512 epoch 4: train loss 1.3296 | val 0-99 WP 0.4427 (t0 0.4525, t1 0.4329) | 5.1 min | lr 5.00e-04
+11029.6s 78 [ 183.5 min] W1_gru512 epoch 5: train loss 1.3188 | val 0-99 WP 0.4454 (t0 0.4520, t1 0.4388) | 5.1 min | lr 5.00e-04
+11332.6s 79 [ 188.6 min] W1_gru512 epoch 6: train loss 1.3015 | val 0-99 WP 0.4412 (t0 0.4461, t1 0.4362) | 5.0 min | lr 5.00e-04
+11634.5s 80 [ 193.6 min] W1_gru512 epoch 7: train loss 1.2425 | val 0-99 WP 0.4357 (t0 0.4366, t1 0.4348) | 5.0 min | lr 2.50e-04
+11937.7s 81 [ 198.7 min] W1_gru512 epoch 8: train loss 1.1514 | val 0-99 WP 0.4208 (t0 0.4185, t1 0.4230) | 5.1 min | lr 1.25e-04
+11937.7s 82 [ 198.7 min] W1_gru512: early stop (best epoch 5, WP 0.4454)
+12013.4s 83 [ 199.9 min] W1_gru512 BEST epoch 5: val 0-99 0.4454 | alone 100-299 0.4479 (t0 0.4504, t1 0.4454) | alone LOCKED 300-749 0.4574 (t0 0.4457, t1 0.4690)
+12033.6s 84 [ 200.3 min] W1_gru512 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 5.960464477539062e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.185604095458984e-06, "cpu_seconds_per_sequence_4_threads": 5.657315969467163}  -> 300 test sequences on CPU about 28.3 min
+12033.7s 85 [ 200.3 min] === H2_hindsight_s2: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 2, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'H2_hindsight_s2', 'aux_lags': [50, 100, 300], 'aux_w': 0.5, 'wavg': 0.999, 'budget_min': 90} | inputs 116 | outputs 8 | 952,840 weights (3.8 MB) | training sequences 5190
+12301.9s 86 [ 204.7 min] H2_hindsight_s2 epoch 1: train loss 1.8680 | val 0-99 WP 0.3986 (t0 0.4104, t1 0.3868) | 4.5 min | lr 1.00e-03
+12568.5s 87 [ 209.2 min] H2_hindsight_s2 epoch 2: train loss 1.6952 | val 0-99 WP 0.4304 (t0 0.4435, t1 0.4172) | 4.4 min | lr 1.00e-03
+12834.9s 88 [ 213.6 min] H2_hindsight_s2 epoch 3: train loss 1.6634 | val 0-99 WP 0.4378 (t0 0.4462, t1 0.4294) | 4.4 min | lr 1.00e-03
+13101.9s 89 [ 218.1 min] H2_hindsight_s2 epoch 4: train loss 1.6428 | val 0-99 WP 0.4460 (t0 0.4536, t1 0.4384) | 4.4 min | lr 1.00e-03
+13368.1s 90 [ 222.5 min] H2_hindsight_s2 epoch 5: train loss 1.6264 | val 0-99 WP 0.4475 (t0 0.4563, t1 0.4388) | 4.4 min | lr 1.00e-03
+13636.2s 91 [ 227.0 min] H2_hindsight_s2 epoch 6: train loss 1.6119 | val 0-99 WP 0.4488 (t0 0.4555, t1 0.4421) | 4.5 min | lr 1.00e-03
+13903.8s 92 [ 231.4 min] H2_hindsight_s2 epoch 7: train loss 1.6001 | val 0-99 WP 0.4475 (t0 0.4543, t1 0.4406) | 4.5 min | lr 1.00e-03
+14171.8s 93 [ 235.9 min] H2_hindsight_s2 epoch 8: train loss 1.5624 | val 0-99 WP 0.4376 (t0 0.4438, t1 0.4315) | 4.5 min | lr 5.00e-04
+14438.7s 94 [ 240.4 min] H2_hindsight_s2 epoch 9: train loss 1.4116 | val 0-99 WP 0.4289 (t0 0.4337, t1 0.4241) | 4.5 min | lr 2.50e-04
+14438.7s 95 [ 240.4 min] H2_hindsight_s2: early stop (best epoch 6, WP 0.4488)
+14474.2s 96 [ 241.0 min] H2_hindsight_s2 BEST epoch 6: val 0-99 0.4488 | alone 100-299 0.4424 (t0 0.4456, t1 0.4391) | alone LOCKED 300-749 0.4537 (t0 0.4434, t1 0.4640)
+14485.5s 97 [ 241.1 min] H2_hindsight_s2 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.1324882507324219e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 1.239776611328125e-05, "cpu_seconds_per_sequence_4_threads": 2.7960004806518555}  -> 300 test sequences on CPU about 14.0 min
+14485.9s 98 [ 241.1 min] === T2_tcn192: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'rnn': 'tcn', 'hidden': 192, 'layers': 0, 'ema': False, 'loss': 'mse', 'name': 'T2_tcn192', 'levels': 11, 'budget_min': 120} | inputs 116 | outputs 2 | 1,723,010 weights (6.9 MB) | training sequences 5190
+15082.3s 99 [ 251.1 min] T2_tcn192 epoch 1: train loss 1.4367 | val 0-99 WP 0.3895 (t0 0.3995, t1 0.3796) | 9.9 min | lr 1.00e-03
+15676.9s 100 [ 261.0 min] T2_tcn192 epoch 2: train loss 1.3903 | val 0-99 WP 0.3945 (t0 0.4042, t1 0.3849) | 9.9 min | lr 1.00e-03
+16264.0s 101 [ 270.8 min] T2_tcn192 epoch 3: train loss 1.3781 | val 0-99 WP 0.4044 (t0 0.4105, t1 0.3983) | 9.8 min | lr 1.00e-03
+16846.7s 102 [ 280.5 min] T2_tcn192 epoch 4: train loss 1.3670 | val 0-99 WP 0.4037 (t0 0.4065, t1 0.4009) | 9.7 min | lr 1.00e-03
+17429.7s 103 [ 290.2 min] T2_tcn192 epoch 5: train loss 1.3477 | val 0-99 WP 0.4065 (t0 0.4070, t1 0.4061) | 9.7 min | lr 5.00e-04
+18012.4s 104 [ 299.9 min] T2_tcn192 epoch 6: train loss 1.3408 | val 0-99 WP 0.4231 (t0 0.4300, t1 0.4163) | 9.7 min | lr 5.00e-04
+18594.8s 105 [ 309.6 min] T2_tcn192 epoch 7: train loss 1.3347 | val 0-99 WP 0.4221 (t0 0.4293, t1 0.4150) | 9.7 min | lr 5.00e-04
+19177.6s 106 [ 319.3 min] T2_tcn192 epoch 8: train loss 1.3138 | val 0-99 WP 0.4322 (t0 0.4381, t1 0.4262) | 9.7 min | lr 2.50e-04
+19760.8s 107 [ 329.1 min] T2_tcn192 epoch 9: train loss 1.2989 | val 0-99 WP 0.4280 (t0 0.4290, t1 0.4270) | 9.7 min | lr 2.50e-04
+20344.5s 108 [ 338.8 min] T2_tcn192 epoch 10: train loss 1.2789 | val 0-99 WP 0.4170 (t0 0.4185, t1 0.4156) | 9.7 min | lr 1.25e-04
+20927.8s 109 [ 348.5 min] T2_tcn192 epoch 11: train loss 1.2553 | val 0-99 WP 0.4145 (t0 0.4198, t1 0.4091) | 9.7 min | lr 6.25e-05
+20927.8s 110 [ 348.5 min] T2_tcn192: early stop (best epoch 8, WP 0.4322)
+20977.1s 111 [ 349.3 min] T2_tcn192 BEST epoch 8: val 0-99 0.4322 | alone 100-299 0.4242 (t0 0.4261, t1 0.4223) | alone LOCKED 300-749 0.4520 (t0 0.4442, t1 0.4598)
+21007.6s 112 [ 349.8 min] T2_tcn192 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 8.344650268554688e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 1.2516975402832031e-06, "cpu_seconds_per_sequence_4_threads": 0.8517823219299316}  -> 300 test sequences on CPU about 4.3 min
+21008.0s 113 [ 349.9 min] ALL DONE
+21008.0s 114 [ 349.9 min]   H1_hindsight: val0-99 0.4479 | 100-299 0.4275 | locked 0.4438 | epochs 7 | CPU 2.80 s/seq
+21008.0s 115 [ 349.9 min]   T1_tcn128: val0-99 0.4317 | 100-299 0.4296 | locked 0.4465 | epochs 7 | CPU 0.50 s/seq
+21008.0s 116 [ 349.9 min]   R1_b3_reg: val0-99 0.4476 | 100-299 0.4416 | locked 0.4501 | epochs 7 | CPU 2.88 s/seq
+21008.0s 117 [ 349.9 min]   W1_gru512: val0-99 0.4454 | 100-299 0.4479 | locked 0.4574 | epochs 5 | CPU 5.66 s/seq
+21008.0s 118 [ 349.9 min]   H2_hindsight_s2: val0-99 0.4488 | 100-299 0.4424 | locked 0.4537 | epochs 6 | CPU 2.80 s/seq
+21008.0s 119 [ 349.9 min]   T2_tcn192: val0-99 0.4322 | 100-299 0.4242 | locked 0.4520 | epochs 8 | CPU 0.85 s/seq
+21017.5s 120 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+21017.5s 121 cells[i][c] = re.sub('\\\\\|', '|', cell)
+21017.8s 122 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+21017.8s 123 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+21019.6s 124 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+21019.7s 125 [NbConvertApp] Writing 50900 bytes to __notebook__.ipynb
+21022.2s 126 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+21023.1s 127 [NbConvertApp] Writing 453584 bytes to __results__.html

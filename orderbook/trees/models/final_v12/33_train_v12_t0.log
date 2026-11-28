@@ -1,0 +1,89 @@
+7.3s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.3s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.3s	3	0.00s - to python to disable frozen modules.
+7.3s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.9s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.9s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.9s	7	0.00s - to python to disable frozen modules.
+7.9s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.1s	9	lightgbm 4.6.0 | CPUs: 4
+14.3s	10	/kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet {'t0': '/kaggle/input/datasets/kaggle-user/iml-final-v11/model_t0.txt', 't1': '/kaggle/input/datasets/kaggle-user/iml-final-v11/model_t1.txt'}
+14.3s	11	Writing metric.py
+14.3s	12	Writing features.py
+14.3s	13	Writing data.py
+14.5s	14	Writing mlp.py
+14.5s	15	Writing model.py
+14.5s	16	Writing postproc.py
+44.3s	17	  100 sequences loaded
+70.8s	18	  200 sequences loaded
+96.8s	19	  300 sequences loaded
+123.4s	20	  400 sequences loaded
+149.7s	21	  500 sequences loaded
+176.3s	22	  600 sequences loaded
+203.4s	23	  700 sequences loaded
+230.0s	24	  800 sequences loaded
+256.3s	25	  900 sequences loaded
+282.4s	26	  1000 sequences loaded
+308.9s	27	  1100 sequences loaded
+334.6s	28	  1200 sequences loaded
+360.4s	29	  1300 sequences loaded
+386.6s	30	  1400 sequences loaded
+412.2s	31	  1500 sequences loaded
+438.2s	32	  1600 sequences loaded
+465.0s	33	  1700 sequences loaded
+491.0s	34	  1800 sequences loaded
+517.4s	35	  1900 sequences loaded
+544.2s	36	  2000 sequences loaded
+570.7s	37	  2100 sequences loaded
+597.5s	38	  2200 sequences loaded
+625.9s	39	  2300 sequences loaded
+653.3s	40	  2400 sequences loaded
+681.0s	41	  2500 sequences loaded
+709.5s	42	  2600 sequences loaded
+736.4s	43	  2700 sequences loaded
+762.8s	44	  2800 sequences loaded
+789.8s	45	  2900 sequences loaded
+816.7s	46	  3000 sequences loaded
+843.4s	47	  3100 sequences loaded
+870.8s	48	  3200 sequences loaded
+898.3s	49	  3300 sequences loaded
+926.0s	50	  3400 sequences loaded
+952.9s	51	  3500 sequences loaded
+980.8s	52	  3600 sequences loaded
+1007.4s	53	  3700 sequences loaded
+1034.7s	54	  3800 sequences loaded
+1062.1s	55	  3900 sequences loaded
+1089.4s	56	  4000 sequences loaded
+1116.2s	57	  4100 sequences loaded
+1143.9s	58	  4200 sequences loaded
+1171.5s	59	  4300 sequences loaded
+1198.7s	60	  4400 sequences loaded
+1227.5s	61	  4500 sequences loaded
+1255.2s	62	  4600 sequences loaded
+1282.1s	63	  4700 sequences loaded
+1309.7s	64	  4800 sequences loaded
+1336.9s	65	  4900 sequences loaded
+1364.5s	66	  5000 sequences loaded
+1391.7s	67	  5100 sequences loaded
+1416.6s	68	train part: (6451170, 600) 15.5 GB 1400s
+1441.4s	69	  100 sequences loaded
+1466.1s	70	  200 sequences loaded
+1491.0s	71	  300 sequences loaded
+1516.4s	72	  400 sequences loaded
+1541.6s	73	  500 sequences loaded
+1566.7s	74	  600 sequences loaded
+1591.1s	75	  700 sequences loaded
+1603.3s	76	validation part: (932250, 600) 2.2 GB 1587s
+1603.3s	77	5190 + 750 sequences, 7,383,420 rows
+4932.8s	78	model_v12_t0.txt: t0, 1062 trees, 3119s, 7.7 MB
+4946.2s	79	model_v12_t0.txt: correlation with the validated model 0.9735 | spread ratio 1.003 | rows 79,600
+4948.8s	80	model_v12_t0.txt: row by row vs batch max diff 5.90e-08
+4948.8s	81	saved: ['model_v12_t0.txt']
+4953.4s	82	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+4953.4s	83	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+4953.5s	84	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+4953.5s	85	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+4954.3s	86	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+4954.4s	87	[NbConvertApp] Writing 108733 bytes to __notebook__.ipynb
+4957.0s	88	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+4957.7s	89	[NbConvertApp] Writing 651036 bytes to __results__.html

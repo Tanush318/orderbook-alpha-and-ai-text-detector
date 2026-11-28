@@ -1,0 +1,57 @@
+shift = min(KS vs training humans, KS vs training chat machines): how far the test sits from BOTH classes
+           feature      group  dropped_in_v4  KS_vs_train_humans  KS_vs_train_chat  shift
+       rep_trigram repetition           True               0.247             0.288  0.247
+        rep_bigram repetition           True               0.292             0.245  0.245
+            ttr200    lexical          False               0.376             0.243  0.243
+          hapax200    lexical          False               0.392             0.209  0.209
+      rep_word_max repetition           True               0.198             0.203  0.198
+       sent_len_cv  sentences           True               0.200             0.167  0.167
+      sent_len_std  sentences           True               0.160             0.216  0.160
+    cap_word_share       case           True               0.249             0.157  0.157
+           n_chars     length           True               0.210             0.154  0.154
+      sent_len_max  sentences           True               0.147             0.191  0.147
+         log_words     length           True               0.149             0.145  0.145
+  upper_char_share       case           True               0.307             0.143  0.143
+           para_pw     layout          False               0.709             0.134  0.134
+          colon_pw      punct          False               0.148             0.123  0.123
+          comma_pw      punct          False               0.238             0.119  0.119
+       dblspace_pw     layout          False               0.115             0.118  0.115
+  short_word_share      words          False               0.271             0.112  0.112
+           dash_pw      punct          False               0.105             0.102  0.102
+          lines_pw     layout          False               0.273             0.099  0.099
+     line_len_mean     layout          False               0.264             0.095  0.095
+    other_punct_pw      punct          False               0.093             0.165  0.093
+   pronoun_i_share    lexical          False               0.088             0.102  0.088
+        zlib_ratio repetition           True               0.086             0.112  0.086
+        stop_share    lexical          False               0.102             0.073  0.073
+           semi_pw      punct          False               0.113             0.069  0.069
+      word_len_std      words          False               0.115             0.067  0.067
+   long_word_share      words          False               0.134             0.062  0.062
+     sent_len_mean  sentences           True               0.062             0.069  0.062
+          paren_pw      punct          False               0.198             0.061  0.061
+           excl_pw      punct          False               0.051             0.113  0.051
+         period_pw      punct          False               0.107             0.050  0.050
+ pronoun_you_share    lexical          False               0.048             0.065  0.048
+     word_len_mean      words          False               0.173             0.047  0.047
+         log_sents  sentences           True               0.047             0.153  0.047
+  lower_sent_start       case           True               0.061             0.046  0.046
+       digit_share      punct          False               0.214             0.039  0.039
+      starts_space     layout          False               0.162             0.030  0.030
+          quest_pw      punct          False               0.035             0.025  0.025
+           apos_pw      punct          False               0.024             0.028  0.024
+          quote_pw      punct          False               0.023             0.069  0.023
+allcaps_word_share       case           True               0.148             0.011  0.011
+   uniq_sent_share repetition           True               0.007             0.014  0.007
+       trail_space     layout          False               0.055             0.004  0.004
+
+mean shift, groups dropped in v4: 0.126 | groups kept: 0.082
+per group (mean shift):
+group
+repetition    0.157
+length        0.150
+lexical       0.132
+sentences     0.117
+case          0.089
+layout        0.080
+words         0.072
+punct         0.065

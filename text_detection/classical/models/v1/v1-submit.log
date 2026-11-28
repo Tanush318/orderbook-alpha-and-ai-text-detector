@@ -1,0 +1,98 @@
+8.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 3 0.00s - to python to disable frozen modules.
+8.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 7 0.00s - to python to disable frozen modules.
+9.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.1s 9 Writing tdata.py
+10.1s 10 Writing tmetric.py
+10.1s 11 Writing tsplit.py
+10.1s 12 Writing tnorm.py
+10.2s 13 Writing tmodel.py
+10.2s 14 Writing tfeat.py
+10.2s 15 Writing taug.py
+10.3s 16 Writing tfmodel.py
+10.3s 17 Writing tdeberta.py
+10.3s 18 Writing official_metric.py
+24.5s 19 notebook 04 — blend, started 2026-11-19 22:11
+24.6s 20 device: cuda (Tesla T4)
+48.0s 21 train metadata loaded: 725,550 rows
+49.0s 22 notebook 02 scores loaded: split1 192,535 rows
+49.3s 23 loaded /kaggle/input/notebooks/kaggle-user/03-deberta/val_scores_03.npz: 38,507 rows
+49.4s 24 common validation texts with all model scores: 38,507
+49.6s 25 
+49.6s 26 -- Standalone model baselines on validation set --
+49.6s 27 A_sub (LightGBM)      tpr@5%fpr = 0.8973
+49.7s 28 B_sub (LightGBM)      tpr@5%fpr = 0.8508
+49.7s 29 TF-IDF                tpr@5%fpr = 0.6447
+49.8s 30 DeBERTa-v3-small      tpr@5%fpr = 0.9237
+49.8s 31 Validation sources split: half 1 = 20,044 rows | half 2 = 18,463 rows
+91.8s 32 
+91.8s 33 Optimal blend weights (chosen on half 1):
+91.8s 34 DeBERTa: 0.6 | A_sub: 0.4 | B_sub: 0.0 | TF-IDF: 0.0
+91.8s 35 half-1 score (search objective): 0.9558
+91.8s 36 half-2 score (honest judge):     0.9641
+91.8s 37 full validation score:           0.9585
+91.8s 38 
+91.8s 39 -- Per-attack breakdown (best blend) --
+91.8s 40 attack  n_machine      tpr  n_human      fpr
+91.8s 41 alternative_spelling       1046 0.959847      180 0.044444
+91.8s 42 article_deletion       1063 0.965193      180 0.027778
+91.8s 43 homoglyph       1087 0.973321      180 0.044444
+91.8s 44 insert_paragraphs       1104 0.962862      180 0.211111
+91.8s 45 none      21126 0.967907     3521 0.038625
+91.8s 46 number       1063 0.965193      180 0.022222
+91.8s 47 paraphrase       1108 0.740975      180 0.200000
+91.8s 48 perplexity_misspelling       1079 0.960148      180 0.038889
+91.8s 49 synonym       1045 0.926316      180 0.011111
+91.8s 50 upper_lower       1075 0.963721      180 0.044444
+91.8s 51 whitespace       1090 0.984404      180 0.033333
+91.8s 52 zero_width_space       1120 0.961607      180 0.044444
+91.8s 53 
+91.8s 54 -- Per-domain breakdown (best blend) --
+91.8s 55 domain  n_machine      tpr  n_human      fpr
+91.8s 56 abstracts       2160 0.992593      360 0.050000
+91.8s 57 books       2442 0.999590      407 0.049140
+91.8s 58 news      16554 0.922375     2759 0.049656
+91.8s 59 poetry       2466 0.996756      411 0.038929
+91.8s 60 recipes       2742 0.998541      457 0.048140
+91.8s 61 reddit       2724 0.987151      454 0.048458
+91.8s 62 reviews       1548 0.993540      258 0.046512
+91.8s 63 wiki       2370 0.995359      395 0.048101
+98.5s 64 LightGBM A: 413 trees | LightGBM B: 576 trees
+98.7s 65 Loading DeBERTa from local checkpoint: /kaggle/input/notebooks/kaggle-user/03-deberta/deberta_03
+188.1s 66 DeBERTa loaded: 141,895,681 parameters
+188.7s 67 Loaded test file: /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv with 4,367 texts
+226.4s 68 DeBERTa scored 4,367 texts in 36.7s
+238.0s 69 Features + LightGBM scored in 11.6s
+248.1s 70 TF-IDF scored in 10.1s
+248.1s 71 
+248.1s 72 SUCCESS: Written /kaggle/working/submission.csv with 4,367 rows (245.6 KB)
+248.1s 73 First 10 rows of submission:
+248.1s 74 id    score
+248.1s 75 d7a7a3cc-8c3d-4f16-9293-de8fc88b2875 0.523059
+248.1s 76 70eb9a0a-9626-4ae6-85e8-18fac0433cbd 0.427204
+248.1s 77 14aa4e71-9d3c-4dec-80a6-1f933d6c51e3 0.063430
+248.1s 78 e4163207-d094-4996-82f0-ee99731c9452 0.195809
+248.1s 79 59001ac9-4063-49bc-a5b0-0a2d35d14880 0.433204
+248.1s 80 b91dddd9-1389-4372-a341-738c837a7935 0.069201
+248.1s 81 90624fe3-6b82-46c9-982f-b0f1423674a6 0.838218
+248.1s 82 93550840-067f-4cfc-8e1f-d3d9849acfb5 0.650676
+248.1s 83 d1711cbd-2106-419e-840d-31b5397a7623 0.860545
+248.1s 84 fa97002c-fcba-4167-b5a9-ca5fedf165da 0.063110
+248.1s 85 
+248.1s 86 === Compliance Summary ===
+248.1s 87 Disk size: 320.6 MB (Limit: 800 MB) -> PASS
+248.1s 88 Parameters: 142,542,165 (142.5M) (Limit: 200M) -> PASS
+248.2s 89 
+248.2s 90 Total notebook time: 3.7 min
+253.8s 91 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+253.8s 92 cells[i][c] = re.sub('\\\\\|', '|', cell)
+254.0s 93 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+254.0s 94 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+254.7s 95 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+254.8s 96 [NbConvertApp] Writing 97435 bytes to __notebook__.ipynb
+257.3s 97 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+258.0s 98 [NbConvertApp] Writing 588325 bytes to __results__.html

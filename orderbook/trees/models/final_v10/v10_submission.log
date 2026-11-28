@@ -1,0 +1,8 @@
+(Kaggle log of v10_submit, 17 Nov; public LB 0.43990 (= v9, same models); runtime 5 min 3 s; debugger/nbconvert warnings left out)
+22.5s	governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency); fallback t0 250 / t1 350; emergency t0 150 / t1 200
+22.8s	sequences in the test file: 75
+24.9s	warm-up done in 2.1s (not counted in the governor's timing)
+113.0s	  25/75 row groups, 88s elapsed, ~264s projected total
+200.7s	  50/75 row groups, 176s elapsed, ~264s projected total
+287.9s	  75/75 row groups, 263s elapsed, ~263s projected total
+287.9s	done in 263s, 1,492,575 predictions | governor: no switch (full model for every sequence)

@@ -1,0 +1,12 @@
+(Kaggle log of v7_submission, 16 Nov; debugger warnings left out) Public LB 0.44067. Notebook runtime 9 min 39 s.
+17.4s	9	pip exit code: 0 | pyarrow version in use: 23.0.1
+18.9s	13	models: /kaggle/input/datasets/kaggle-user/iml-final-full16/model_t0.txt /kaggle/input/datasets/kaggle-user/iml-final-full16/model_t1.txt | info: /kaggle/input/datasets/kaggle-user/iml-final-full16/model_info.json | mlp: /kaggle/input/datasets/kaggle-user/iml-final-full16/mlp.npz
+18.9s	14	test features: /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet
+26.9s	16	LightGBM: t0 = average of 1 model(s), trees [495], features [600] | t1 = average of 1 model(s), trees [467], features [640] | 962 trees in total | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+27.1s	17	governor: limit 40 min | fallback: LightGBM: t0 = average of 1 model(s), trees [250], features [640] | t1 = average of 1 model(s), trees [350], features [640] | 600 trees in total | MLP: 600 features, blend weight of LightGBM [0.7, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+27.1s	18	sequences in the test file: 75
+206.1s	19	  25/75 row groups, 179s elapsed, ~537s projected total
+381.8s	20	  50/75 row groups, 355s elapsed, ~532s projected total
+557.7s	21	  75/75 row groups, 531s elapsed, ~531s projected total
+557.7s	22	done in 531s, 1,492,575 predictions | governor switched: no
+567.7s	23	(1492575, 3)

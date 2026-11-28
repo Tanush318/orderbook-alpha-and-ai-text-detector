@@ -1,0 +1,14 @@
+{
+ "version": "slow_specialist",
+ "seed": 42,
+ "slow_units": [
+  0.657,
+  0.469
+ ],
+ "trees": [
+  293,
+  213
+ ],
+ "route_T": 4,
+ "n_train_seq": 3781
+}

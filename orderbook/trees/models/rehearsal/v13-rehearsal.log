@@ -1,0 +1,13 @@
+(v13 rehearsal, 22 Nov, Kaggle, dataset iml-final-v13; key lines copied from the Kaggle log)
+stand-in: 6,000,000 rows, 5,970,300 predictions to make, built in 45s
+LightGBM: t0 = average of 1 model(s), trees [1319], features [600] | t1 = average of 1 model(s), trees [1337], features [640] | 2656 trees in total | MLP + LINEAR: weights trees/MLP/linear t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | MEMORY: transition table, 697,900 keys, w [0.1, 0.05] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency)
+sequences in the test file: 300
+prediction mode: batched per sequence on 4 CPU threads
+warm-up done in 2.7s (not counted in the governor's timing)
+  25/300 row groups, 76s elapsed, ~911s projected total
+  150/300 row groups, 468s elapsed, ~936s projected total
+  300/300 row groups, 939s elapsed, ~939s projected total
+done in 942s, 5,970,300 predictions | governor: no switch (full model for every sequence)
+(5970300, 3)
+REHEARSAL TOTAL: 16.6 min from the start of the model code to submission.csv written (5,970,300 rows) | the 25 Nov window is 60 min

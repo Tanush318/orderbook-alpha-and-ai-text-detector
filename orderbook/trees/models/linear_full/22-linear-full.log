@@ -1,0 +1,30 @@
+9.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 3 0.00s - to python to disable frozen modules.
+9.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.8s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.8s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.8s 7 0.00s - to python to disable frozen modules.
+9.8s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+18.0s 9 lightgbm 4.6.0 | CPUs: 4
+18.2s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-final-full16/mlp.npz
+18.2s 11 Writing metric.py
+18.3s 12 Writing features.py
+18.3s 13 Writing data.py
+18.3s 14 Writing mlp.py
+18.3s 15 Writing postproc.py
+441.8s 16 train.parquet: 1000 sequences, 421s
+868.7s 17 train.parquet: 2000 sequences, 848s
+1300.7s 18 train.parquet: 3000 sequences, 1280s
+1739.7s 19 train.parquet: 4000 sequences, 1719s
+2192.1s 20 train.parquet: 5000 sequences, 2171s
+2618.4s 21 saved linear.npz (56 kB) | 2598s
+2654.8s 22 Ridge on validation 100-199 (fitted on them too): WP 0.4037 (t0 0.3949, t1 0.4125)
+2660.0s 23 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+2660.0s 24 cells[i][c] = re.sub('\\\\\|', '|', cell)
+2660.3s 25 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+2660.3s 26 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+2661.4s 27 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+2661.6s 28 [NbConvertApp] Writing 72764 bytes to __notebook__.ipynb
+2665.2s 29 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+2666.1s 30 [NbConvertApp] Writing 525614 bytes to __results__.html

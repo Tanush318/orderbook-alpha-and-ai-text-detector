@@ -1,0 +1,1 @@
+{"repos": [{"repoId": "openai-community/gpt2", "repoType": "model", "commitHash": "607a30d783dfa663caf39e06633721c8d4cfcd7e", "filePaths": ["model.safetensors", "generation_config.json", "vocab.json", "tokenizer.json", "tokenizer_config.json", "merges.txt", "config.json"]}]}

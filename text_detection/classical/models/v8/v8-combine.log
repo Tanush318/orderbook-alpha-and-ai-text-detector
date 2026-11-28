@@ -1,0 +1,44 @@
+8.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.9s 3 0.00s - to python to disable frozen modules.
+8.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.7s 7 0.00s - to python to disable frozen modules.
+9.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.0s 9 Writing tdata.py
+11.1s 10 Writing tmetric.py
+11.1s 11 Writing tsplit.py
+11.1s 12 Writing tnorm.py
+11.1s 13 Writing tmodel.py
+11.1s 14 Writing tfeat.py
+11.2s 15 Writing taug.py
+11.2s 16 Writing tfmodel.py
+11.2s 17 Writing official_metric.py
+896.1s 18 test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 842s
+1875.2s 19 TF-IDF all (validation side): 76,145 texts, 948s
+2790.9s 20 TF-IDF chat (validation side): 76,145 texts, 916s
+3678.1s 21 candidate  chat_only_val  all_val  paraphrase_tpr features trees
+3678.1s 22 PCH_tfCH         0.9845   0.8401          0.6755       35   281
+3678.1s 23 mlex_tfCH30         0.9766   0.8074          0.6235       30   431
+3678.1s 24 ENS         0.9755   0.8371          0.6240        -     -
+3678.1s 25 mlex_tfCH         0.9729   0.8029          0.5956       30   431
+3678.1s 26 mlex_m3_tfCH         0.9700   0.8027          0.5691       27   447
+3678.1s 27 P_tf         0.9582   0.9482          0.5796       35   353
+3678.1s 28 PCH_m_lexical_tf         0.9548   0.8123          0.5577       30   431
+3678.1s 29 validation cannot judge pruning-type changes (analysis 23 Nov): the public LB decides
+4865.0s 30 final P: 389 trees, 186,570 training rows
+4984.2s 31 final PCH: 310 trees, 186,570 training rows
+5106.8s 32 final MLEX: 475 trees, 186,570 training rows
+5226.4s 33 final MLEX_M3: 492 trees, 186,570 training rows
+5226.7s 34 Spearman P_tf vs v4 submission_P_tf.csv: 1.0
+5226.7s 35 rank agreement with PCH_m_lexical_tf on test: {'P_tf': np.float64(0.937), 'PCH_tfCH': np.float64(0.945), 'PCH_m_lexical_tf': np.float64(1.0), 'mlex_tfCH': np.float64(0.996), 'mlex_tfCH30': np.float64(0.991), 'mlex_m3_tfCH': np.float64(0.942), 'ENS': np.float64(0.986)}
+5226.9s 36 wrote 7 submission files | submission.csv = mlex_tfCH | saved models 64.1 MB | total 86.8 min
+5232.9s 37 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+5232.9s 38 cells[i][c] = re.sub('\\\\\|', '|', cell)
+5233.1s 39 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+5233.1s 40 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+5234.2s 41 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+5234.3s 42 [NbConvertApp] Writing 76921 bytes to __notebook__.ipynb
+5237.7s 43 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+5238.7s 44 [NbConvertApp] Writing 565426 bytes to __results__.html

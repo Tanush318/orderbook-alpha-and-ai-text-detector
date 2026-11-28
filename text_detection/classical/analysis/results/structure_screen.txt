@@ -1,0 +1,46 @@
+structure features for 125,320 + 4,367 texts in 40s
+
+=== 1. share of texts where the feature is > 0 ===
+                     human A  machine A   test
+bullet_line_share      0.006      0.081  0.145
+numbered_line_share    0.005      0.089  0.088
+heading_line_share     0.000      0.016  0.132
+bold_pw                0.005      0.007  0.226
+twospace_eol_share     0.001      0.015  0.087
+colon_eol_share        0.049      0.165  0.115
+list_run_max           0.011      0.110  0.152
+short_line_share       0.327      0.356  0.417
+
+machine A, share > 0 by generator:
+              bullet_line_share  numbered_line_share  heading_line_share  bold_pw  twospace_eol_share  colon_eol_share  list_run_max  short_line_share
+chatgpt                   0.130                0.131               0.000    0.000               0.000            0.135         0.132             0.288
+cohere                    0.014                0.083               0.005    0.003               0.006            0.083         0.092             0.364
+cohere-chat               0.068                0.120               0.010    0.008               0.002            0.267         0.138             0.327
+gpt2                      0.007                0.020               0.000    0.002               0.001            0.185         0.026             0.391
+gpt3                      0.004                0.115               0.000    0.001               0.000            0.119         0.119             0.329
+gpt4                      0.134                0.142               0.001    0.004               0.011            0.140         0.148             0.337
+llama-chat                0.167                0.149               0.001    0.001               0.001            0.239         0.184             0.444
+mistral                   0.075                0.037               0.100    0.006               0.000            0.148         0.090             0.515
+mistral-chat              0.127                0.142               0.001    0.002               0.006            0.183         0.154             0.333
+mpt                       0.016                0.024               0.027    0.036               0.015            0.120         0.037             0.258
+mpt-chat                  0.123                0.085               0.000    0.005               0.097            0.158         0.130             0.256
+
+=== 2. power (Set A, per-domain AUROC, better direction) and robustness (min Spearman over attacks) ===
+            feature      dir  dom_auc  min_rob      worst_attack
+  bullet_line_share +machine    0.536     0.08        paraphrase
+numbered_line_share +machine    0.541     0.09        paraphrase
+ heading_line_share +machine    0.508    -0.00        paraphrase
+            bold_pw +machine    0.500     0.28        paraphrase
+ twospace_eol_share +machine    0.507     0.65        whitespace
+    colon_eol_share +machine    0.557     0.11        paraphrase
+       list_run_max +machine    0.548     0.11        paraphrase
+   short_line_share +machine    0.493     0.86 insert_paragraphs
+
+=== 3. model gain (LightGBM, no rarity, 600 rounds; official grade on the validation side) ===
+('news', 'mistral-chat'): structure share of gain 0.033: {'bullet_line_share': 0.0, 'numbered_line_share': 0.0, 'heading_line_share': 0.0, 'bold_pw': 0.0, 'twospace_eol_share': 0.0, 'colon_eol_share': 0.011, 'list_run_max': 0.009, 'short_line_share': 0.012}
+('reddit', 'gpt4'): structure share of gain 0.029: {'bullet_line_share': 0.0, 'numbered_line_share': 0.001, 'heading_line_share': 0.0, 'bold_pw': 0.0, 'twospace_eol_share': 0.0, 'colon_eol_share': 0.007, 'list_run_max': 0.009, 'short_line_share': 0.012}
+                   split          model  tpr@5%fpr  auroc     n  paraphrase  insert_par_fpr(h)
+('news', 'mistral-chat') A (v3 columns)     0.9178 0.9823 33540       0.517              0.500
+('news', 'mistral-chat')  A + structure     0.8992 0.9813 33540       0.505              0.488
+      ('reddit', 'gpt4') A (v3 columns)     0.9227 0.9835 34737       0.742              0.737
+      ('reddit', 'gpt4')  A + structure     0.9246 0.9839 34737       0.752              0.737

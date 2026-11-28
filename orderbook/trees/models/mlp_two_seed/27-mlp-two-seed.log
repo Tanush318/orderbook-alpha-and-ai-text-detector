@@ -1,0 +1,116 @@
+8.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.0s 3 0.00s - to python to disable frozen modules.
+8.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.7s 7 0.00s - to python to disable frozen modules.
+8.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.1s 9 lightgbm 4.6.0 | CPUs: 4
+16.6s 10 scikit-learn 1.6.1 | /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz ['/kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3', '/kaggle/input/datasets/kaggle-user/iml-v4-models']
+16.6s 11 Writing metric.py
+16.6s 12 Writing features.py
+16.6s 13 Writing data.py
+16.6s 14 Writing mlp.py
+16.7s 15 Writing model.py
+16.7s 16 Writing postproc.py
+19.0s 17 795 features in the union | v3 t0 trees 495 | v4 t1 trees 467
+92.7s 18 100 sequences loaded
+164.5s 19 200 sequences loaded
+235.6s 20 300 sequences loaded
+308.1s 21 400 sequences loaded
+381.1s 22 500 sequences loaded
+453.1s 23 600 sequences loaded
+526.4s 24 700 sequences loaded
+598.9s 25 800 sequences loaded
+672.1s 26 900 sequences loaded
+746.0s 27 1000 sequences loaded
+820.9s 28 1100 sequences loaded
+896.0s 29 1200 sequences loaded
+970.4s 30 1300 sequences loaded
+1045.4s 31 1400 sequences loaded
+1120.5s 32 1500 sequences loaded
+1194.9s 33 1600 sequences loaded
+1269.5s 34 1700 sequences loaded
+1343.3s 35 1800 sequences loaded
+1417.6s 36 1900 sequences loaded
+1492.4s 37 2000 sequences loaded
+1567.4s 38 2100 sequences loaded
+1642.6s 39 2200 sequences loaded
+1724.4s 40 2300 sequences loaded
+1803.8s 41 2400 sequences loaded
+1883.9s 42 2500 sequences loaded
+1964.6s 43 2600 sequences loaded
+2042.0s 44 2700 sequences loaded
+2119.8s 45 2800 sequences loaded
+2197.5s 46 2900 sequences loaded
+2275.3s 47 3000 sequences loaded
+2352.9s 48 3100 sequences loaded
+2434.1s 49 3200 sequences loaded
+2512.7s 50 3300 sequences loaded
+2593.1s 51 3400 sequences loaded
+2670.9s 52 3500 sequences loaded
+2751.0s 53 3600 sequences loaded
+2831.0s 54 3700 sequences loaded
+2910.7s 55 3800 sequences loaded
+2991.1s 56 3900 sequences loaded
+3070.3s 57 4000 sequences loaded
+3152.6s 58 4100 sequences loaded
+3229.5s 59 4200 sequences loaded
+3305.8s 60 4300 sequences loaded
+3382.7s 61 4400 sequences loaded
+3461.9s 62 4500 sequences loaded
+3542.0s 63 4600 sequences loaded
+3622.2s 64 4700 sequences loaded
+3702.6s 65 4800 sequences loaded
+3783.6s 66 4900 sequences loaded
+3865.8s 67 5000 sequences loaded
+3958.7s 68 5100 sequences loaded
+4037.7s 69 train (5164050, 600) 12.4 GB 4018s
+4070.8s 70 standardized, 4052s
+4094.4s 71 seed 42 pass  1, 23s
+4117.8s 72 seed 42 pass  2, 47s
+4140.5s 73 seed 42 pass  3, 69s
+4169.2s 74 seed 42 pass  4, 98s
+4201.8s 75 seed 42 pass  5, 131s
+4237.0s 76 seed 42 pass  6, 166s
+4273.8s 77 seed 42 pass  7, 203s
+4311.5s 78 seed 42 pass  8, 240s
+4352.9s 79 seed 42 pass  9, 282s
+4404.7s 80 seed 42 pass 10, 334s
+4427.8s 81 seed 7 pass  1, 23s
+4450.9s 82 seed 7 pass  2, 46s
+4473.7s 83 seed 7 pass  3, 69s
+4500.9s 84 seed 7 pass  4, 96s
+4531.4s 85 seed 7 pass  5, 127s
+4561.5s 86 seed 7 pass  6, 157s
+4591.0s 87 seed 7 pass  7, 186s
+4623.3s 88 seed 7 pass  8, 219s
+4682.8s 89 seed 7 pass  9, 278s
+4786.3s 90 seed 7 pass 10, 381s
+5130.6s 91 150 sequences, 344s
+5463.2s 92 300 sequences, 676s
+5794.3s 93 450 sequences, 1008s
+6126.3s 94 600 sequences, 1340s
+6468.3s 95 750 sequences, 1682s
+6469.3s 96 the two MLPs agree: corr t0 0.949, t1 0.949
+6469.6s 97 MLP seed 42          alone on 0-299: WP 0.3964 (t0 0.3951, t1 0.3976)
+6469.8s 98 MLP seed 7           alone on 0-299: WP 0.3908 (t0 0.3945, t1 0.3871)
+6469.8s 99 MLP average of both  alone on 0-299: WP 0.3987 (t0 0.4000, t1 0.3974)
+6471.1s 100 v9 recipe (trees 495/467 + one SWA MLP) on 0-299: 0.4384 | locked: WP 0.4446 (t0 0.4361, t1 0.4531)
+6489.5s 101 two MLPs + trees (345, 317): weights t0 (0.65, 0.25, 0.1), t1 (0.75, 0.25, -0.0) | on 0-299: 0.4367
+6507.5s 102 two MLPs + trees (395, 267): weights t0 (0.65, 0.25, 0.1), t1 (0.75, 0.25, -0.0) | on 0-299: 0.4360
+6525.6s 103 two MLPs + trees (295, 367): weights t0 (0.7, 0.25, 0.05), t1 (0.75, 0.25, -0.0) | on 0-299: 0.4371
+6525.6s 104 
+6525.6s 105 chosen on 0-299: trees (295, 367), weights [(0.7, 0.25, 0.05), (0.75, 0.25, -0.0)]
+6525.6s 106 LOCKED 300-749: two MLPs + fewer trees (equal time) vs v9 recipe WP 0.4439 (t0 0.4346, t1 0.4532) | gain: score -0.0007 [-0.0013, +0.0000] | t0 -0.0015 [-0.0025, -0.0003] | t1 +0.0001 [-0.0007, +0.0009]
+6544.1s 107 (for the record) one MLP + the same fewer trees vs v9 recipe = the price of the cut WP 0.4436 (t0 0.4341, t1 0.4530) | gain: score -0.0010 [-0.0016, -0.0004] | t0 -0.0020 [-0.0029, -0.0009] | t1 -0.0000 [-0.0006, +0.0006]
+6562.1s 108 (for the record) two MLPs + all trees vs v9 recipe = NOT affordable in time WP 0.4448 (t0 0.4365, t1 0.4531) | gain: score +0.0003 [-0.0002, +0.0008] | t0 +0.0005 [-0.0002, +0.0012] | t1 +0.0001 [-0.0003, +0.0005]
+6567.7s 109 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6567.7s 110 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6568.0s 111 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6568.0s 112 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6569.1s 113 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6569.3s 114 [NbConvertApp] Writing 119828 bytes to __notebook__.ipynb
+6572.8s 115 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6573.9s 116 [NbConvertApp] Writing 697701 bytes to __results__.html

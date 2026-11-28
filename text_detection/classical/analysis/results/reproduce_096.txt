@@ -1,0 +1,14 @@
+loaded 725,550 training texts, 4,367 test | 22s
+train pool 474,827 | validation 250,723 | LightGBM rows 137,853 (humans 15,317)   [hers: 474,827 / 250,723 / 137,853 (15,317)]
+word table 100,263 words [hers 100,263] | 57s
+features done | 260s
+TF-IDF on 76,585 texts [hers 76,585] in 614s
+  LightGBM: best 315 trees -> refit with 346 on 137,853 rows (balanced=False)
+R0_recipe: validation LightGBM 0.9143 | TF-IDF 0.8211 | blend 0.9492 | chat-only 0.9817
+  LightGBM: best 229 trees -> refit with 252 on 137,853 rows (balanced=True)
+R1_balanced: validation LightGBM 0.9136 | TF-IDF 0.8211 | blend 0.9468 | chat-only 0.9797
+her validation: {'lgb': 0.9143, 'tfidf': 0.8211, 'blend': 0.9492, 'chat': 0.9817}
+first 10 test scores, ours R0: [0.581177, 0.745958, 0.088436, 0.224456, 0.453263, 0.021433, 0.868102, 0.503046, 0.865033, 0.06714]
+                    hers     : [0.581177, 0.745958, 0.088436, 0.224456, 0.453263, 0.021433, 0.868102, 0.503046, 0.865033, 0.06714]
+max |diff| first 10: 0.000000
+  LightGBM: best 623 trees -> refit with 685 on 186,570 rows (balanced=False)

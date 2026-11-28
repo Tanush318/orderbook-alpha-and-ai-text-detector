@@ -1,0 +1,104 @@
+9.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.7s 3 0.00s - to python to disable frozen modules.
+9.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.6s 7 0.00s - to python to disable frozen modules.
+10.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+19.1s 9 lightgbm 4.6.0 | CPUs: 4
+19.1s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet
+19.1s 11 /kaggle/input/competitions/iml-project-tabular/validation.parquet
+19.1s 12 Writing metric.py
+19.1s 13 Writing features.py
+19.1s 14 Writing data.py
+19.2s 15 Writing model.py
+19.2s 16 number of features: 452
+20.9s 17 train row groups: 5190 | using 800
+49.4s 18 100 sequences loaded
+77.0s 19 200 sequences loaded
+104.1s 20 300 sequences loaded
+130.9s 21 400 sequences loaded
+157.3s 22 500 sequences loaded
+183.9s 23 600 sequences loaded
+210.7s 24 700 sequences loaded
+237.3s 25 800 sequences loaded
+238.6s 26 train: (1592000, 452) 2.9 GB 217s
+264.2s 27 100 sequences loaded
+288.5s 28 100 sequences loaded
+314.0s 29 200 sequences loaded
+315.4s 30 early-stop: (497500, 452) | report: (1990000, 452) 294s total
+373.5s 31 Training until validation scores don't improve for 100 rounds
+412.7s 32 [50]	es's wpearson: 0.377912
+451.6s 33 [100]	es's wpearson: 0.3833
+490.5s 34 [150]	es's wpearson: 0.388331
+526.6s 35 [200]	es's wpearson: 0.38995
+566.2s 36 [250]	es's wpearson: 0.390904
+598.0s 37 [300]	es's wpearson: 0.391071
+627.6s 38 [350]	es's wpearson: 0.39183
+657.8s 39 [400]	es's wpearson: 0.393539
+690.5s 40 [450]	es's wpearson: 0.394183
+721.3s 41 [500]	es's wpearson: 0.393744
+748.9s 42 [550]	es's wpearson: 0.394006
+775.8s 43 [600]	es's wpearson: 0.392305
+786.8s 44 Early stopping, best iteration is:
+786.8s 45 [519]	es's wpearson: 0.394835
+786.8s 46 t0: best #trees = 519, 471s
+857.9s 47 Training until validation scores don't improve for 100 rounds
+898.8s 48 [50]	es's wpearson: 0.347319
+938.3s 49 [100]	es's wpearson: 0.362776
+975.7s 50 [150]	es's wpearson: 0.367725
+1010.1s 51 [200]	es's wpearson: 0.369844
+1044.4s 52 [250]	es's wpearson: 0.372031
+1075.5s 53 [300]	es's wpearson: 0.373041
+1106.8s 54 [350]	es's wpearson: 0.375069
+1136.8s 55 [400]	es's wpearson: 0.374238
+1165.9s 56 [450]	es's wpearson: 0.375023
+1169.1s 57 Early stopping, best iteration is:
+1169.1s 58 [356]	es's wpearson: 0.375625
+1169.1s 59 t1: best #trees = 356, 382s
+1240.5s 60 VALIDATION WP = 0.3739   (t0 = 0.3715, t1 = 0.3763)
+1240.5s 61 reference GRU on public test: 0.421 (t0 0.393, t1 0.449)
+1240.6s 62 --- top features for t0:
+1240.6s 63 i0_p3                0.062
+1240.6s 64 i0_p3_ema10          0.048
+1240.6s 65 i0_v4                0.017
+1240.6s 66 i0_p8_ema10          0.012
+1240.6s 67 i0_p3_ema100         0.011
+1240.6s 68 i0_p0                0.010
+1240.6s 69 i0_v15               0.010
+1240.6s 70 step                 0.009
+1240.6s 71 i0_v21               0.009
+1240.6s 72 i0_v19               0.009
+1240.6s 73 i0_dv1_ema10         0.009
+1240.6s 74 i1_dv1_ema10         0.008
+1240.6s 75 i0_v20_ema1000       0.008
+1240.6s 76 i0_v0                0.008
+1240.6s 77 a7_ema1000           0.007
+1240.6s 78 --- top features for t1:
+1240.6s 79 i0_p20_ema10         0.056
+1240.6s 80 i0_p16               0.035
+1240.6s 81 i0_p15               0.023
+1240.6s 82 i0_p19               0.015
+1240.6s 83 i0_v0                0.014
+1240.6s 84 i0_p14               0.013
+1240.6s 85 i0_dv1               0.013
+1240.6s 86 i1_dp2_ema10         0.013
+1240.6s 87 i0_dv1_ema10         0.012
+1240.6s 88 i0_v4                0.012
+1240.6s 89 i0_dp2_ema10         0.010
+1240.6s 90 i0_v15               0.010
+1240.6s 91 i0_p21               0.009
+1240.6s 92 step                 0.009
+1240.6s 93 i0_dv2_ema10         0.009
+1240.7s 94 model size on disk: 6.4 MB
+1252.9s 95 row-by-row vs batch max diff: 5.96e-08  ->  OK
+1252.9s 96 247 us/row | 24.7 ms per 100 rows | projected 24.7 min for 300 sequences
+1257.9s 97 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1257.9s 98 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1258.2s 99 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1258.2s 100 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1259.3s 101 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1259.4s 102 [NbConvertApp] Writing 37364 bytes to __notebook__.ipynb
+1262.9s 103 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1263.7s 104 [NbConvertApp] Writing 368711 bytes to __results__.html

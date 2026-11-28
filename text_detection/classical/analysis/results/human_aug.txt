@@ -1,0 +1,35 @@
+real insert_paragraphs attack: 3778 pairs, median share of sentence ends turned into a blank line 0.364 (mean 0.324) -> augmentation p = 0.364
+s1: 11,096 human training texts augmented | 131s
+{'split': 's1', 'variant': 'best recipe', 'grade': 0.9682, 'fpr_h_insert_par': np.float64(0.786), 'fpr_h_paraphrase': np.float64(0.236), 'fpr_h_none': np.float64(0.033), 'tpr_m_none': np.float64(0.982), 'tpr_m_paraphrase': np.float64(0.673)} | 132s
+{'split': 's1', 'variant': '+ human insert-paragraph copies', 'grade': 0.8907, 'fpr_h_insert_par': np.float64(0.179), 'fpr_h_paraphrase': np.float64(0.281), 'fpr_h_none': np.float64(0.042), 'tpr_m_none': np.float64(0.907), 'tpr_m_paraphrase': np.float64(0.67)} | 137s
+{'split': 's1', 'variant': '+ copies + paragraph-shape features', 'grade': 0.9626, 'fpr_h_insert_par': np.float64(0.262), 'fpr_h_paraphrase': np.float64(0.416), 'fpr_h_none': np.float64(0.041), 'tpr_m_none': np.float64(0.975), 'tpr_m_paraphrase': np.float64(0.833)} | 143s
+{'split': 's1', 'variant': '+ Set B attacked humans x5 weight', 'grade': 0.9662, 'fpr_h_insert_par': np.float64(0.702), 'fpr_h_paraphrase': np.float64(0.202), 'fpr_h_none': np.float64(0.035), 'tpr_m_none': np.float64(0.982), 'tpr_m_paraphrase': np.float64(0.652)} | 144s
+{'split': 's1', 'variant': '+ copies + Set B humans x5', 'grade': 0.8842, 'fpr_h_insert_par': np.float64(0.167), 'fpr_h_paraphrase': np.float64(0.303), 'fpr_h_none': np.float64(0.043), 'tpr_m_none': np.float64(0.901), 'tpr_m_paraphrase': np.float64(0.677)} | 149s
+s2: 10,973 human training texts augmented | 273s
+{'split': 's2', 'variant': 'best recipe', 'grade': 0.8882, 'fpr_h_insert_par': np.float64(0.653), 'fpr_h_paraphrase': np.float64(0.313), 'fpr_h_none': np.float64(0.032), 'tpr_m_none': np.float64(0.883), 'tpr_m_paraphrase': np.float64(0.681)} | 274s
+{'split': 's2', 'variant': '+ human insert-paragraph copies', 'grade': 0.7664, 'fpr_h_insert_par': np.float64(0.137), 'fpr_h_paraphrase': np.float64(0.41), 'fpr_h_none': np.float64(0.038), 'tpr_m_none': np.float64(0.749), 'tpr_m_paraphrase': np.float64(0.707)} | 279s
+{'split': 's2', 'variant': '+ copies + paragraph-shape features', 'grade': 0.8254, 'fpr_h_insert_par': np.float64(0.147), 'fpr_h_paraphrase': np.float64(0.422), 'fpr_h_none': np.float64(0.04), 'tpr_m_none': np.float64(0.818), 'tpr_m_paraphrase': np.float64(0.69)} | 284s
+{'split': 's2', 'variant': '+ Set B attacked humans x5 weight', 'grade': 0.8826, 'fpr_h_insert_par': np.float64(0.558), 'fpr_h_paraphrase': np.float64(0.301), 'fpr_h_none': np.float64(0.036), 'tpr_m_none': np.float64(0.877), 'tpr_m_paraphrase': np.float64(0.69)} | 286s
+{'split': 's2', 'variant': '+ copies + Set B humans x5', 'grade': 0.7539, 'fpr_h_insert_par': np.float64(0.116), 'fpr_h_paraphrase': np.float64(0.337), 'fpr_h_none': np.float64(0.04), 'tpr_m_none': np.float64(0.738), 'tpr_m_paraphrase': np.float64(0.704)} | 291s
+
+split                             variant  grade  fpr_h_insert_par  fpr_h_paraphrase  fpr_h_none  tpr_m_none  tpr_m_paraphrase
+   s1                         best recipe 0.9682             0.786             0.236       0.033       0.982             0.673
+   s1     + human insert-paragraph copies 0.8907             0.179             0.281       0.042       0.907             0.670
+   s1 + copies + paragraph-shape features 0.9626             0.262             0.416       0.041       0.975             0.833
+   s1   + Set B attacked humans x5 weight 0.9662             0.702             0.202       0.035       0.982             0.652
+   s1          + copies + Set B humans x5 0.8842             0.167             0.303       0.043       0.901             0.677
+   s2                         best recipe 0.8882             0.653             0.313       0.032       0.883             0.681
+   s2     + human insert-paragraph copies 0.7664             0.137             0.410       0.038       0.749             0.707
+   s2 + copies + paragraph-shape features 0.8254             0.147             0.422       0.040       0.818             0.690
+   s2   + Set B attacked humans x5 weight 0.8826             0.558             0.301       0.036       0.877             0.690
+   s2          + copies + Set B humans x5 0.7539             0.116             0.337       0.040       0.738             0.704
+
+mean over both splits:
+                                      grade  fpr_h_insert_par  fpr_h_paraphrase  tpr_m_none
+variant                                                                                    
+best recipe                          0.9282            0.7195            0.2745      0.9325
++ Set B attacked humans x5 weight    0.9244            0.6300            0.2515      0.9295
++ copies + paragraph-shape features  0.8940            0.2045            0.4190      0.8965
++ human insert-paragraph copies      0.8286            0.1580            0.3455      0.8280
++ copies + Set B humans x5           0.8191            0.1415            0.3200      0.8195
+DONE 4.9 min

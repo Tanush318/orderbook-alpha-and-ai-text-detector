@@ -1,0 +1,25 @@
+v13 + ONE network (share chosen on 100-299; LOCKED 300-749 verdict):
+  share a = [0.45 0.4 ]  A1_gru128_raw                            0.4555 (t0 0.4451, t1 0.4659) | gain +0.0081 [+0.0047, +0.0125]  t0 +0.0077  t1 +0.0085
+      choosing 100-299: 0.4471 vs v13 0.4375
+  share a = [0.4  0.35]  A2_gru256_ema                            0.4558 (t0 0.4451, t1 0.4666) | gain +0.0084 [+0.0061, +0.0109]  t0 +0.0077  t1 +0.0092
+      choosing 100-299: 0.4440 vs v13 0.4375
+  share a = [0.45 0.45]  A3_gru256_ema_pearson                    0.4529 (t0 0.4414, t1 0.4644) | gain +0.0054 [+0.0029, +0.0074]  t0 +0.0039  t1 +0.0070
+      choosing 100-299: 0.4447 vs v13 0.4375
+  share a = [0.1 0.1]  B1_lstm256_ema                           0.4487 (t0 0.4382, t1 0.4592) | gain +0.0013 [+0.0006, +0.0021]  t0 +0.0007  t1 +0.0018
+      choosing 100-299: 0.4379 vs v13 0.4375
+  share a = [0.05 0.05]  B2_gru384x3_ema                          0.4478 (t0 0.4376, t1 0.4580) | gain +0.0004 [-0.0001, +0.0010]  t0 +0.0002  t1 +0.0006
+      choosing 100-299: 0.4376 vs v13 0.4375
+  share a = [0.55 0.45]  B3_gru256_raw                            0.4602 (t0 0.4496, t1 0.4707) | gain +0.0128 [+0.0094, +0.0173]  t0 +0.0122  t1 +0.0134
+      choosing 100-299: 0.4493 vs v13 0.4375
+
+Top network AVERAGES blended with v13, by the choosing score 100-299:
+  0.4501  A1_gru128_raw+B3_gru256_raw
+  0.4500  A1_gru128_raw+A3_gru256_ema_pearson+B3_gru256_raw
+  0.4495  A1_gru128_raw+A2_gru256_ema+B3_gru256_raw
+  0.4495  A1_gru128_raw+A2_gru256_ema+A3_gru256_ema_pearson+B3_gru256_raw
+  0.4493  B3_gru256_raw
+
+CHOSEN on 100-299: v13 + average of ('A1_gru128_raw', 'B3_gru256_raw'), share a = [0.55 0.5 ]
+  LOCKED: v13 + chosen average                     0.4597 (t0 0.4490, t1 0.4704) | gain +0.0123 [+0.0088, +0.0166]  t0 +0.0116  t1 +0.0130
+  per kind (locked): 0.125: 0.599 -> 0.613 (55 seqs) | 0.241: 0.524 -> 0.539 (63 seqs) | 0.469: 0.366 -> 0.378 (147 seqs) | 0.657: 0.259 -> 0.279 (185 seqs)
+  record, the chosen average WITHOUT v13: networks only                            0.4525 (t0 0.4419, t1 0.4631) | gain +0.0051 [-0.0015, +0.0132]  t0 +0.0045  t1 +0.0057

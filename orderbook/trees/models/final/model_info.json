@@ -1,0 +1,17 @@
+{
+ "version": "final_v5try1_with_governor_v2",
+ "description": "primary = the v5 try 1 model (public LB 0.43321): t0 v3 (495 trees), t1 v4 (467 trees), MLP weight 0.2; fallback (only if the run is projected over limit_min): t0 v4@250 (LightGBM weight 0.7), t1 v4@350 (weight 0.8). Fallback costs -0.0016 on the locked sequences; chosen on validation seqs 0-299 from speed_table.npz",
+ "use_mlp": true,
+ "blend_w_lgb": [0.8, 0.8],
+ "governor": {
+  "limit_min": 40,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [0.7, 0.8],
+   "ensemble": {
+    "t0": [{"file": "model_t0_fallback.txt", "trees": 250}],
+    "t1": [{"file": "model_t1.txt", "trees": 350}]
+   }
+  }
+ }
+}

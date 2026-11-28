@@ -1,0 +1,67 @@
+=== 1. Where does the test sit? (medians; 'pos' = test median as a position between human (0) and machine (1)) ===
+           feature   human  machine       test     pos  test_pct_in_human  test_pct_in_machine
+           n_chars   7.191    7.233   7.359000   4.068              0.700                0.588
+         log_words   5.416    5.421   5.533000  26.449              0.642                0.569
+     word_len_mean   4.645    4.785   4.844000   1.419              0.668                0.544
+      word_len_std   2.376    2.446   2.492000   1.644              0.611                0.540
+   long_word_share   0.128    0.145   0.151000   1.336              0.619                0.529
+  short_word_share   0.397    0.381   0.359000   2.365              0.256                0.383
+            ttr200   0.612    0.625   0.670000   4.480              0.841                0.632
+          hapax200   0.450    0.472   0.535000   3.945              0.863                0.642
+        stop_share   0.428    0.428   0.415000 119.955              0.430                0.437
+   pronoun_i_share   0.000    0.000   0.000000     NaN              0.000                0.000
+ pronoun_you_share   0.000    0.000   0.000000     NaN              0.000                0.000
+         log_sents   2.485    2.398   2.565000  -0.920              0.537                0.546
+     sent_len_mean  21.091   21.000  21.726999  -7.000              0.545                0.540
+      sent_len_std   9.475    7.047   7.984000   0.614              0.346                0.579
+       sent_len_cv   0.469    0.358   0.380000   0.808              0.310                0.534
+      sent_len_max  42.000   35.000  37.000000   0.714              0.353                0.538
+          comma_pw   0.050    0.050   0.062000 -30.872              0.668                0.667
+         period_pw   0.049    0.048   0.046000   2.558              0.403                0.443
+           excl_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+          quest_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+           semi_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+          colon_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+           apos_pw   0.009    0.008   0.009000   0.592              0.484                0.513
+          quote_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+          paren_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+           dash_pw   0.009    0.007   0.010000  -0.288              0.520                0.617
+       digit_share   0.003    0.002   0.000000   2.043              0.000                0.000
+    other_punct_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+  upper_char_share   0.033    0.027   0.022000   2.102              0.248                0.329
+    cap_word_share   0.134    0.120   0.098000   2.600              0.286                0.338
+allcaps_word_share   0.000    0.000   0.000000     NaN              0.000                0.000
+  lower_sent_start   0.000    0.000   0.000000     NaN              0.000                0.000
+          lines_pw   0.012    0.020   0.022000   1.230              0.600                0.550
+           para_pw   0.000    0.014   0.013000   0.933              1.000                0.472
+       dblspace_pw   0.000    0.000   0.000000     NaN              0.000                0.000
+     line_len_mean 510.000  293.375 268.571014   1.114              0.402                0.453
+       trail_space   0.000    0.000   0.000000     NaN              0.000                0.000
+      starts_space   0.000    0.000   0.000000     NaN              0.000                0.000
+        zlib_ratio   0.514    0.516   0.519000   2.781              0.543                0.518
+        rep_bigram   0.074    0.076   0.045000 -12.919              0.228                0.344
+       rep_trigram   0.013    0.017   0.006000  -2.013              0.267                0.328
+   uniq_sent_share   1.000    1.000   1.000000     NaN              0.030                0.076
+      rep_word_max   0.024    0.025   0.020000  -4.477              0.308                0.323
+
+share of texts with ANY blank line ('\n\n'): human 0.0 | machine 0.695 | test 0.709
+
+=== 2. Test texts, by kind (first 120 chars of 12 random texts) ===
+'It’s genuinely heartening to see how much LGBTQ+ cinema has progressed over the part 30 years. When the genre was new, m'
+'In halls where whispers twirl like threads of silk,  \nBeneath the glow of chandeliers, they dance,  \nEach gown a story, '
+'This stylish psychological thriller is a slow-burning game of manipulation, and it rewards patience. The film builds its'
+'Matt Brannock was once a celebrated professional football player, a star whose career was cut short by injury. Now he ho'
+'Feature selection in very-high-dimensional settings, where the number of candidate features reaches tens or hundreds of '
+'I’ve always read the “Heart of the Ocean” as more than just a ridiculously expensive necklace — it feels like a symbol o'
+'**English Fish Pie Recipe**\n\nEnglish Fish Pie, often known as "Hachis en Poisson," is a delightful dessert that includes'
+'#### Ιngrеdіеnts\n\n**Fоr thе Сrіsру Сhісkеn:**\n- 1 роund (450g) bоnеlеss, skіnlеss сhісkеn thіghs\n- 1 сuр buttеrmіlk (оr '
+'Residents at a care home in Hampshire have embraced a new wave of excitement as they participate in a unique racing chal'
+'Stаrtіng а nеw sсhооl уеаr саn brіng а mіх оf ехсіtеmеnt аnd wоrrу, аnd fоr mаnу сhіldrеn thе nеrvеs аrrіvе wеll bеfоrе '
+'The clock unbuttons slowly in the hall,  \nand dusk, that patient guest, sits by the pane.  \nA kettle breathes. The woode'
+"In the quiet whisper of dawn's first glow,  \nWhere shadows blend and soft winds flow,  \nA solitary figure shakes off the"
+
+=== 3. Model scores on test vs validation ===
+Spearman agreement between models ON TEST:  A vs DeBERTa 0.767 | A vs B 0.956
+Spearman agreement ON VALIDATION:            A vs DeBERTa 0.625
+A+TFIDF: validation -> 0.799 of texts above the 5%-FPR threshold (true machine share 0.857) 
+DeBERTa: validation -> 0.802 of texts above the 5%-FPR threshold (true machine share 0.857) | test -> 0.605

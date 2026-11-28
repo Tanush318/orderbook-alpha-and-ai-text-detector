@@ -1,0 +1,23 @@
+05_postprocess on Kaggle (v3 models, 300 validation sequences, every scored row). Key lines of the log.
+
+trees: [495, 454]
+predicted (300, 19901, 2) in 422s
+v3 as it is, ES  (0-99):    WP 0.4336 (t0 0.4444, t1 0.4228)
+v3 as it is, REP (100-299): WP 0.4290 (t0 0.4275, t1 0.4306)
+ span  t0_es  t0_rep  t1_es  t1_rep
+    1 0.4444  0.4275 0.4228  0.4306
+    2 0.4436  0.4266 0.4215  0.4298
+    3 0.4414  0.4240 0.4189  0.4273
+    4 0.4392  0.4213 0.4162  0.4247
+    6 0.4350  0.4165 0.4115  0.4200
+    8 0.4314  0.4123 0.4075  0.4160
+   12 0.4251  0.4054 0.4006  0.4093
+   16 0.4198  0.3997 0.3949  0.4038
+   24 0.4112  0.3904 0.3855  0.3950
+   32 0.4043  0.3829 0.3779  0.3880
+chosen on ES -> span for t0: 1 | span for t1: 1
+mixing, chosen on ES -> b for t0: -0.05 (ES 0.4444 -> 0.4446) | b for t1: 0.1 (ES 0.4228 -> 0.4245)
+REP: + smoothing + mixing          WP 0.4279 (t0 0.4261, t1 0.4297) | gain: score -0.0011 [-0.0022, -0.0000] | t0 -0.0014 [-0.0024, -0.0004] | t1 -0.0009 [-0.0026, +0.0010]
+REP: 300 trees per model           WP 0.4260 (t0 0.4256, t1 0.4264) | gain: score -0.0019 [-0.0035, -0.0005] | t0 -0.0005 [-0.0031, +0.0018] | t1 -0.0034 [-0.0053, -0.0016]
+REP: 400 trees per model           WP 0.4268 (t0 0.4252, t1 0.4283) | gain: score -0.0012 [-0.0022, -0.0003] | t0 -0.0009 [-0.0025, +0.0005] | t1 -0.0014 [-0.0024, -0.0005]
+(the two "fewer trees" lines are measured against the mixed predictions, 0.4279)

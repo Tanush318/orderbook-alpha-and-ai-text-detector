@@ -1,0 +1,11 @@
+(Kaggle log of the notebook "v5_submission", version 1, 16 Nov; debugger warnings left out)
+15.4s	9	pip exit code: 0 | pyarrow version in use: 23.0.1
+16.7s	13	models: /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_t0.txt /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_t1.txt | info: /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_info.json | mlp: /kaggle/input/datasets/kaggle-user/iml-v5-submission/mlp.npz
+16.7s	14	test features: /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet
+22.2s	16	LightGBM: t0 model 600 features, t1 model 640 features, trees [495, 467] | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg')
+254.8s	17	  25/75 row groups, 232s elapsed, ~697s projected total
+487.7s	18	  50/75 row groups, 465s elapsed, ~698s projected total
+719.6s	19	  75/75 row groups, 697s elapsed, ~697s projected total
+719.6s	20	done in 697s, 1,492,575 predictions
+729.6s	21	(1492575, 3)
+NOTE: line 16 shows the OLD model code (no "average of 2 model(s)"), so model_t0_b.txt was ignored. Public LB 0.43321.

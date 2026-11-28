@@ -1,0 +1,23 @@
+(Kaggle log of 25_more_trees, 17 Nov; loading lines left out)
+2064.7s	66	t0: train (6451170, 600) 15.5 GB, 2044s
+2867.2s	68	[100]	es's wpearson: 0.430181
+3220.3s	69	[200]	es's wpearson: 0.439061
+3544.3s	70	[300]	es's wpearson: 0.443559
+3837.8s	71	[400]	es's wpearson: 0.444976
+4091.6s	73	[390]	es's wpearson: 0.445435   (best)
+4091.6s	74	t0: best number of trees 390 (old count 495), 4071s
+7542.1s	126	t1: train (6451170, 640) 16.5 GB, 3450s
+8469.9s	128	[100]	es's wpearson: 0.407273
+8847.6s	129	[200]	es's wpearson: 0.417064
+9188.2s	130	[300]	es's wpearson: 0.421554
+9496.5s	131	[400]	es's wpearson: 0.424007
+9777.0s	132	[500]	es's wpearson: 0.42357
+9873.5s	134	[436]	es's wpearson: 0.424405   (best)
+9873.5s	135	t1: best number of trees 436 (old count 467), 5781s
+10440.4s	136	=== t0: 390 trees vs 495 (-105 trees, about -2.3 min on the full test)
+  100-299 / LOCKED / ALL: gain +0.0000 [+0.0000, +0.0000]   <- not a measurement (see note)
+11151.3s	140	=== t1: 436 trees vs 467 (-31 trees, about -0.7 min on the full test)
+  100-299 / LOCKED / ALL: gain +0.0000 [+0.0000, +0.0000]   <- not a measurement (see note)
+NOTE: lgb.train with early stopping returns a booster that keeps only the trees up to the best iteration, so asking it for
+"495 trees" silently used all 390. The +0.0000 lines compare the model with itself. The real finding is the early-stopping
+curve: with more rows, the best tree counts are LOWER than the old ones (t0 390 < 495, t1 436 < 467), so more trees cannot help.

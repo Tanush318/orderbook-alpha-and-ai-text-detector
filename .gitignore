@@ -1,0 +1,13 @@
+# raw data (see DATA.md)
+*.parquet
+orderbook/data/*.npz
+text_detection/data/kaggle/*.csv
+orderbook/starter/
+
+# caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+catboost_info/
+*.zip

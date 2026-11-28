@@ -1,0 +1,179 @@
+6.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+6.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+6.9s 3 0.00s - to python to disable frozen modules.
+6.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+7.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.5s 7 0.00s - to python to disable frozen modules.
+7.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.5s 9 Writing gru_train.py
+15.4s 10 [   0.0 min] device: cuda Tesla T4 | torch 2.11.0+cu130
+15.7s 11 [   0.0 min] train: /kaggle/input/datasets/kaggle-user/tabular/train.parquet | validation: /kaggle/input/datasets/kaggle-user/tabular/validation.parquet
+17.4s 12 [   0.0 min] disk free in /tmp/unc: 2700.0 GB, RAM available 31.3 GB -> training sequences 5190 of 5190 (23.3 GB float16, on disk)
+208.1s 13 [   3.2 min]   loaded 500/5190 sequences of train.parquet
+397.9s 14 [   6.4 min]   loaded 1000/5190 sequences of train.parquet
+588.2s 15 [   9.6 min]   loaded 1500/5190 sequences of train.parquet
+779.2s 16 [  12.7 min]   loaded 2000/5190 sequences of train.parquet
+971.5s 17 [  15.9 min]   loaded 2500/5190 sequences of train.parquet
+1163.5s 18 [  19.1 min]   loaded 3000/5190 sequences of train.parquet
+1355.5s 19 [  22.3 min]   loaded 3500/5190 sequences of train.parquet
+1547.9s 20 [  25.5 min]   loaded 4000/5190 sequences of train.parquet
+1738.1s 21 [  28.7 min]   loaded 4500/5190 sequences of train.parquet
+1930.8s 22 [  31.9 min]   loaded 5000/5190 sequences of train.parquet
+2004.1s 23 [  33.2 min] train loaded
+2064.1s 24 [  34.1 min]   loaded 500/650 sequences of validation.parquet
+2079.0s 25 [  34.4 min] validation loaded: early stopping 100 seqs, final predictions 650 seqs
+2080.1s 26 [  34.4 min] === S1_b3w: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 1, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S1_b3w', 'budget_min': 70, 'wavg': 0.999} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+2339.0s 27 /usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py:1449: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+2339.0s 28 result = _VF.gru(
+2339.0s 29 
+2339.0s 30 /usr/local/lib/python3.13/dist-packages/torch/nn/modules/rnn.py:1449: UserWarning: RNN module weights are not part of single contiguous chunk of memory. This means they need to be compacted at every call, possibly greatly increasing memory usage. To compact weights again call flatten_parameters(). (Triggered internally at /pytorch/aten/src/ATen/native/cudnn/RNN.cpp:1479.)
+2339.0s 31 result = _VF.gru(
+2344.5s 32 [  38.8 min] S1_b3w epoch 1: train loss 1.4352 | val 0-99 WP 0.3911 (t0 0.4015, t1 0.3808) | 4.3 min | lr 1.00e-03
+2593.8s 33 [  43.0 min] S1_b3w epoch 2: train loss 1.3683 | val 0-99 WP 0.4257 (t0 0.4382, t1 0.4132) | 4.2 min | lr 1.00e-03
+2841.0s 34 [  47.1 min] S1_b3w epoch 3: train loss 1.3494 | val 0-99 WP 0.4355 (t0 0.4446, t1 0.4265) | 4.1 min | lr 1.00e-03
+3089.0s 35 [  51.2 min] S1_b3w epoch 4: train loss 1.3384 | val 0-99 WP 0.4408 (t0 0.4492, t1 0.4325) | 4.1 min | lr 1.00e-03
+3336.4s 36 [  55.4 min] S1_b3w epoch 5: train loss 1.3280 | val 0-99 WP 0.4417 (t0 0.4484, t1 0.4351) | 4.1 min | lr 1.00e-03
+3584.8s 37 [  59.5 min] S1_b3w epoch 6: train loss 1.3142 | val 0-99 WP 0.4429 (t0 0.4489, t1 0.4368) | 4.1 min | lr 1.00e-03
+3833.7s 38 [  63.6 min] S1_b3w epoch 7: train loss 1.3031 | val 0-99 WP 0.4383 (t0 0.4451, t1 0.4315) | 4.1 min | lr 1.00e-03
+4083.0s 39 [  67.8 min] S1_b3w epoch 8: train loss 1.2567 | val 0-99 WP 0.4343 (t0 0.4406, t1 0.4279) | 4.2 min | lr 5.00e-04
+4332.7s 40 [  72.0 min] S1_b3w epoch 9: train loss 1.1978 | val 0-99 WP 0.4244 (t0 0.4297, t1 0.4191) | 4.2 min | lr 2.50e-04
+4332.7s 41 [  72.0 min] S1_b3w: early stop (best epoch 6, WP 0.4429)
+4369.9s 42 [  72.6 min] S1_b3w BEST epoch 6: val 0-99 0.4429 | alone 100-299 0.4459 (t0 0.4468, t1 0.4449) | alone LOCKED 300-749 0.4544 (t0 0.4449, t1 0.4639)
+4380.8s 43 [  72.8 min] S1_b3w CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 9.5367431640625e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.230307579040527e-06, "cpu_seconds_per_sequence_4_threads": 2.7255210876464844}  -> 300 test sequences on CPU about 13.6 min
+4381.2s 44 [  72.8 min] === S2_b3: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 2, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S2_b3', 'budget_min': 70} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+4631.3s 45 [  76.9 min] S2_b3 epoch 1: train loss 1.4319 | val 0-99 WP 0.3956 (t0 0.4132, t1 0.3780) | 4.2 min | lr 1.00e-03
+4882.1s 46 [  81.1 min] S2_b3 epoch 2: train loss 1.3708 | val 0-99 WP 0.3999 (t0 0.4112, t1 0.3887) | 4.2 min | lr 1.00e-03
+5133.4s 47 [  85.3 min] S2_b3 epoch 3: train loss 1.3527 | val 0-99 WP 0.4191 (t0 0.4305, t1 0.4076) | 4.2 min | lr 1.00e-03
+5384.8s 48 [  89.5 min] S2_b3 epoch 4: train loss 1.3384 | val 0-99 WP 0.4118 (t0 0.4312, t1 0.3923) | 4.2 min | lr 1.00e-03
+5635.5s 49 [  93.7 min] S2_b3 epoch 5: train loss 1.3084 | val 0-99 WP 0.4402 (t0 0.4488, t1 0.4315) | 4.2 min | lr 5.00e-04
+5886.7s 50 [  97.9 min] S2_b3 epoch 6: train loss 1.2866 | val 0-99 WP 0.4440 (t0 0.4548, t1 0.4332) | 4.2 min | lr 5.00e-04
+6137.9s 51 [ 102.0 min] S2_b3 epoch 7: train loss 1.2610 | val 0-99 WP 0.4378 (t0 0.4468, t1 0.4288) | 4.2 min | lr 5.00e-04
+6389.7s 52 [ 106.2 min] S2_b3 epoch 8: train loss 1.1929 | val 0-99 WP 0.4206 (t0 0.4241, t1 0.4171) | 4.2 min | lr 2.50e-04
+6641.4s 53 [ 110.4 min] S2_b3 epoch 9: train loss 1.1171 | val 0-99 WP 0.3926 (t0 0.3844, t1 0.4009) | 4.2 min | lr 1.25e-04
+6641.4s 54 [ 110.4 min] S2_b3: early stop (best epoch 6, WP 0.4440)
+6678.3s 55 [ 111.1 min] S2_b3 BEST epoch 6: val 0-99 0.4440 | alone 100-299 0.4332 (t0 0.4333, t1 0.4331) | alone LOCKED 300-749 0.4410 (t0 0.4307, t1 0.4513)
+6689.2s 56 [ 111.2 min] S2_b3 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.0728836059570312e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.424022674560547e-06, "cpu_seconds_per_sequence_4_threads": 2.7404892444610596}  -> 300 test sequences on CPU about 13.7 min
+6689.5s 57 [ 111.2 min] === S3_b3w: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 3, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S3_b3w', 'budget_min': 70, 'wavg': 0.999} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+6941.2s 58 [ 115.4 min] S3_b3w epoch 1: train loss 1.4356 | val 0-99 WP 0.3906 (t0 0.3999, t1 0.3813) | 4.2 min | lr 1.00e-03
+7192.7s 59 [ 119.6 min] S3_b3w epoch 2: train loss 1.3736 | val 0-99 WP 0.4275 (t0 0.4379, t1 0.4170) | 4.2 min | lr 1.00e-03
+7444.5s 60 [ 123.8 min] S3_b3w epoch 3: train loss 1.3519 | val 0-99 WP 0.4348 (t0 0.4444, t1 0.4252) | 4.2 min | lr 1.00e-03
+7696.6s 61 [ 128.0 min] S3_b3w epoch 4: train loss 1.3394 | val 0-99 WP 0.4394 (t0 0.4471, t1 0.4317) | 4.2 min | lr 1.00e-03
+7950.1s 62 [ 132.2 min] S3_b3w epoch 5: train loss 1.3266 | val 0-99 WP 0.4396 (t0 0.4457, t1 0.4334) | 4.2 min | lr 1.00e-03
+8204.1s 63 [ 136.5 min] S3_b3w epoch 6: train loss 1.3177 | val 0-99 WP 0.4444 (t0 0.4506, t1 0.4383) | 4.2 min | lr 1.00e-03
+8458.3s 64 [ 140.7 min] S3_b3w epoch 7: train loss 1.3057 | val 0-99 WP 0.4402 (t0 0.4447, t1 0.4357) | 4.2 min | lr 1.00e-03
+8711.4s 65 [ 144.9 min] S3_b3w epoch 8: train loss 1.2612 | val 0-99 WP 0.4339 (t0 0.4358, t1 0.4319) | 4.2 min | lr 5.00e-04
+8964.7s 66 [ 149.2 min] S3_b3w epoch 9: train loss 1.1976 | val 0-99 WP 0.4247 (t0 0.4246, t1 0.4248) | 4.2 min | lr 2.50e-04
+8964.7s 67 [ 149.2 min] S3_b3w: early stop (best epoch 6, WP 0.4444)
+8999.5s 68 [ 149.7 min] S3_b3w BEST epoch 6: val 0-99 0.4444 | alone 100-299 0.4414 (t0 0.4409, t1 0.4419) | alone LOCKED 300-749 0.4509 (t0 0.4406, t1 0.4612)
+9011.0s 69 [ 149.9 min] S3_b3w CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 9.5367431640625e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 3.993511199951172e-06, "cpu_seconds_per_sequence_4_threads": 2.870105028152466}  -> 300 test sequences on CPU about 14.4 min
+9011.1s 70 [ 149.9 min] === S4_b3: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 4, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S4_b3', 'budget_min': 70} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+9264.7s 71 [ 154.2 min] S4_b3 epoch 1: train loss 1.4370 | val 0-99 WP 0.3923 (t0 0.4063, t1 0.3784) | 4.2 min | lr 1.00e-03
+9519.4s 72 [ 158.4 min] S4_b3 epoch 2: train loss 1.3713 | val 0-99 WP 0.4188 (t0 0.4338, t1 0.4038) | 4.2 min | lr 1.00e-03
+9773.4s 73 [ 162.6 min] S4_b3 epoch 3: train loss 1.3517 | val 0-99 WP 0.4266 (t0 0.4334, t1 0.4198) | 4.2 min | lr 1.00e-03
+10025.5s 74 [ 166.8 min] S4_b3 epoch 4: train loss 1.3408 | val 0-99 WP 0.4245 (t0 0.4301, t1 0.4189) | 4.2 min | lr 1.00e-03
+10277.9s 75 [ 171.0 min] S4_b3 epoch 5: train loss 1.3105 | val 0-99 WP 0.4345 (t0 0.4390, t1 0.4300) | 4.2 min | lr 5.00e-04
+10531.1s 76 [ 175.3 min] S4_b3 epoch 6: train loss 1.2910 | val 0-99 WP 0.4342 (t0 0.4311, t1 0.4373) | 4.2 min | lr 5.00e-04
+10783.0s 77 [ 179.5 min] S4_b3 epoch 7: train loss 1.2423 | val 0-99 WP 0.4266 (t0 0.4254, t1 0.4279) | 4.2 min | lr 2.50e-04
+11036.0s 78 [ 183.7 min] S4_b3 epoch 8: train loss 1.1844 | val 0-99 WP 0.4011 (t0 0.3932, t1 0.4090) | 4.2 min | lr 1.25e-04
+11036.0s 79 [ 183.7 min] S4_b3: early stop (best epoch 5, WP 0.4345)
+11072.8s 80 [ 184.3 min] S4_b3 BEST epoch 5: val 0-99 0.4345 | alone 100-299 0.4381 (t0 0.4407, t1 0.4354) | alone LOCKED 300-749 0.4489 (t0 0.4375, t1 0.4604)
+11083.9s 81 [ 184.5 min] S4_b3 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.1920928955078125e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 3.3080577850341797e-06, "cpu_seconds_per_sequence_4_threads": 2.6535727977752686}  -> 300 test sequences on CPU about 13.3 min
+11084.2s 82 [ 184.5 min] === S5_b3w: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 5, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S5_b3w', 'budget_min': 70, 'wavg': 0.999} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+11337.3s 83 [ 188.7 min] S5_b3w epoch 1: train loss 1.4348 | val 0-99 WP 0.3917 (t0 0.4042, t1 0.3791) | 4.2 min | lr 1.00e-03
+11590.0s 84 [ 192.9 min] S5_b3w epoch 2: train loss 1.3677 | val 0-99 WP 0.4258 (t0 0.4380, t1 0.4136) | 4.2 min | lr 1.00e-03
+11843.0s 85 [ 197.1 min] S5_b3w epoch 3: train loss 1.3514 | val 0-99 WP 0.4374 (t0 0.4483, t1 0.4266) | 4.2 min | lr 1.00e-03
+12095.5s 86 [ 201.3 min] S5_b3w epoch 4: train loss 1.3435 | val 0-99 WP 0.4417 (t0 0.4510, t1 0.4323) | 4.2 min | lr 1.00e-03
+12348.8s 87 [ 205.6 min] S5_b3w epoch 5: train loss 1.3282 | val 0-99 WP 0.4457 (t0 0.4555, t1 0.4360) | 4.2 min | lr 1.00e-03
+12601.4s 88 [ 209.8 min] S5_b3w epoch 6: train loss 1.3180 | val 0-99 WP 0.4509 (t0 0.4596, t1 0.4422) | 4.2 min | lr 1.00e-03
+12855.2s 89 [ 214.0 min] S5_b3w epoch 7: train loss 1.3069 | val 0-99 WP 0.4512 (t0 0.4573, t1 0.4450) | 4.2 min | lr 1.00e-03
+13108.2s 90 [ 218.2 min] S5_b3w epoch 8: train loss 1.2940 | val 0-99 WP 0.4481 (t0 0.4519, t1 0.4443) | 4.2 min | lr 1.00e-03
+13361.4s 91 [ 222.4 min] S5_b3w epoch 9: train loss 1.2422 | val 0-99 WP 0.4434 (t0 0.4457, t1 0.4411) | 4.2 min | lr 5.00e-04
+13614.3s 92 [ 226.7 min] S5_b3w epoch 10: train loss 1.1712 | val 0-99 WP 0.4264 (t0 0.4282, t1 0.4246) | 4.2 min | lr 2.50e-04
+13614.3s 93 [ 226.7 min] S5_b3w: early stop (best epoch 7, WP 0.4512)
+13650.7s 94 [ 227.3 min] S5_b3w BEST epoch 7: val 0-99 0.4512 | alone 100-299 0.4402 (t0 0.4407, t1 0.4396) | alone LOCKED 300-749 0.4539 (t0 0.4442, t1 0.4637)
+13661.7s 95 [ 227.4 min] S5_b3w CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.0728836059570312e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 7.62939453125e-06, "cpu_seconds_per_sequence_4_threads": 2.6994800567626953}  -> 300 test sequences on CPU about 13.5 min
+13661.8s 96 [ 227.4 min] === S6_b3: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 6, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S6_b3', 'budget_min': 70} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+13914.8s 97 [ 231.7 min] S6_b3 epoch 1: train loss 1.4303 | val 0-99 WP 0.4005 (t0 0.4110, t1 0.3900) | 4.2 min | lr 1.00e-03
+14168.1s 98 [ 235.9 min] S6_b3 epoch 2: train loss 1.3669 | val 0-99 WP 0.4217 (t0 0.4310, t1 0.4124) | 4.2 min | lr 1.00e-03
+14421.4s 99 [ 240.1 min] S6_b3 epoch 3: train loss 1.3491 | val 0-99 WP 0.4305 (t0 0.4363, t1 0.4248) | 4.2 min | lr 1.00e-03
+14674.7s 100 [ 244.3 min] S6_b3 epoch 4: train loss 1.3425 | val 0-99 WP 0.4235 (t0 0.4282, t1 0.4188) | 4.2 min | lr 1.00e-03
+14928.4s 101 [ 248.6 min] S6_b3 epoch 5: train loss 1.3086 | val 0-99 WP 0.4366 (t0 0.4455, t1 0.4278) | 4.2 min | lr 5.00e-04
+15181.7s 102 [ 252.8 min] S6_b3 epoch 6: train loss 1.2852 | val 0-99 WP 0.4285 (t0 0.4276, t1 0.4294) | 4.2 min | lr 5.00e-04
+15434.2s 103 [ 257.0 min] S6_b3 epoch 7: train loss 1.2389 | val 0-99 WP 0.4369 (t0 0.4413, t1 0.4325) | 4.2 min | lr 2.50e-04
+15686.9s 104 [ 261.2 min] S6_b3 epoch 8: train loss 1.1950 | val 0-99 WP 0.4229 (t0 0.4248, t1 0.4210) | 4.2 min | lr 2.50e-04
+15938.8s 105 [ 265.4 min] S6_b3 epoch 9: train loss 1.1266 | val 0-99 WP 0.4024 (t0 0.4105, t1 0.3944) | 4.2 min | lr 1.25e-04
+16191.9s 106 [ 269.6 min] S6_b3 epoch 10: train loss 1.0754 | val 0-99 WP 0.3836 (t0 0.3908, t1 0.3763) | 4.2 min | lr 6.25e-05
+16191.9s 107 [ 269.6 min] S6_b3: early stop (best epoch 7, WP 0.4369)
+16228.6s 108 [ 270.2 min] S6_b3 BEST epoch 7: val 0-99 0.4369 | alone 100-299 0.4311 (t0 0.4321, t1 0.4302) | alone LOCKED 300-749 0.4339 (t0 0.4227, t1 0.4452)
+16239.6s 109 [ 270.4 min] S6_b3 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.0728836059570312e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 7.815659046173096e-06, "cpu_seconds_per_sequence_4_threads": 2.7846286296844482}  -> 300 test sequences on CPU about 13.9 min
+16239.9s 110 [ 270.4 min] === S7_b3w: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 7, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S7_b3w', 'budget_min': 70, 'wavg': 0.999} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+16493.4s 111 [ 274.6 min] S7_b3w epoch 1: train loss 1.4337 | val 0-99 WP 0.3872 (t0 0.4020, t1 0.3723) | 4.2 min | lr 1.00e-03
+16746.5s 112 [ 278.9 min] S7_b3w epoch 2: train loss 1.3684 | val 0-99 WP 0.4248 (t0 0.4383, t1 0.4113) | 4.2 min | lr 1.00e-03
+16999.5s 113 [ 283.1 min] S7_b3w epoch 3: train loss 1.3520 | val 0-99 WP 0.4338 (t0 0.4438, t1 0.4238) | 4.2 min | lr 1.00e-03
+17251.1s 114 [ 287.3 min] S7_b3w epoch 4: train loss 1.3355 | val 0-99 WP 0.4394 (t0 0.4478, t1 0.4309) | 4.2 min | lr 1.00e-03
+17503.2s 115 [ 291.5 min] S7_b3w epoch 5: train loss 1.3282 | val 0-99 WP 0.4410 (t0 0.4474, t1 0.4346) | 4.2 min | lr 1.00e-03
+17755.4s 116 [ 295.7 min] S7_b3w epoch 6: train loss 1.3171 | val 0-99 WP 0.4427 (t0 0.4474, t1 0.4379) | 4.2 min | lr 1.00e-03
+18006.8s 117 [ 299.9 min] S7_b3w epoch 7: train loss 1.3038 | val 0-99 WP 0.4412 (t0 0.4464, t1 0.4360) | 4.2 min | lr 1.00e-03
+18259.5s 118 [ 304.1 min] S7_b3w epoch 8: train loss 1.2600 | val 0-99 WP 0.4405 (t0 0.4462, t1 0.4348) | 4.2 min | lr 5.00e-04
+18510.6s 119 [ 308.3 min] S7_b3w epoch 9: train loss 1.1951 | val 0-99 WP 0.4317 (t0 0.4396, t1 0.4238) | 4.2 min | lr 2.50e-04
+18510.6s 120 [ 308.3 min] S7_b3w: early stop (best epoch 6, WP 0.4427)
+18546.7s 121 [ 308.9 min] S7_b3w BEST epoch 6: val 0-99 0.4427 | alone 100-299 0.4448 (t0 0.4463, t1 0.4433) | alone LOCKED 300-749 0.4550 (t0 0.4445, t1 0.4655)
+18557.5s 122 [ 309.0 min] S7_b3w CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 8.344650268554688e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.066394805908203e-06, "cpu_seconds_per_sequence_4_threads": 2.630788564682007}  -> 300 test sequences on CPU about 13.2 min
+18557.8s 123 [ 309.0 min] === S8_b3: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 8, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S8_b3', 'budget_min': 70} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+18809.6s 124 [ 313.2 min] S8_b3 epoch 1: train loss 1.4336 | val 0-99 WP 0.3939 (t0 0.3994, t1 0.3884) | 4.2 min | lr 1.00e-03
+19061.0s 125 [ 317.4 min] S8_b3 epoch 2: train loss 1.3702 | val 0-99 WP 0.4158 (t0 0.4263, t1 0.4053) | 4.2 min | lr 1.00e-03
+19313.6s 126 [ 321.6 min] S8_b3 epoch 3: train loss 1.3533 | val 0-99 WP 0.4354 (t0 0.4391, t1 0.4317) | 4.2 min | lr 1.00e-03
+19565.8s 127 [ 325.8 min] S8_b3 epoch 4: train loss 1.3415 | val 0-99 WP 0.4180 (t0 0.4272, t1 0.4088) | 4.2 min | lr 1.00e-03
+19817.8s 128 [ 330.0 min] S8_b3 epoch 5: train loss 1.3105 | val 0-99 WP 0.4425 (t0 0.4456, t1 0.4395) | 4.2 min | lr 5.00e-04
+20069.1s 129 [ 334.2 min] S8_b3 epoch 6: train loss 1.2925 | val 0-99 WP 0.4326 (t0 0.4377, t1 0.4274) | 4.2 min | lr 5.00e-04
+20320.7s 130 [ 338.4 min] S8_b3 epoch 7: train loss 1.2453 | val 0-99 WP 0.4273 (t0 0.4217, t1 0.4329) | 4.2 min | lr 2.50e-04
+20572.7s 131 [ 342.6 min] S8_b3 epoch 8: train loss 1.1900 | val 0-99 WP 0.4058 (t0 0.3990, t1 0.4127) | 4.2 min | lr 1.25e-04
+20572.7s 132 [ 342.6 min] S8_b3: early stop (best epoch 5, WP 0.4425)
+20609.5s 133 [ 343.2 min] S8_b3 BEST epoch 5: val 0-99 0.4425 | alone 100-299 0.4311 (t0 0.4368, t1 0.4255) | alone LOCKED 300-749 0.4436 (t0 0.4365, t1 0.4507)
+20620.2s 134 [ 343.4 min] S8_b3 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 9.5367431640625e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.677342414855957e-06, "cpu_seconds_per_sequence_4_threads": 2.727546215057373}  -> 300 test sequences on CPU about 13.6 min
+20620.5s 135 [ 343.4 min] === S9_b3w: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 9, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S9_b3w', 'budget_min': 70, 'wavg': 0.999} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+20872.0s 136 [ 347.6 min] S9_b3w epoch 1: train loss 1.4333 | val 0-99 WP 0.3870 (t0 0.3958, t1 0.3783) | 4.2 min | lr 1.00e-03
+21124.0s 137 [ 351.8 min] S9_b3w epoch 2: train loss 1.3726 | val 0-99 WP 0.4284 (t0 0.4417, t1 0.4151) | 4.2 min | lr 1.00e-03
+21377.7s 138 [ 356.0 min] S9_b3w epoch 3: train loss 1.3509 | val 0-99 WP 0.4386 (t0 0.4496, t1 0.4276) | 4.2 min | lr 1.00e-03
+21631.1s 139 [ 360.3 min] S9_b3w epoch 4: train loss 1.3407 | val 0-99 WP 0.4413 (t0 0.4484, t1 0.4342) | 4.2 min | lr 1.00e-03
+21883.8s 140 [ 364.5 min] S9_b3w epoch 5: train loss 1.3284 | val 0-99 WP 0.4404 (t0 0.4456, t1 0.4352) | 4.2 min | lr 1.00e-03
+22136.4s 141 [ 368.7 min] S9_b3w epoch 6: train loss 1.2934 | val 0-99 WP 0.4420 (t0 0.4454, t1 0.4386) | 4.2 min | lr 5.00e-04
+22389.2s 142 [ 372.9 min] S9_b3w epoch 7: train loss 1.2721 | val 0-99 WP 0.4392 (t0 0.4409, t1 0.4374) | 4.2 min | lr 5.00e-04
+22641.3s 143 [ 377.1 min] S9_b3w epoch 8: train loss 1.2181 | val 0-99 WP 0.4313 (t0 0.4327, t1 0.4299) | 4.2 min | lr 2.50e-04
+22893.0s 144 [ 381.3 min] S9_b3w epoch 9: train loss 1.1595 | val 0-99 WP 0.4177 (t0 0.4186, t1 0.4168) | 4.2 min | lr 1.25e-04
+22893.0s 145 [ 381.3 min] S9_b3w: early stop (best epoch 6, WP 0.4420)
+22928.9s 146 [ 381.9 min] S9_b3w BEST epoch 6: val 0-99 0.4420 | alone 100-299 0.4458 (t0 0.4468, t1 0.4448) | alone LOCKED 300-749 0.4544 (t0 0.4449, t1 0.4639)
+22939.9s 147 [ 382.1 min] S9_b3w CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 8.344650268554688e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 5.543231964111328e-06, "cpu_seconds_per_sequence_4_threads": 2.844707727432251}  -> 300 test sequences on CPU about 14.2 min
+22940.2s 148 [ 382.1 min] === S10_b3: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 10, 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': False, 'loss': 'mse', 'name': 'S10_b3', 'budget_min': 70} | inputs 116 | outputs 2 | 951,298 weights (3.8 MB) | training sequences 5190
+23191.0s 149 [ 386.3 min] S10_b3 epoch 1: train loss 1.4324 | val 0-99 WP 0.3937 (t0 0.4158, t1 0.3716) | 4.2 min | lr 1.00e-03
+23442.3s 150 [ 390.5 min] S10_b3 epoch 2: train loss 1.3687 | val 0-99 WP 0.3980 (t0 0.4013, t1 0.3946) | 4.2 min | lr 1.00e-03
+23693.4s 151 [ 394.6 min] S10_b3 epoch 3: train loss 1.3512 | val 0-99 WP 0.4199 (t0 0.4214, t1 0.4184) | 4.2 min | lr 1.00e-03
+23944.2s 152 [ 398.8 min] S10_b3 epoch 4: train loss 1.3365 | val 0-99 WP 0.4304 (t0 0.4368, t1 0.4241) | 4.2 min | lr 1.00e-03
+24194.6s 153 [ 403.0 min] S10_b3 epoch 5: train loss 1.3270 | val 0-99 WP 0.4208 (t0 0.4204, t1 0.4212) | 4.2 min | lr 1.00e-03
+24445.2s 154 [ 407.2 min] S10_b3 epoch 6: train loss 1.2907 | val 0-99 WP 0.4348 (t0 0.4384, t1 0.4312) | 4.2 min | lr 5.00e-04
+24696.9s 155 [ 411.4 min] S10_b3 epoch 7: train loss 1.2662 | val 0-99 WP 0.4323 (t0 0.4339, t1 0.4307) | 4.2 min | lr 5.00e-04
+24948.7s 156 [ 415.6 min] S10_b3 epoch 8: train loss 1.2061 | val 0-99 WP 0.4140 (t0 0.4070, t1 0.4209) | 4.2 min | lr 2.50e-04
+25200.9s 157 [ 419.8 min] S10_b3 epoch 9: train loss 1.1391 | val 0-99 WP 0.3964 (t0 0.3936, t1 0.3992) | 4.2 min | lr 1.25e-04
+25200.9s 158 [ 419.8 min] S10_b3: early stop (best epoch 6, WP 0.4348)
+25237.7s 159 [ 420.4 min] S10_b3 BEST epoch 6: val 0-99 0.4348 | alone 100-299 0.4334 (t0 0.4327, t1 0.4341) | alone LOCKED 300-749 0.4528 (t0 0.4423, t1 0.4634)
+25248.8s 160 [ 420.6 min] S10_b3 CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 7.152557373046875e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 6.750226020812988e-06, "cpu_seconds_per_sequence_4_threads": 2.765512466430664}  -> 300 test sequences on CPU about 13.8 min
+25248.9s 161 [ 420.6 min] ALL DONE
+25248.9s 162 [ 420.6 min]   S1_b3w: val0-99 0.4429 | 100-299 0.4459 | locked 0.4544 | epochs 6 | CPU 2.73 s/seq
+25248.9s 163 [ 420.6 min]   S2_b3: val0-99 0.4440 | 100-299 0.4332 | locked 0.4410 | epochs 6 | CPU 2.74 s/seq
+25248.9s 164 [ 420.6 min]   S3_b3w: val0-99 0.4444 | 100-299 0.4414 | locked 0.4509 | epochs 6 | CPU 2.87 s/seq
+25248.9s 165 [ 420.6 min]   S4_b3: val0-99 0.4345 | 100-299 0.4381 | locked 0.4489 | epochs 5 | CPU 2.65 s/seq
+25248.9s 166 [ 420.6 min]   S5_b3w: val0-99 0.4512 | 100-299 0.4402 | locked 0.4539 | epochs 7 | CPU 2.70 s/seq
+25248.9s 167 [ 420.6 min]   S6_b3: val0-99 0.4369 | 100-299 0.4311 | locked 0.4339 | epochs 7 | CPU 2.78 s/seq
+25248.9s 168 [ 420.6 min]   S7_b3w: val0-99 0.4427 | 100-299 0.4448 | locked 0.4550 | epochs 6 | CPU 2.63 s/seq
+25248.9s 169 [ 420.6 min]   S8_b3: val0-99 0.4425 | 100-299 0.4311 | locked 0.4436 | epochs 5 | CPU 2.73 s/seq
+25248.9s 170 [ 420.6 min]   S9_b3w: val0-99 0.4420 | 100-299 0.4458 | locked 0.4544 | epochs 6 | CPU 2.84 s/seq
+25248.9s 171 [ 420.6 min]   S10_b3: val0-99 0.4348 | 100-299 0.4334 | locked 0.4528 | epochs 6 | CPU 2.77 s/seq
+25258.2s 172 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+25258.2s 173 cells[i][c] = re.sub('\\\\\|', '|', cell)
+25258.4s 174 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+25258.4s 175 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+25259.7s 176 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+25259.8s 177 [NbConvertApp] Writing 58760 bytes to __notebook__.ipynb
+25262.4s 178 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+25263.2s 179 [NbConvertApp] Writing 466000 bytes to __results__.html

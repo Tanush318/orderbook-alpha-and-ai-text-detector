@@ -1,0 +1,135 @@
+8.5s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 3 0.00s - to python to disable frozen modules.
+8.5s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.1s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.1s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.1s 7 0.00s - to python to disable frozen modules.
+9.1s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.2s 9 Writing tdata.py
+10.2s 10 Writing tmetric.py
+10.2s 11 Writing tsplit.py
+10.2s 12 Writing tnorm.py
+10.3s 13 Writing tmodel.py
+10.3s 14 Writing taug.py
+10.3s 15 Writing tdeberta.py
+10.3s 16 Writing official_metric.py
+19.6s 17 mode: validate | model: microsoft/deberta-v3-small | device: cuda Tesla T4
+19.6s 18 config: {'max_len': 512, 'bs': 16, 'lr': 3e-05, 'epochs': 2, 'warmup': 0.06, 'weight_decay': 0.01, 'evals_per_epoch': 4, 'aug_share': 0.5, 'seed': 42, 'max_minutes': 300}
+51.0s 19 train 68,280 texts (13,656 human) | early-stop 7,865 | validation 38,507
+70.1s 20 cleaned in 19s
+89.0s 21 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+89.0s 22 
+89.0s 23 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+95.8s 24 [transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-small
+95.8s 25 Key                                     | Status     |
+95.8s 26 ----------------------------------------+------------+-
+95.8s 27 mask_predictions.LayerNorm.weight       | UNEXPECTED |
+95.8s 28 lm_predictions.lm_head.dense.bias       | UNEXPECTED |
+95.8s 29 mask_predictions.dense.weight           | UNEXPECTED |
+95.8s 30 lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+95.8s 31 lm_predictions.lm_head.bias             | UNEXPECTED |
+95.8s 32 lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |
+95.8s 33 lm_predictions.lm_head.dense.weight     | UNEXPECTED |
+95.8s 34 mask_predictions.LayerNorm.bias         | UNEXPECTED |
+95.8s 35 mask_predictions.dense.bias             | UNEXPECTED |
+95.8s 36 mask_predictions.classifier.weight      | UNEXPECTED |
+95.8s 37 mask_predictions.classifier.bias        | UNEXPECTED |
+95.8s 38 pooler.dense.bias                       | MISSING    |
+95.8s 39 pooler.dense.weight                     | MISSING    |
+95.8s 40 classifier.bias                         | MISSING    |
+95.8s 41 classifier.weight                       | MISSING    |
+95.8s 42 
+95.8s 43 Notes:
+95.8s 44 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+95.8s 45 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+95.8s 46 
+95.8s 47 [transformers] [1mDebertaV2ForSequenceClassification LOAD REPORT[0m from: microsoft/deberta-v3-small
+95.8s 48 Key                                     | Status     |
+95.8s 49 ----------------------------------------+------------+-
+95.8s 50 mask_predictions.LayerNorm.weight       | UNEXPECTED |
+95.8s 51 lm_predictions.lm_head.dense.bias       | UNEXPECTED |
+95.8s 52 mask_predictions.dense.weight           | UNEXPECTED |
+95.8s 53 lm_predictions.lm_head.LayerNorm.weight | UNEXPECTED |
+95.8s 54 lm_predictions.lm_head.bias             | UNEXPECTED |
+95.8s 55 lm_predictions.lm_head.LayerNorm.bias   | UNEXPECTED |
+95.8s 56 lm_predictions.lm_head.dense.weight     | UNEXPECTED |
+95.8s 57 mask_predictions.LayerNorm.bias         | UNEXPECTED |
+95.8s 58 mask_predictions.dense.bias             | UNEXPECTED |
+95.8s 59 mask_predictions.classifier.weight      | UNEXPECTED |
+95.8s 60 mask_predictions.classifier.bias        | UNEXPECTED |
+95.8s 61 pooler.dense.bias                       | MISSING    |
+95.8s 62 pooler.dense.weight                     | MISSING    |
+95.8s 63 classifier.bias                         | MISSING    |
+95.8s 64 classifier.weight                       | MISSING    |
+95.8s 65 
+95.8s 66 Notes:
+95.8s 67 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+95.8s 68 - MISSING:	those params were newly initialized because missing from the checkpoint. Consider training on your downstream task.
+96.5s 69 parameters: 141,895,681 (limit 200,000,000 for ALL models together)
+98.6s 70 tokens per text (2,000 training texts): median 244 | 95% 467 | share longer than 512: 0.007
+571.0s 71 {'step': 1067, 'epoch': 0.25, 'loss': 0.4090388865495317, 'es_grade': 0.9449, 'es_auroc': 0.9839, 'minutes': 7.9}
+1047.7s 72 {'step': 2134, 'epoch': 0.5, 'loss': 0.18781108867959448, 'es_grade': 0.9774, 'es_auroc': 0.9935, 'minutes': 15.8}
+1509.9s 73 {'step': 3201, 'epoch': 0.75, 'loss': 0.15573187564838611, 'es_grade': 0.9743, 'es_auroc': 0.9939, 'minutes': 23.5}
+1978.3s 74 {'step': 4268, 'epoch': 1.0, 'loss': 0.11216720357991584, 'es_grade': 0.9789, 'es_auroc': 0.9954, 'minutes': 31.3}
+2447.6s 75 {'step': 5335, 'epoch': 1.25, 'loss': 0.06196159909259964, 'es_grade': 0.9819, 'es_auroc': 0.9965, 'minutes': 39.2}
+2918.6s 76 {'step': 6402, 'epoch': 1.5, 'loss': 0.07117003230424879, 'es_grade': 0.9805, 'es_auroc': 0.9962, 'minutes': 47.0}
+3394.4s 77 {'step': 7469, 'epoch': 1.75, 'loss': 0.049360287701988255, 'es_grade': 0.9819, 'es_auroc': 0.9967, 'minutes': 54.9}
+3857.1s 78 {'step': 8536, 'epoch': 2.0, 'loss': 0.04588833571323164, 'es_grade': 0.9808, 'es_auroc': 0.9969, 'minutes': 62.6}
+3857.2s 79 best early-stopping grade 0.9819 at step 5335 of 8536
+4207.9s 80 validation scored in 351s
+4208.0s 81 {'name': 'deberta', 'tpr@5%fpr': 0.9237, 'auroc': 0.9826, 'n': 38507}
+4208.1s 82 set  n_machine    tpr  n_human    fpr
+4208.1s 83 A      21126 0.9334     3521 0.0463
+4208.1s 84 B      11880 0.9065     1980 0.0510
+4208.1s 85 slice  n_machine    tpr  n_human    fpr
+4208.1s 86 seen      14522 0.9811     2742 0.0467
+4208.1s 87 unseen_both       1940 0.9603        0    NaN
+4208.1s 88 unseen_domain      14614 0.8526     2759 0.0493
+4208.1s 89 unseen_generator       1930 0.9933        0    NaN
+4208.1s 90 attack  n_machine    tpr  n_human    fpr
+4208.1s 91 alternative_spelling       1046 0.9168      180 0.0444
+4208.1s 92 article_deletion       1063 0.9257      180 0.0500
+4208.1s 93 homoglyph       1087 0.9347      180 0.0389
+4208.1s 94 insert_paragraphs       1104 0.9411      180 0.0389
+4208.1s 95 none      21126 0.9334     3521 0.0463
+4208.1s 96 number       1063 0.9276      180 0.0389
+4208.1s 97 paraphrase       1108 0.7789      180 0.1667
+4208.1s 98 perplexity_misspelling       1079 0.9268      180 0.0389
+4208.1s 99 synonym       1045 0.8325      180 0.0222
+4208.1s 100 upper_lower       1075 0.9247      180 0.0444
+4208.1s 101 whitespace       1090 0.9367      180 0.0389
+4208.1s 102 zero_width_space       1120 0.9259      180 0.0389
+4208.2s 103 domain  n_machine    tpr  n_human    fpr
+4208.2s 104 abstracts       2160 0.9759      360 0.0500
+4208.2s 105 books       2442 0.9885      407 0.0491
+4208.2s 106 news      16554 0.8652     2759 0.0493
+4208.2s 107 poetry       2466 0.9842      411 0.0487
+4208.2s 108 recipes       2742 0.9912      457 0.0481
+4208.2s 109 reddit       2724 0.9721      454 0.0485
+4208.2s 110 reviews       1548 0.9813      258 0.0465
+4208.2s 111 wiki       2370 0.9831      395 0.0354
+4208.2s 112 model  n_machine    tpr  n_human   fpr
+4208.2s 113 chatgpt       1911 0.9937        0   NaN
+4208.2s 114 cohere       1943 0.7406        0   NaN
+4208.2s 115 cohere-chat       1970 0.7701        0   NaN
+4208.2s 116 gpt2       3867 0.9160        0   NaN
+4208.2s 117 gpt3       1849 0.8378        0   NaN
+4208.2s 118 gpt4       1931 0.9746        0   NaN
+4208.2s 119 human          0    NaN     5501 0.048
+4208.2s 120 llama-chat       3838 0.9880        0   NaN
+4208.2s 121 mistral       3872 0.8840        0   NaN
+4208.2s 122 mistral-chat       3870 0.9767        0   NaN
+4208.2s 123 mpt       3981 0.9651        0   NaN
+4208.2s 124 mpt-chat       3974 0.9618        0   NaN
+4250.6s 125 inference incl. cleaning: 0.960s per 100 texts on cuda -> 2.3 min for all 14,552 test ids
+4251.0s 126 saved fp16 model: 292.1 MB (limit 800 MB for all models together)
+4251.0s 127 total notebook time 70.5 min
+4256.6s 128 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+4256.6s 129 cells[i][c] = re.sub('\\\\\|', '|', cell)
+4256.8s 130 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+4256.8s 131 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+4257.6s 132 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+4257.7s 133 [NbConvertApp] Writing 182174 bytes to __notebook__.ipynb
+4260.3s 134 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+4261.0s 135 [NbConvertApp] Writing 583958 bytes to __results__.html

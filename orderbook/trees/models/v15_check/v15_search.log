@@ -1,0 +1,21 @@
+data ready 47s
+t0: init score from the 3000-tree model on 5,164,050 rows, 330s
+[250]	valid_0's wp: 0.446905
+[500]	valid_0's wp: 0.446706
+[750]	valid_0's wp: 0.446349
+[1000]	valid_0's wp: 0.445987
+t0: +1000 trees in 1818s | stopping-set (val 0-99) @3250:0.4469 @3500:0.4467 @3750:0.4463 @4000:0.4460
+t1: init score from the 3000-tree model on 5,164,050 rows, 222s
+[250]	valid_0's wp: 0.431331
+[500]	valid_0's wp: 0.431775
+[750]	valid_0's wp: 0.432522
+[1000]	valid_0's wp: 0.431982
+t1: +1000 trees in 1569s | stopping-set (val 0-99) @3250:0.4313 @3500:0.4318 @3750:0.4325 @4000:0.4320
+base check (seq 100, t0 @3000): max diff 5.96e-08
+  predicted up to validation seq 199, 3521s
+  predicted up to validation seq 299, 3607s
+  predicted up to validation seq 399, 3694s
+  predicted up to validation seq 499, 3779s
+  predicted up to validation seq 599, 3867s
+  predicted up to validation seq 699, 3951s
+saved v15_preds.npz | done in 67 min

@@ -1,0 +1,15 @@
+(Kaggle log of 23_t0_average, 17 Nov; runtime 17 min 34 s; debugger warnings left out)
+18.7s	10	/kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz ['/kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3', '/kaggle/input/datasets/kaggle-user/iml-v4-models']
+925.1s	21	  750 sequences, 903s
+1041.0s	22	option                     trees  weights (trees/MLP/Ridge)   t0 on 0-299   t0 on locked
+1041.0s	23	current: v3@495              495  (0.65, 0.25, 0.1)            0.4378        0.4353
+1041.0s	24	avg v3@200 + v4@250          450  (0.75, 0.25, -0.0)           0.4380        0.4329
+1041.0s	25	avg v3@250 + v4@250          500  (0.75, 0.25, -0.0)           0.4387        0.4335
+1041.0s	26	avg v3@300 + v4@250          550  (0.75, 0.25, -0.0)           0.4391        0.4340
+1041.0s	27	avg v3@350 + v4@250          600  (0.75, 0.25, -0.0)           0.4392        0.4346
+1041.0s	28	avg v3@400 + v4@250          650  (0.7, 0.25, 0.05)            0.4392        0.4349
+1041.0s	29	avg v3@450 + v4@250          700  (0.75, 0.2, 0.05)            0.4394        0.4350
+1041.0s	30	avg v3@495 + v4@250          745  (0.75, 0.2, 0.05)            0.4398        0.4352
+1041.0s	32	chosen on 0-299 (at most 600 t0 trees): avg v3@350 + v4@250, weights (0.75, 0.25, -0.0)
+1042.1s	33	LOCKED 300-749: t0 new vs current  WP 0.4346 | gain: t0 -0.0007 [-0.0019, +0.0005]
+t0_avg_choice.json: {"t0_v3_trees": 350, "t0_v4_trees": 250, "weights": [0.75, 0.25, -0.0]}

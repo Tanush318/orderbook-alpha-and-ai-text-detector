@@ -1,0 +1,2 @@
+# store every file byte-for-byte (LightGBM model files break if line endings change)
+* -text

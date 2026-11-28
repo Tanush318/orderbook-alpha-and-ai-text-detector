@@ -1,0 +1,120 @@
+9.9s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.9s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.9s 3 0.00s - to python to disable frozen modules.
+9.9s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.7s 7 0.00s - to python to disable frozen modules.
+10.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+19.5s 9 lightgbm 4.6.0 | CPUs: 4
+19.9s 10 scikit-learn 1.6.1 | /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz ['/kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3', '/kaggle/input/datasets/kaggle-user/iml-v4-models']
+19.9s 11 Writing metric.py
+20.0s 12 Writing features.py
+20.0s 13 Writing data.py
+20.0s 14 Writing mlp.py
+20.0s 15 Writing model.py
+20.0s 16 Writing postproc.py
+22.7s 17 795 features in the union
+92.3s 18 100 sequences loaded
+159.8s 19 200 sequences loaded
+227.5s 20 300 sequences loaded
+294.8s 21 400 sequences loaded
+362.4s 22 500 sequences loaded
+430.1s 23 600 sequences loaded
+498.2s 24 700 sequences loaded
+565.8s 25 800 sequences loaded
+634.0s 26 900 sequences loaded
+702.6s 27 1000 sequences loaded
+771.7s 28 1100 sequences loaded
+848.4s 29 1200 sequences loaded
+918.7s 30 1300 sequences loaded
+988.8s 31 1400 sequences loaded
+1058.9s 32 1500 sequences loaded
+1129.6s 33 1600 sequences loaded
+1199.6s 34 1700 sequences loaded
+1269.6s 35 1800 sequences loaded
+1340.1s 36 1900 sequences loaded
+1412.1s 37 2000 sequences loaded
+1490.4s 38 2100 sequences loaded
+1564.8s 39 2200 sequences loaded
+1638.2s 40 2300 sequences loaded
+1712.7s 41 2400 sequences loaded
+1786.1s 42 2500 sequences loaded
+1857.6s 43 2600 sequences loaded
+1928.0s 44 2700 sequences loaded
+2000.0s 45 2800 sequences loaded
+2074.3s 46 2900 sequences loaded
+2158.0s 47 3000 sequences loaded
+2237.1s 48 3100 sequences loaded
+2315.7s 49 3200 sequences loaded
+2394.8s 50 3300 sequences loaded
+2473.1s 51 3400 sequences loaded
+2549.0s 52 3500 sequences loaded
+2623.4s 53 3600 sequences loaded
+2698.1s 54 3700 sequences loaded
+2773.4s 55 3800 sequences loaded
+2855.8s 56 3900 sequences loaded
+2932.5s 57 4000 sequences loaded
+3008.4s 58 4100 sequences loaded
+3084.5s 59 4200 sequences loaded
+3164.2s 60 4300 sequences loaded
+3240.6s 61 4400 sequences loaded
+3316.6s 62 4500 sequences loaded
+3394.5s 63 4600 sequences loaded
+3473.0s 64 4700 sequences loaded
+3556.5s 65 4800 sequences loaded
+3641.6s 66 4900 sequences loaded
+3723.9s 67 5000 sequences loaded
+3807.8s 68 5100 sequences loaded
+3882.5s 69 train (5164050, 795) 16.4 GB 3860s
+3926.2s 70 standardized, 3903s
+3952.7s 71 v3feat pass  1, 26s
+3978.7s 72 v3feat pass  2, 52s
+4004.5s 73 v3feat pass  3, 78s
+4036.8s 74 v3feat pass  4, 110s
+4072.4s 75 v3feat pass  5, 146s
+4110.5s 76 v3feat pass  6, 184s
+4150.1s 77 v3feat pass  7, 224s
+4190.6s 78 v3feat pass  8, 264s
+4234.9s 79 v3feat pass  9, 308s
+4296.4s 80 v3feat pass 10, 370s
+4327.0s 81 allfeat pass  1, 30s
+4356.6s 82 allfeat pass  2, 60s
+4386.5s 83 allfeat pass  3, 90s
+4416.0s 84 allfeat pass  4, 120s
+4446.4s 85 allfeat pass  5, 150s
+4479.4s 86 allfeat pass  6, 183s
+4516.6s 87 allfeat pass  7, 220s
+4568.5s 88 allfeat pass  8, 272s
+4644.5s 89 allfeat pass  9, 348s
+4765.2s 90 allfeat pass 10, 468s
+4765.2s 91 MLPs: ['v3feat_last', 'v3feat_swa', 'allfeat_last', 'allfeat_swa']
+5079.6s 92 150 sequences, 314s
+5395.5s 93 300 sequences, 630s
+5710.1s 94 450 sequences, 944s
+6024.5s 95 600 sequences, 1259s
+6326.5s 96 750 sequences, 1561s
+6327.0s 97 MLP tuned          alone on 0-299: WP 0.3917 (t0 0.3958, t1 0.3877)
+6327.0s 98 MLP v3feat_last    alone on 0-299: WP 0.3917 (t0 0.3958, t1 0.3877)
+6327.4s 99 MLP v3feat_swa     alone on 0-299: WP 0.3964 (t0 0.3951, t1 0.3976)
+6327.4s 100 MLP allfeat_last   alone on 0-299: WP 0.3915 (t0 0.3968, t1 0.3863)
+6327.6s 101 MLP allfeat_swa    alone on 0-299: WP 0.3971 (t0 0.3965, t1 0.3978)
+6328.7s 102 v8 recipe on the locked 300-749: WP 0.4437 (t0 0.4353, t1 0.4521)
+6345.2s 103 --- v3feat_last: weights t0 (0.65, 0.25, 0.1), t1 (0.8, 0.2, -0.0) | on 0-299: 0.4387 (v8 recipe 0.4387)
+6345.2s 104 LOCKED 300-749: v3feat_last vs v8 recipe WP 0.4437 (t0 0.4353, t1 0.4521) | gain: score +0.0000 [+0.0000, +0.0000] | t0 +0.0000 [+0.0000, +0.0000] | t1 +0.0000 [+0.0000, +0.0000]
+6361.9s 105 --- v3feat_swa: weights t0 (0.65, 0.25, 0.1), t1 (0.8, 0.2, -0.0) | on 0-299: 0.4384 (v8 recipe 0.4387)
+6361.9s 106 LOCKED 300-749: v3feat_swa vs v8 recipe WP 0.4446 (t0 0.4361, t1 0.4531) | gain: score +0.0009 [+0.0001, +0.0017] | t0 +0.0008 [-0.0002, +0.0017] | t1 +0.0010 [+0.0003, +0.0016]
+6378.7s 107 --- allfeat_last: weights t0 (0.65, 0.25, 0.1), t1 (0.8, 0.2, -0.0) | on 0-299: 0.4386 (v8 recipe 0.4387)
+6378.7s 108 LOCKED 300-749: allfeat_last vs v8 recipe WP 0.4428 (t0 0.4339, t1 0.4516) | gain: score -0.0009 [-0.0025, +0.0003] | t0 -0.0014 [-0.0033, +0.0001] | t1 -0.0005 [-0.0019, +0.0007]
+6395.6s 109 --- allfeat_swa: weights t0 (0.65, 0.25, 0.1), t1 (0.8, 0.2, -0.0) | on 0-299: 0.4383 (v8 recipe 0.4387)
+6395.6s 110 LOCKED 300-749: allfeat_swa vs v8 recipe WP 0.4443 (t0 0.4355, t1 0.4531) | gain: score +0.0006 [-0.0007, +0.0017] | t0 +0.0002 [-0.0014, +0.0016] | t1 +0.0010 [-0.0004, +0.0020]
+6395.6s 111 
+6395.6s 112 chosen on 0-299: v3feat_last, weights [(0.65, 0.25, 0.1), (0.8, 0.2, -0.0)]
+6402.0s 113 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6402.0s 114 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6402.3s 115 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6402.3s 116 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6403.5s 117 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6403.6s 118 [NbConvertApp] Writing 115842 bytes to __notebook__.ipynb
+6407.0s 119 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6408.2s 120 [NbConvertApp] Writing 681376 bytes to __results__.html

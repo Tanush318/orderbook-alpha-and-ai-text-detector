@@ -1,0 +1,115 @@
+9.2s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.2s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.2s 3 0.00s - to python to disable frozen modules.
+9.2s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.0s 7 0.00s - to python to disable frozen modules.
+10.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+18.5s 9 lightgbm 4.6.0 | CPUs: 4
+18.6s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet ['/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t0.txt', '/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t1.txt']
+18.6s 11 Writing metric.py
+18.6s 12 Writing features.py
+18.6s 13 Writing data.py
+18.6s 14 Writing mlp.py
+18.7s 15 Writing model.py
+18.7s 16 Writing postproc.py
+19.0s 17 v4 general model for the comparison: found
+40.9s 18 kinds found in 22s
+40.9s 19 train {0.125: 756, 0.241: 653, 0.469: 1647, 0.657: 2134}
+40.9s 20 validation {0.125: 86, 0.241: 99, 0.469: 250, 0.657: 315}
+40.9s 21 slow training sequences: 3781 | slow early-stopping sequences: 75
+106.3s 22 100 sequences loaded
+172.1s 23 200 sequences loaded
+235.9s 24 300 sequences loaded
+299.8s 25 400 sequences loaded
+364.3s 26 500 sequences loaded
+428.6s 27 600 sequences loaded
+493.8s 28 700 sequences loaded
+560.0s 29 800 sequences loaded
+626.0s 30 900 sequences loaded
+691.2s 31 1000 sequences loaded
+758.1s 32 1100 sequences loaded
+824.4s 33 1200 sequences loaded
+893.1s 34 1300 sequences loaded
+961.9s 35 1400 sequences loaded
+1031.1s 36 1500 sequences loaded
+1100.3s 37 1600 sequences loaded
+1170.3s 38 1700 sequences loaded
+1240.0s 39 1800 sequences loaded
+1308.8s 40 1900 sequences loaded
+1377.9s 41 2000 sequences loaded
+1446.7s 42 2100 sequences loaded
+1518.2s 43 2200 sequences loaded
+1589.6s 44 2300 sequences loaded
+1662.1s 45 2400 sequences loaded
+1735.3s 46 2500 sequences loaded
+1809.9s 47 2600 sequences loaded
+1884.9s 48 2700 sequences loaded
+1957.5s 49 2800 sequences loaded
+2029.3s 50 2900 sequences loaded
+2099.2s 51 3000 sequences loaded
+2170.4s 52 3100 sequences loaded
+2251.1s 53 3200 sequences loaded
+2327.1s 54 3300 sequences loaded
+2403.0s 55 3400 sequences loaded
+2479.9s 56 3500 sequences loaded
+2558.1s 57 3600 sequences loaded
+2634.1s 58 3700 sequences loaded
+2748.2s 59 train: (3762095, 640) 9.6 GB | early-stop: (373125, 640) | 2707s
+2959.6s 60 Training until validation scores don't improve for 100 rounds
+3105.7s 61 [50]	es's wpearson: 0.29853
+3229.8s 62 [100]	es's wpearson: 0.31334
+3337.1s 63 [150]	es's wpearson: 0.321714
+3436.6s 64 [200]	es's wpearson: 0.32839
+3531.3s 65 [250]	es's wpearson: 0.329299
+3617.1s 66 [300]	es's wpearson: 0.333041
+3698.2s 67 [350]	es's wpearson: 0.332142
+3764.0s 68 Early stopping, best iteration is:
+3764.0s 69 [293]	es's wpearson: 0.33326
+3764.0s 70 t0: best #trees = 293, 846s
+3802.9s 71 Training until validation scores don't improve for 100 rounds
+3948.0s 72 [50]	es's wpearson: 0.339915
+4065.0s 73 [100]	es's wpearson: 0.347934
+4173.4s 74 [150]	es's wpearson: 0.351246
+4274.9s 75 [200]	es's wpearson: 0.352867
+4373.5s 76 [250]	es's wpearson: 0.35318
+4463.0s 77 [300]	es's wpearson: 0.352564
+4485.2s 78 Early stopping, best iteration is:
+4485.2s 79 [213]	es's wpearson: 0.354491
+4485.2s 80 t1: best #trees = 213, 721s
+4613.3s 81 100 sequences, 128s
+4746.5s 82 200 sequences, 261s
+4878.9s 83 300 sequences, 393s
+5011.6s 84 400 sequences, 526s
+5145.5s 85 500 sequences, 660s
+5281.1s 86 600 sequences, 795s
+5420.7s 87 700 sequences, 935s
+5500.5s 88 === PERFECT ROUTING (true kind known; shows whether a specialist helps at all)
+5500.5s 89 100-299: oracle routing vs v4      WP 0.4274 (t0 0.4277, t1 0.4271) | gain: score -0.0060 [-0.0107, -0.0011] | t0 -0.0005 [-0.0063, +0.0057] | t1 -0.0114 [-0.0169, -0.0056]
+5500.8s 90 300-749: oracle routing vs v4      WP 0.4352 (t0 0.4242, t1 0.4463) | gain: score -0.0032 [-0.0063, +0.0003] | t0 -0.0043 [-0.0080, -0.0005] | t1 -0.0020 [-0.0059, +0.0037]
+5500.8s 91 ALL 100-749: oracle routing vs v4  WP 0.4330 (t0 0.4253, t1 0.4408) | gain: score -0.0040 [-0.0065, -0.0014] | t0 -0.0032 [-0.0064, -0.0003] | t1 -0.0047 [-0.0081, -0.0009]
+5501.5s 92 only step 0.657 sequences (100-749) WP 0.2556 (t0 0.2599, t1 0.2513) | gain: score -0.0091 [-0.0175, -0.0005] | t0 -0.0075 [-0.0171, +0.0023] | t1 -0.0106 [-0.0220, +0.0011]
+5501.9s 93 only step 0.469 sequences (100-749) WP 0.3438 (t0 0.3439, t1 0.3437) | gain: score -0.0073 [-0.0125, -0.0023] | t0 -0.0050 [-0.0129, +0.0026] | t1 -0.0096 [-0.0140, -0.0054]
+5501.9s 94 === CAUSAL ROUTING: specialist when at most T price patterns have been seen so far
+5502.8s 95 T=  4: gain on 0-99 (choose) -0.0032 | on 100-749 (judge) -0.0006
+5503.6s 96 T=  6: gain on 0-99 (choose) -0.0035 | on 100-749 (judge) -0.0010
+5504.3s 97 T=  8: gain on 0-99 (choose) -0.0054 | on 100-749 (judge) -0.0020
+5505.0s 98 T= 10: gain on 0-99 (choose) -0.0068 | on 100-749 (judge) -0.0022
+5505.8s 99 T= 12: gain on 0-99 (choose) -0.0068 | on 100-749 (judge) -0.0028
+5506.6s 100 T= 16: gain on 0-99 (choose) -0.0069 | on 100-749 (judge) -0.0038
+5507.4s 101 T= 20: gain on 0-99 (choose) -0.0075 | on 100-749 (judge) -0.0044
+5508.1s 102 T= 30: gain on 0-99 (choose) -0.0084 | on 100-749 (judge) -0.0052
+5508.9s 103 T= 45: gain on 0-99 (choose) -0.0100 | on 100-749 (judge) -0.0080
+5509.7s 104 chosen on 0-99: T = 4
+5509.7s 105 100-299: routing T=4 vs v4         WP 0.4336 (t0 0.4295, t1 0.4378) | gain: score +0.0003 [-0.0004, +0.0011] | t0 +0.0013 [+0.0001, +0.0027] | t1 -0.0007 [-0.0024, +0.0007]
+5509.9s 106 300-749: routing T=4 vs v4         WP 0.4374 (t0 0.4255, t1 0.4493) | gain: score -0.0010 [-0.0033, +0.0014] | t0 -0.0030 [-0.0057, -0.0006] | t1 +0.0010 [-0.0019, +0.0057]
+5509.9s 107 ALL 100-749: routing T=4 vs v4     WP 0.4364 (t0 0.4268, t1 0.4461) | gain: score -0.0006 [-0.0022, +0.0011] | t0 -0.0017 [-0.0033, -0.0002] | t1 +0.0005 [-0.0017, +0.0038]
+5516.2s 108 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+5516.2s 109 cells[i][c] = re.sub('\\\\\|', '|', cell)
+5516.5s 110 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+5516.5s 111 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+5517.6s 112 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+5517.7s 113 [NbConvertApp] Writing 103371 bytes to __notebook__.ipynb
+5521.3s 114 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+5522.4s 115 [NbConvertApp] Writing 609515 bytes to __results__.html

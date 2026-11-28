@@ -1,0 +1,116 @@
+9.7s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.7s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.7s 3 0.00s - to python to disable frozen modules.
+9.7s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+10.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.5s 7 0.00s - to python to disable frozen modules.
+10.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+19.1s 9 lightgbm 4.6.0 | CPUs: 4
+19.1s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet ['/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t0.txt', '/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t1.txt']
+19.1s 11 Writing metric.py
+19.2s 12 Writing features.py
+19.2s 13 Writing data.py
+19.2s 14 Writing mlp.py
+19.2s 15 Writing model.py
+19.3s 16 Writing postproc.py
+97.0s 17 100 sequences loaded
+170.4s 18 200 sequences loaded
+243.6s 19 300 sequences loaded
+313.6s 20 400 sequences loaded
+383.1s 21 500 sequences loaded
+452.3s 22 600 sequences loaded
+522.4s 23 700 sequences loaded
+590.8s 24 800 sequences loaded
+659.8s 25 900 sequences loaded
+729.2s 26 1000 sequences loaded
+799.4s 27 1100 sequences loaded
+874.9s 28 1200 sequences loaded
+949.4s 29 1300 sequences loaded
+1021.6s 30 1400 sequences loaded
+1092.0s 31 1500 sequences loaded
+1161.6s 32 1600 sequences loaded
+1231.3s 33 1700 sequences loaded
+1301.1s 34 1800 sequences loaded
+1371.9s 35 1900 sequences loaded
+1441.8s 36 2000 sequences loaded
+1517.5s 37 2100 sequences loaded
+1590.0s 38 2200 sequences loaded
+1661.8s 39 2300 sequences loaded
+1735.0s 40 2400 sequences loaded
+1809.8s 41 2500 sequences loaded
+1883.2s 42 2600 sequences loaded
+1954.8s 43 2700 sequences loaded
+2027.2s 44 2800 sequences loaded
+2103.6s 45 2900 sequences loaded
+2194.8s 46 3000 sequences loaded
+2271.9s 47 3100 sequences loaded
+2349.5s 48 3200 sequences loaded
+2427.2s 49 3300 sequences loaded
+2504.5s 50 3400 sequences loaded
+2580.0s 51 3500 sequences loaded
+2655.4s 52 3600 sequences loaded
+2730.5s 53 3700 sequences loaded
+2807.5s 54 3800 sequences loaded
+2889.1s 55 3900 sequences loaded
+2965.6s 56 4000 sequences loaded
+3041.7s 57 4100 sequences loaded
+3119.6s 58 4200 sequences loaded
+3198.5s 59 4300 sequences loaded
+3275.0s 60 4400 sequences loaded
+3353.2s 61 4500 sequences loaded
+3431.2s 62 4600 sequences loaded
+3508.3s 63 4700 sequences loaded
+3594.5s 64 4800 sequences loaded
+3678.6s 65 4900 sequences loaded
+3761.7s 66 5000 sequences loaded
+3843.7s 67 5100 sequences loaded
+3993.7s 68 train (5164050, 640) | early-stop (497500, 640) | 3972s
+4320.7s 69 Training until validation scores don't improve for 100 rounds
+4761.5s 70 [100]	es's wpearson: 0.435102
+5120.5s 71 [200]	es's wpearson: 0.444375
+5448.3s 72 [300]	es's wpearson: 0.44676
+5695.0s 73 Early stopping, best iteration is:
+5695.0s 74 [283]	es's wpearson: 0.44712
+5695.0s 75 leaves127 t0: 283 trees, 1440s
+5758.8s 76 Training until validation scores don't improve for 100 rounds
+6207.8s 77 [100]	es's wpearson: 0.409477
+6566.8s 78 [200]	es's wpearson: 0.417481
+6890.3s 79 [300]	es's wpearson: 0.418846
+7183.8s 80 [400]	es's wpearson: 0.419794
+7383.7s 81 Early stopping, best iteration is:
+7383.7s 82 [372]	es's wpearson: 0.420074
+7383.7s 83 leaves127 t1: 372 trees, 1689s
+7447.7s 84 Training until validation scores don't improve for 100 rounds
+7987.6s 85 [100]	es's wpearson: 0.435357
+8418.9s 86 [200]	es's wpearson: 0.437932
+8801.5s 87 [300]	es's wpearson: 0.43745
+8932.7s 88 Early stopping, best iteration is:
+8932.7s 89 [237]	es's wpearson: 0.43908
+8932.7s 90 leaves255 t0: 237 trees, 1549s
+8997.0s 91 Training until validation scores don't improve for 100 rounds
+9536.3s 92 [100]	es's wpearson: 0.414796
+9965.9s 93 [200]	es's wpearson: 0.420676
+10347.7s 94 [300]	es's wpearson: 0.42079
+10490.4s 95 Early stopping, best iteration is:
+10490.4s 96 [240]	es's wpearson: 0.421495
+10490.4s 97 leaves255 t1: 240 trees, 1558s
+11857.1s 98 === leaves127 (trees t0 283, t1 372)
+11857.1s 99 100-299: leaves127 vs v4           WP 0.4293 (t0 0.4273, t1 0.4313) | gain: score -0.0041 [-0.0087, +0.0003] | t0 -0.0009 [-0.0060, +0.0046] | t1 -0.0073 [-0.0133, -0.0016]
+11857.3s 100 LOCKED 300-749: leaves127 vs v4    WP 0.4386 (t0 0.4268, t1 0.4503) | gain: score +0.0002 [-0.0028, +0.0035] | t0 -0.0017 [-0.0063, +0.0037] | t1 +0.0020 [-0.0014, +0.0054]
+11857.3s 101 ALL 100-749: leaves127 vs v4       WP 0.4359 (t0 0.4270, t1 0.4448) | gain: score -0.0011 [-0.0033, +0.0013] | t0 -0.0015 [-0.0051, +0.0022] | t1 -0.0007 [-0.0038, +0.0020]
+11857.3s 102 === leaves255 (trees t0 237, t1 240)
+11857.5s 103 100-299: leaves255 vs v4           WP 0.4275 (t0 0.4214, t1 0.4335) | gain: score -0.0059 [-0.0116, -0.0002] | t0 -0.0068 [-0.0149, +0.0012] | t1 -0.0050 [-0.0106, +0.0007]
+11857.5s 104 LOCKED 300-749: leaves255 vs v4    WP 0.4365 (t0 0.4279, t1 0.4451) | gain: score -0.0019 [-0.0046, +0.0012] | t0 -0.0006 [-0.0050, +0.0041] | t1 -0.0032 [-0.0062, -0.0002]
+11857.6s 105 ALL 100-749: leaves255 vs v4       WP 0.4339 (t0 0.4261, t1 0.4418) | gain: score -0.0031 [-0.0058, -0.0006] | t0 -0.0024 [-0.0065, +0.0013] | t1 -0.0037 [-0.0064, -0.0011]
+11864.0s 106 v4: 302 us/row
+11866.1s 107 leaves127: 248 us/row = 0.82 x v4
+11868.6s 108 leaves255: 241 us/row = 0.80 x v4
+11874.8s 109 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+11874.8s 110 cells[i][c] = re.sub('\\\\\|', '|', cell)
+11875.1s 111 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+11875.1s 112 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+11876.1s 113 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+11876.3s 114 [NbConvertApp] Writing 108561 bytes to __notebook__.ipynb
+11879.6s 115 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+11880.6s 116 [NbConvertApp] Writing 641424 bytes to __results__.html

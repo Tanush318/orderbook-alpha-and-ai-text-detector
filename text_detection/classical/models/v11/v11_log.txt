@@ -1,0 +1,15 @@
+train 725,550 texts | test 4,367 from /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv | 4 CPUs
+training pool 474,827 | validation 250,723 | LightGBM rows 137,853 (humans 15,317)
+word table 100,263 words | 26 features done | 239s
+TF-IDF trained on 76,585 texts in 1136s
+  LightGBM: best 315 trees -> refit with 346 on 137,853 rows (balanced=False)
+R0: validation LightGBM 0.9143 | TF-IDF 0.8211 | blend 0.9492 | chat-only 0.9817
+  LightGBM: best 229 trees -> refit with 252 on 137,853 rows (balanced=True)
+R1_balanced: validation LightGBM 0.9136 | TF-IDF 0.8211 | blend 0.9468 | chat-only 0.9797
+first 10 R0 test scores: [0.581177, 0.745958, 0.088436, 0.224456, 0.453263, 0.021433, 0.868102, 0.503046, 0.865033, 0.06714]
+  LightGBM: best 623 trees -> refit with 685 on 186,570 rows (balanced=False)
+R2 refit-all: LightGBM rows 186,570, TF-IDF rows 103,650 | 819s
+submission_R0.csv: 4,367 rows | Spearman vs R0 1.0000
+submission_R1_balanced.csv: 4,367 rows | Spearman vs R0 0.9800
+submission_R2_refit_all.csv: 4,367 rows | Spearman vs R0 0.9452
+R0 model files 32.6 MB | total 37.2 min

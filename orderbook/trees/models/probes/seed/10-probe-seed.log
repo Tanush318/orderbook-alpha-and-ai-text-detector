@@ -1,0 +1,156 @@
+7.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.8s 3 0.00s - to python to disable frozen modules.
+7.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.5s 7 0.00s - to python to disable frozen modules.
+8.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+15.7s 9 lightgbm 4.6.0 | CPUs: 4
+16.4s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet ['/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t0.txt', '/kaggle/input/datasets/kaggle-user/iml-v4-models/model_t1.txt']
+16.5s 11 Writing metric.py
+16.5s 12 Writing features.py
+16.5s 13 Writing data.py
+16.5s 14 Writing mlp.py
+16.5s 15 Writing model.py
+16.6s 16 Writing postproc.py
+17.5s 17 model for the comparison: found (v4: 640 / 640 features)
+19.2s 18 train row groups: 5190 | using 5190 | ranking on 800
+19.2s 19 640 features (the v4 list)
+19.4s 20 feature groups computed: ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | features: 640
+88.2s 21 100 sequences loaded
+156.5s 22 200 sequences loaded
+224.5s 23 300 sequences loaded
+292.5s 24 400 sequences loaded
+360.8s 25 500 sequences loaded
+429.6s 26 600 sequences loaded
+498.5s 27 700 sequences loaded
+566.4s 28 800 sequences loaded
+637.1s 29 900 sequences loaded
+706.3s 30 1000 sequences loaded
+775.1s 31 1100 sequences loaded
+849.7s 32 1200 sequences loaded
+919.8s 33 1300 sequences loaded
+989.9s 34 1400 sequences loaded
+1060.5s 35 1500 sequences loaded
+1131.1s 36 1600 sequences loaded
+1202.2s 37 1700 sequences loaded
+1273.0s 38 1800 sequences loaded
+1344.5s 39 1900 sequences loaded
+1415.2s 40 2000 sequences loaded
+1492.7s 41 2100 sequences loaded
+1563.9s 42 2200 sequences loaded
+1634.9s 43 2300 sequences loaded
+1705.2s 44 2400 sequences loaded
+1774.4s 45 2500 sequences loaded
+1842.8s 46 2600 sequences loaded
+1911.7s 47 2700 sequences loaded
+1980.0s 48 2800 sequences loaded
+2049.2s 49 2900 sequences loaded
+2124.8s 50 3000 sequences loaded
+2199.2s 51 3100 sequences loaded
+2272.7s 52 3200 sequences loaded
+2348.3s 53 3300 sequences loaded
+2423.6s 54 3400 sequences loaded
+2495.2s 55 3500 sequences loaded
+2568.0s 56 3600 sequences loaded
+2643.8s 57 3700 sequences loaded
+2717.0s 58 3800 sequences loaded
+2795.9s 59 3900 sequences loaded
+2873.2s 60 4000 sequences loaded
+2946.8s 61 4100 sequences loaded
+3020.1s 62 4200 sequences loaded
+3093.1s 63 4300 sequences loaded
+3165.0s 64 4400 sequences loaded
+3237.3s 65 4500 sequences loaded
+3313.4s 66 4600 sequences loaded
+3388.6s 67 4700 sequences loaded
+3463.2s 68 4800 sequences loaded
+3544.0s 69 4900 sequences loaded
+3623.6s 70 5000 sequences loaded
+3702.9s 71 5100 sequences loaded
+3776.6s 72 train: (5164050, 640) 13.2 GB 3757s
+3850.6s 73 100 sequences loaded
+3850.6s 74 early-stop: (497500, 640) 3831s total
+4093.7s 75 binned the data in 243s
+4151.0s 76 Training until validation scores don't improve for 100 rounds
+4349.1s 77 [50]	es's wpearson: 0.417998
+4519.5s 78 [100]	es's wpearson: 0.429639
+4671.0s 79 [150]	es's wpearson: 0.434743
+4816.1s 80 [200]	es's wpearson: 0.439613
+4955.2s 81 [250]	es's wpearson: 0.441782
+5084.9s 82 [300]	es's wpearson: 0.440885
+5208.0s 83 [350]	es's wpearson: 0.441255
+5213.4s 84 Early stopping, best iteration is:
+5213.4s 85 [252]	es's wpearson: 0.441794
+5213.4s 86 t0: best #trees = 252, 1120s
+5268.1s 87 Training until validation scores don't improve for 100 rounds
+5465.8s 88 [50]	es's wpearson: 0.398727
+5636.1s 89 [100]	es's wpearson: 0.414322
+5785.9s 90 [150]	es's wpearson: 0.420908
+5929.9s 91 [200]	es's wpearson: 0.423669
+6068.0s 92 [250]	es's wpearson: 0.426502
+6202.0s 93 [300]	es's wpearson: 0.428768
+6325.3s 94 [350]	es's wpearson: 0.428226
+6436.7s 95 [400]	es's wpearson: 0.428706
+6546.0s 96 [450]	es's wpearson: 0.429135
+6654.6s 97 [500]	es's wpearson: 0.430172
+6757.6s 98 [550]	es's wpearson: 0.429751
+6757.6s 99 Did not meet early stopping. Best iteration is:
+6757.6s 100 [530]	es's wpearson: 0.430483
+6757.6s 101 t1: best #trees = 530, 1544s
+7078.0s 102 VALIDATION WP = 0.4295   (t0 = 0.4263, t1 = 0.4327)   [sequences 100-299, 320s]
+7078.0s 103 v1 on these same sequences:  0.3739 (t0 0.3715, t1 0.3763) -> public LB 0.3668
+7078.0s 104 v2 on these same sequences:  0.4158 (t0 0.4075, t1 0.4240) -> public LB 0.4162
+7078.0s 105 v3 on these same sequences:  0.4292 (t0 0.4277, t1 0.4308) -> public LB 0.4271
+7078.0s 106 reference GRU on public test: 0.421 (t0 0.393, t1 0.449)
+7078.0s 107 v4 recomputed here: WP 0.4334 (t0 0.4282, t1 0.4385)
+7078.0s 108 REP (100-299): seed7 vs v4         WP 0.4295 (t0 0.4263, t1 0.4327) | gain: score -0.0039 [-0.0077, -0.0004] | t0 -0.0019 [-0.0064, +0.0029] | t1 -0.0058 [-0.0108, -0.0010]
+7810.2s 109 LOCKED WP = 0.4366   (t0 = 0.4253, t1 = 0.4480)   [sequences 300-749, 732s]
+7810.2s 110 v4 on the locked sequences: WP 0.4384 (t0 0.4285, t1 0.4483)
+7810.2s 111 LOCKED (300-749): seed7 vs v4      WP 0.4366 (t0 0.4253, t1 0.4480) | gain: score -0.0017 [-0.0037, +0.0006] | t0 -0.0032 [-0.0058, -0.0001] | t1 -0.0003 [-0.0039, +0.0031]
+7810.2s 112 ALL (100-749): seed7 vs v4         WP 0.4346 (t0 0.4256, t1 0.4436) | gain: score -0.0024 [-0.0045, -0.0008] | t0 -0.0029 [-0.0055, -0.0005] | t1 -0.0019 [-0.0047, +0.0010]
+7810.3s 113 --- top features for t0:
+7810.3s 114 i0_p3                    0.114
+7810.3s 115 i0_p3_ema3               0.100
+7810.3s 116 i0_pask_minus_pbid       0.031
+7810.3s 117 i0_p3_ema10              0.023
+7810.3s 118 i0_p3_ema30              0.015
+7810.3s 119 i0_dp1_ema3              0.014
+7810.3s 120 i0_dv1_ema30             0.012
+7810.3s 121 i0_dp1                   0.012
+7810.3s 122 i0_v4_dev30              0.011
+7810.3s 123 i0_p17                   0.010
+7810.3s 124 i1_dv1_ema30             0.009
+7810.3s 125 i0_dv1_ema10             0.008
+7810.3s 126 i0_p1                    0.008
+7810.3s 127 i0_v4_dev100             0.008
+7810.3s 128 i0_v4_dev3               0.008
+7810.3s 129 --- top features for t1:
+7810.3s 130 i0_p20_ema3              0.078
+7810.3s 131 i0_p16_ema3              0.049
+7810.3s 132 i0_p20_ema30             0.031
+7810.3s 133 i0_p21_ema3              0.028
+7810.3s 134 i0_p15                   0.021
+7810.3s 135 i0_dv2_ema3              0.019
+7810.3s 136 i0_p19                   0.013
+7810.3s 137 i1_dp2_ema30             0.013
+7810.3s 138 i0_dp2_ema30             0.012
+7810.3s 139 i0_dv1_ema10             0.011
+7810.3s 140 i0_v15_dev1000           0.010
+7810.3s 141 i0_v4_dev30              0.010
+7810.3s 142 i0_v4_dev100             0.009
+7810.3s 143 i1_dp2_ema10             0.008
+7810.3s 144 i0_p11                   0.008
+7810.4s 145 model size on disk: 5.8 MB
+7810.5s 146 LightGBM: t0 model 640 features, t1 model 640 features, trees [252, 530] | 640 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg')
+7827.2s 147 row-by-row vs batch max diff: 5.96e-08  ->  OK
+7827.2s 148 321 us/row | 32.1 ms per 100 rows | projected 32.1 min for 300 sequences
+7831.7s 149 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+7831.7s 150 cells[i][c] = re.sub('\\\\\|', '|', cell)
+7831.9s 151 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+7831.9s 152 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+7833.0s 153 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+7833.1s 154 [NbConvertApp] Writing 105795 bytes to __notebook__.ipynb
+7836.2s 155 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+7837.1s 156 [NbConvertApp] Writing 602991 bytes to __results__.html

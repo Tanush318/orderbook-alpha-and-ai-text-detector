@@ -1,0 +1,83 @@
+11.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.8s 3 0.00s - to python to disable frozen modules.
+11.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.6s 7 0.00s - to python to disable frozen modules.
+12.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.9s 9 Writing gru_train.py
+29.5s 10 [   0.0 min] device: cuda Tesla T4 | torch 2.11.0+cu130
+29.7s 11 [   0.0 min] train: /kaggle/input/datasets/kaggle-user/tabular/train.parquet | validation: /kaggle/input/datasets/kaggle-user/tabular/validation.parquet
+31.8s 12 [   0.0 min] disk free in /tmp/unc: 2700.0 GB, RAM available 31.2 GB -> training sequences 5190 of 5190 (23.3 GB float16, on disk)
+240.4s 13 [   3.5 min]   loaded 500/5190 sequences of train.parquet
+448.0s 14 [   7.0 min]   loaded 1000/5190 sequences of train.parquet
+653.1s 15 [  10.4 min]   loaded 1500/5190 sequences of train.parquet
+857.6s 16 [  13.8 min]   loaded 2000/5190 sequences of train.parquet
+1063.7s 17 [  17.2 min]   loaded 2500/5190 sequences of train.parquet
+1267.9s 18 [  20.6 min]   loaded 3000/5190 sequences of train.parquet
+1473.7s 19 [  24.1 min]   loaded 3500/5190 sequences of train.parquet
+1680.2s 20 [  27.5 min]   loaded 4000/5190 sequences of train.parquet
+1887.4s 21 [  31.0 min]   loaded 4500/5190 sequences of train.parquet
+2095.0s 22 [  34.4 min]   loaded 5000/5190 sequences of train.parquet
+2174.6s 23 [  35.8 min] train loaded
+2236.9s 24 [  36.8 min]   loaded 500/650 sequences of validation.parquet
+2252.5s 25 [  37.1 min] validation loaded: early stopping 100 seqs, final predictions 650 seqs
+2255.3s 26 [  37.1 min] === A1_gru128_raw: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'name': 'A1_gru128_raw', 'rnn': 'gru', 'hidden': 128, 'layers': 2, 'ema': False, 'loss': 'mse', 'budget_min': 150} | inputs 116 | 246,274 weights (1.0 MB)
+2458.4s 27 [  40.5 min] A1_gru128_raw epoch 1: train loss 1.4367 | val 0-99 WP 0.4076 (t0 0.4146, t1 0.4007) | 3.3 min | lr 1.00e-03
+2629.1s 28 [  43.3 min] A1_gru128_raw epoch 2: train loss 1.3707 | val 0-99 WP 0.4076 (t0 0.4218, t1 0.3935) | 2.8 min | lr 1.00e-03
+2784.4s 29 [  45.9 min] A1_gru128_raw epoch 3: train loss 1.3412 | val 0-99 WP 0.4300 (t0 0.4369, t1 0.4230) | 2.6 min | lr 5.00e-04
+2947.4s 30 [  48.6 min] A1_gru128_raw epoch 4: train loss 1.3309 | val 0-99 WP 0.4308 (t0 0.4374, t1 0.4242) | 2.7 min | lr 5.00e-04
+3103.5s 31 [  51.2 min] A1_gru128_raw epoch 5: train loss 1.3258 | val 0-99 WP 0.4325 (t0 0.4377, t1 0.4274) | 2.6 min | lr 5.00e-04
+3267.9s 32 [  54.0 min] A1_gru128_raw epoch 6: train loss 1.3184 | val 0-99 WP 0.4321 (t0 0.4388, t1 0.4253) | 2.7 min | lr 5.00e-04
+3436.2s 33 [  56.8 min] A1_gru128_raw epoch 7: train loss 1.2976 | val 0-99 WP 0.4360 (t0 0.4380, t1 0.4339) | 2.8 min | lr 2.50e-04
+3606.5s 34 [  59.6 min] A1_gru128_raw epoch 8: train loss 1.2824 | val 0-99 WP 0.4370 (t0 0.4401, t1 0.4339) | 2.8 min | lr 2.50e-04
+3778.4s 35 [  62.5 min] A1_gru128_raw epoch 9: train loss 1.2673 | val 0-99 WP 0.4234 (t0 0.4249, t1 0.4220) | 2.9 min | lr 2.50e-04
+3947.5s 36 [  65.3 min] A1_gru128_raw epoch 10: train loss 1.2465 | val 0-99 WP 0.4237 (t0 0.4195, t1 0.4279) | 2.8 min | lr 1.25e-04
+4119.7s 37 [  68.2 min] A1_gru128_raw epoch 11: train loss 1.2246 | val 0-99 WP 0.4139 (t0 0.4038, t1 0.4240) | 2.9 min | lr 6.25e-05
+4119.7s 38 [  68.2 min] A1_gru128_raw: early stop (best epoch 8, WP 0.4370)
+4135.3s 39 [  68.4 min] A1_gru128_raw BEST epoch 8: val 0-99 0.4370 | alone 100-299 0.4288 (t0 0.4297, t1 0.4280) | alone LOCKED 300-749 0.4379 (t0 0.4293, t1 0.4465)
+4145.9s 40 [  68.6 min] A1_gru128_raw CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.0728836059570312e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 9.179115295410156e-06, "cpu_seconds_per_sequence_4_threads": 2.7086377143859863}  -> 300 test sequences on CPU about 13.5 min
+4146.5s 41 [  68.6 min] === A2_gru256_ema: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'name': 'A2_gru256_ema', 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': True, 'loss': 'mse', 'budget_min': 210} | inputs 452 | 1,037,314 weights (4.1 MB)
+5108.7s 42 [  84.7 min] A2_gru256_ema epoch 1: train loss 1.4616 | val 0-99 WP 0.3973 (t0 0.4041, t1 0.3905) | 16.0 min | lr 1.00e-03
+6071.0s 43 [ 100.7 min] A2_gru256_ema epoch 2: train loss 1.3964 | val 0-99 WP 0.3937 (t0 0.4125, t1 0.3749) | 16.0 min | lr 1.00e-03
+7031.5s 44 [ 116.7 min] A2_gru256_ema epoch 3: train loss 1.3599 | val 0-99 WP 0.4169 (t0 0.4257, t1 0.4081) | 16.0 min | lr 5.00e-04
+8001.2s 45 [ 132.9 min] A2_gru256_ema epoch 4: train loss 1.3465 | val 0-99 WP 0.4227 (t0 0.4289, t1 0.4165) | 16.2 min | lr 5.00e-04
+8977.8s 46 [ 149.1 min] A2_gru256_ema epoch 5: train loss 1.3407 | val 0-99 WP 0.4301 (t0 0.4373, t1 0.4229) | 16.3 min | lr 5.00e-04
+9942.2s 47 [ 165.2 min] A2_gru256_ema epoch 6: train loss 1.3341 | val 0-99 WP 0.4271 (t0 0.4303, t1 0.4239) | 16.1 min | lr 5.00e-04
+10910.4s 48 [ 181.4 min] A2_gru256_ema epoch 7: train loss 1.3116 | val 0-99 WP 0.4321 (t0 0.4365, t1 0.4276) | 16.1 min | lr 2.50e-04
+11873.9s 49 [ 197.4 min] A2_gru256_ema epoch 8: train loss 1.2955 | val 0-99 WP 0.4283 (t0 0.4351, t1 0.4216) | 16.1 min | lr 2.50e-04
+12844.9s 50 [ 213.6 min] A2_gru256_ema epoch 9: train loss 1.2623 | val 0-99 WP 0.4096 (t0 0.4130, t1 0.4062) | 16.2 min | lr 1.25e-04
+13803.0s 51 [ 229.6 min] A2_gru256_ema epoch 10: train loss 1.2336 | val 0-99 WP 0.4140 (t0 0.4186, t1 0.4095) | 16.0 min | lr 6.25e-05
+13803.0s 52 [ 229.6 min] A2_gru256_ema: early stop (best epoch 7, WP 0.4321)
+13938.7s 53 [ 231.8 min] A2_gru256_ema BEST epoch 7: val 0-99 0.4321 | alone 100-299 0.4252 (t0 0.4282, t1 0.4222) | alone LOCKED 300-749 0.4445 (t0 0.4325, t1 0.4565)
+13950.6s 54 [ 232.0 min] A2_gru256_ema CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 1.430511474609375e-06, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 1.0579824447631836e-05, "cpu_seconds_per_sequence_4_threads": 2.8627820014953613}  -> 300 test sequences on CPU about 14.3 min
+13950.7s 55 [ 232.0 min] === A3_gru256_ema_pearson: {'batch': 32, 'chunk': 2000, 'lr': 0.001, 'wd': 0.0001, 'max_epochs': 30, 'patience': 3, 'seed': 42, 'name': 'A3_gru256_ema_pearson', 'rnn': 'gru', 'hidden': 256, 'layers': 2, 'ema': True, 'loss': 'pearson', 'budget_min': 210} | inputs 452 | 1,037,314 weights (4.1 MB)
+14900.4s 56 [ 247.9 min] A3_gru256_ema_pearson epoch 1: train loss 0.7029 | val 0-99 WP 0.3836 (t0 0.3895, t1 0.3778) | 15.8 min | lr 1.00e-03
+15855.8s 57 [ 263.8 min] A3_gru256_ema_pearson epoch 2: train loss 0.6778 | val 0-99 WP 0.3552 (t0 0.3527, t1 0.3576) | 15.9 min | lr 1.00e-03
+16806.0s 58 [ 279.6 min] A3_gru256_ema_pearson epoch 3: train loss 0.6587 | val 0-99 WP 0.3892 (t0 0.3951, t1 0.3832) | 15.8 min | lr 5.00e-04
+17758.9s 59 [ 295.5 min] A3_gru256_ema_pearson epoch 4: train loss 0.6498 | val 0-99 WP 0.3893 (t0 0.3925, t1 0.3860) | 15.9 min | lr 5.00e-04
+18710.0s 60 [ 311.3 min] A3_gru256_ema_pearson epoch 5: train loss 0.6414 | val 0-99 WP 0.4068 (t0 0.4134, t1 0.4003) | 15.9 min | lr 5.00e-04
+19662.1s 61 [ 327.2 min] A3_gru256_ema_pearson epoch 6: train loss 0.6376 | val 0-99 WP 0.4080 (t0 0.4106, t1 0.4054) | 15.9 min | lr 5.00e-04
+20608.1s 62 [ 343.0 min] A3_gru256_ema_pearson epoch 7: train loss 0.6317 | val 0-99 WP 0.4217 (t0 0.4288, t1 0.4147) | 15.8 min | lr 5.00e-04
+21560.3s 63 [ 358.9 min] A3_gru256_ema_pearson epoch 8: train loss 0.6276 | val 0-99 WP 0.4137 (t0 0.4262, t1 0.4012) | 15.9 min | lr 5.00e-04
+22506.0s 64 [ 374.6 min] A3_gru256_ema_pearson epoch 9: train loss 0.6148 | val 0-99 WP 0.4210 (t0 0.4278, t1 0.4141) | 15.8 min | lr 2.50e-04
+23452.2s 65 [ 390.4 min] A3_gru256_ema_pearson epoch 10: train loss 0.6077 | val 0-99 WP 0.4320 (t0 0.4376, t1 0.4264) | 15.8 min | lr 1.25e-04
+24397.7s 66 [ 406.1 min] A3_gru256_ema_pearson epoch 11: train loss 0.6025 | val 0-99 WP 0.4235 (t0 0.4284, t1 0.4186) | 15.8 min | lr 1.25e-04
+25342.9s 67 [ 421.9 min] A3_gru256_ema_pearson epoch 12: train loss 0.5985 | val 0-99 WP 0.4312 (t0 0.4391, t1 0.4233) | 15.8 min | lr 6.25e-05
+26288.5s 68 [ 437.7 min] A3_gru256_ema_pearson epoch 13: train loss 0.5938 | val 0-99 WP 0.4363 (t0 0.4428, t1 0.4297) | 15.8 min | lr 3.13e-05
+26577.8s 69 [ 442.5 min] A3_gru256_ema_pearson epoch 14: train loss 0.5815 | val 0-99 WP 0.4333 (t0 0.4408, t1 0.4257) | 4.8 min | lr 3.13e-05 | budget reached
+26715.6s 70 [ 444.8 min] A3_gru256_ema_pearson BEST epoch 13: val 0-99 0.4363 | alone 100-299 0.4320 (t0 0.4316, t1 0.4324) | alone LOCKED 300-749 0.4406 (t0 0.4283, t1 0.4529)
+26727.5s 71 [ 445.0 min] A3_gru256_ema_pearson CHECKS: {"whole_vs_chunked": 0.0, "whole_vs_rowbyrow_300": 9.5367431640625e-07, "lookahead_change_before_5000": 0.0, "gpu_vs_cpu": 8.851289749145508e-06, "cpu_seconds_per_sequence_4_threads": 3.0689055919647217}  -> 300 test sequences on CPU about 15.3 min
+26728.1s 72 [ 445.0 min] ALL DONE
+26728.1s 73 [ 445.0 min]   A1_gru128_raw: val0-99 0.4370 | 100-299 0.4288 | locked 0.4379 | epochs 8 | CPU 2.71 s/seq
+26728.1s 74 [ 445.0 min]   A2_gru256_ema: val0-99 0.4321 | 100-299 0.4252 | locked 0.4445 | epochs 7 | CPU 2.86 s/seq
+26728.1s 75 [ 445.0 min]   A3_gru256_ema_pearson: val0-99 0.4363 | 100-299 0.4320 | locked 0.4406 | epochs 13 | CPU 3.07 s/seq
+26738.8s 76 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+26738.8s 77 cells[i][c] = re.sub('\\\\\|', '|', cell)
+26739.3s 78 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+26739.3s 79 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+26741.2s 80 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+26741.3s 81 [NbConvertApp] Writing 36813 bytes to __notebook__.ipynb
+26743.9s 82 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+26745.1s 83 [NbConvertApp] Writing 410256 bytes to __results__.html

@@ -1,0 +1,56 @@
+{'split': 's1', 'test': 'base', 'variant': 'LGB + chat TF-IDF w0.3', 'grade': 0.9716} | 138s
+s1: NB-SVM done | 153s
+s1: MLP done | 159s
+s1: stacking done | 431s
+s1: 7,107 validation texts also scored by DeBERTa
+split                  test                     variant  grade
+   s1                  base      LGB + chat TF-IDF w0.3 0.9716
+   s1            (a) NB-SVM                NB-SVM alone 0.8748
+   s1            (a) NB-SVM               + NB-SVM 0.15 0.9729
+   s1            (a) NB-SVM                + NB-SVM 0.3 0.9676
+   s1            (a) NB-SVM NB-SVM instead of TF-IDF-LR 0.9687
+   s1               (b) MLP                   MLP alone 0.9335
+   s1               (b) MLP                  + MLP 0.15 0.9718
+   s1               (b) MLP                   + MLP 0.3 0.9696
+   s1          (c) stacking     LGB with TF-IDF feature 0.9731
+   s1          (c) stacking   stacked LGB + TF-IDF 0.15 0.9668
+   s1          (c) stacking    stacked LGB + TF-IDF 0.3 0.9608
+   s1 (d) DeBERTa (overlap)             base on overlap 0.9625
+   s1 (d) DeBERTa (overlap)              + DeBERTa 0.05 0.9662
+   s1 (d) DeBERTa (overlap)               + DeBERTa 0.1 0.9718
+   s1 (d) DeBERTa (overlap)               + DeBERTa 0.2 0.9751
+{'split': 's2', 'test': 'base', 'variant': 'LGB + chat TF-IDF w0.3', 'grade': 0.9061} | 595s
+s2: NB-SVM done | 614s
+s2: MLP done | 628s
+s2: stacking done | 979s
+split         test                     variant  grade
+   s2         base      LGB + chat TF-IDF w0.3 0.9061
+   s2   (a) NB-SVM                NB-SVM alone 0.8235
+   s2   (a) NB-SVM               + NB-SVM 0.15 0.9156
+   s2   (a) NB-SVM                + NB-SVM 0.3 0.9211
+   s2   (a) NB-SVM NB-SVM instead of TF-IDF-LR 0.8936
+   s2      (b) MLP                   MLP alone 0.7277
+   s2      (b) MLP                  + MLP 0.15 0.8905
+   s2      (b) MLP                   + MLP 0.3 0.8728
+   s2 (c) stacking     LGB with TF-IDF feature 0.9104
+   s2 (c) stacking   stacked LGB + TF-IDF 0.15 0.9153
+   s2 (c) stacking    stacked LGB + TF-IDF 0.3 0.9141
+
+=== summary ===
+                 test                     variant     s1     s2   mean
+                 base      LGB + chat TF-IDF w0.3 0.9716 0.9061 0.9388
+           (a) NB-SVM                NB-SVM alone 0.8748 0.8235 0.8492
+           (a) NB-SVM               + NB-SVM 0.15 0.9729 0.9156 0.9442
+           (a) NB-SVM                + NB-SVM 0.3 0.9676 0.9211 0.9444
+           (a) NB-SVM NB-SVM instead of TF-IDF-LR 0.9687 0.8936 0.9312
+              (b) MLP                   MLP alone 0.9335 0.7277 0.8306
+              (b) MLP                  + MLP 0.15 0.9718 0.8905 0.9312
+              (b) MLP                   + MLP 0.3 0.9696 0.8728 0.9212
+         (c) stacking     LGB with TF-IDF feature 0.9731 0.9104 0.9418
+         (c) stacking   stacked LGB + TF-IDF 0.15 0.9668 0.9153 0.9410
+         (c) stacking    stacked LGB + TF-IDF 0.3 0.9608 0.9141 0.9374
+(d) DeBERTa (overlap)             base on overlap 0.9625    NaN 0.9625
+(d) DeBERTa (overlap)              + DeBERTa 0.05 0.9662    NaN 0.9662
+(d) DeBERTa (overlap)               + DeBERTa 0.1 0.9718    NaN 0.9718
+(d) DeBERTa (overlap)               + DeBERTa 0.2 0.9751    NaN 0.9751
+DONE 16.3 min

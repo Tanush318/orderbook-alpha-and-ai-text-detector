@@ -1,0 +1,21 @@
+v7_submission.ipynb on Kaggle with the rerun models (output of the Kaggle notebook "v8-train" = v7_train_all.ipynb). Saved from Kaggle 22 Nov 2026.
+Trimmed: debugger warnings, the pip retry warnings (Internet was off, so pip could not reach pypi.org: harmless, onnxruntime is not used) and the nbconvert lines.
+
+210.1s  ERROR: No matching distribution found for onnxruntime==1.23.2
+210.2s  pip exit code: 1 | pyarrow version in use: 23.0.1
+210.2s  Writing features.py / mlp.py / memory.py / model.py
+211.7s  models: /kaggle/input/notebooks/kaggle-user/v8-train/model_t0.txt /kaggle/input/notebooks/kaggle-user/v8-train/model_t1.txt | info: /kaggle/input/notebooks/kaggle-user/v8-train/model_info.json | mlp: /kaggle/input/notebooks/kaggle-user/v8-train/mlp.npz
+211.7s  test features: /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet
+211.7s  sample submission: /kaggle/input/competitions/iml-project-tabular/sample_submission.csv
+217.9s  LightGBM: t0 = average of 1 model(s), trees [495], features [600] | t1 = average of 1 model(s), trees [467], features [640] | 962 trees in total | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+217.9s  governor fallback: LightGBM: t0 = average of 1 model(s), trees [250], features [640] | t1 = average of 1 model(s), trees [350], features [640] | 600 trees in total | MLP: 600 features, blend weight of LightGBM [0.7, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+217.9s  governor: limit 40 min (full -> fallback)
+218.2s  sequences in the test file: 75
+220.2s  warm-up done in 2.0s (not counted in the governor's timing)
+303.2s    25/75 row groups, 83s elapsed, ~249s projected total
+386.4s    50/75 row groups, 166s elapsed, ~249s projected total
+469.1s    75/75 row groups, 249s elapsed, ~249s projected total
+469.1s  done in 249s, 1,492,575 predictions | governor: no switch (full model for every sequence)
+475.1s  (1492575, 3)
+
+Kaggle submission: FAILED (22 Nov). The notebook finished and every format assert passed; Cause: Kaggle submitted `features.py` (a helper file the notebook writes to its Output) instead of `submission.csv`, so the metric could not read it ("Evaluation metric raised an unexpected error"). Fix: in the Submit dialog pick `submission.csv` from the Output files.

@@ -1,0 +1,76 @@
+14.1s	9	lightgbm 4.6.0 | CPUs: 4
+15.1s	10	/kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz
+15.1s	11	model folder: /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3
+15.1s	12	model folder: /kaggle/input/datasets/kaggle-user/iml-v4-models
+15.1s	13	model folder: /kaggle/input/notebooks/kaggle-user/10-probe-seed
+15.1s	14	model folder: /kaggle/input/notebooks/kaggle-user/seed-7-v5
+15.1s	15	model folder: /kaggle/input/notebooks/kaggle-user/v5-train
+15.6s	22	v3             t0: 600 features, 495 trees | t1: 600 features, 454 trees | /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3
+15.6s	23	v4             t0: 640 features, 522 trees | t1: 640 features, 467 trees | /kaggle/input/datasets/kaggle-user/iml-v4-models
+16.0s	24	seed7          t0: 640 features, 252 trees | t1: 640 features, 530 trees | /kaggle/input/notebooks/kaggle-user/10-probe-seed
+16.2s	25	v5s7           t0: 700 features, 449 trees | t1: 700 features, 486 trees | /kaggle/input/notebooks/kaggle-user/seed-7-v5
+16.2s	26	v5             t0: 700 features, 336 trees | t1: 700 features, 544 trees | /kaggle/input/notebooks/kaggle-user/v5-train
+16.2s	27	MLP: 600 features
+16.4s	28	1000 features in total, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg', 'range', 'lag')
+1619.1s	43	  750 sequences predicted, 1603s
+1619.1s	44	tree slices add up to the full predictions: OK
+1635.2s	45	308 trees: 202 us/row | 943 trees: 258 us/row | 943 trees + MLP: 308 us/row
+1635.2s	46	-> base 174 us + 0.089 us per tree + MLP 50 us
+1635.2s	47	35 minutes allow about 1971 trees in total without the MLP
+1635.2s	48	35 minutes allow about 1415 trees in total with the MLP
+1701.3s	49	t0: 112 options scored, 66s
+1777.9s	50	t1: 129 options scored, 143s
+1777.9s	52	--- t0: every model alone at full length, then the 8 best options without the MLP
+1777.9s	53	   v3@495                               495 trees | no MLP 0.4331 | with MLP (w=0.75) 0.4374
+1777.9s	54	   v4@522                               522 trees | no MLP 0.4333 | with MLP (w=0.75) 0.4377
+1777.9s	55	   seed7@252                            252 trees | no MLP 0.4311 | with MLP (w=0.7) 0.4367
+1777.9s	56	   v5s7@449                             449 trees | no MLP 0.4303 | with MLP (w=0.7) 0.4360
+1777.9s	57	   v5@336                               336 trees | no MLP 0.4266 | with MLP (w=0.7) 0.4338
+1777.9s	58	   ...
+1777.9s	59	   v3@495 + v4@522                     1017 trees | no MLP 0.4373 | with MLP (w=0.8) 0.4401
+1777.9s	60	   v3@495 + v4@500                      995 trees | no MLP 0.4372 | with MLP (w=0.8) 0.4401
+1777.9s	61	   v3@495 + v5s7@449                    944 trees | no MLP 0.4368 | with MLP (w=0.8) 0.4398
+1777.9s	62	   v3@450 + v4@450                      900 trees | no MLP 0.4366 | with MLP (w=0.8) 0.4397
+1777.9s	63	   v3@450 + v5s7@449                    899 trees | no MLP 0.4364 | with MLP (w=0.75) 0.4396
+1777.9s	64	   v4@522 + v5s7@449                    971 trees | no MLP 0.4363 | with MLP (w=0.75) 0.4396
+1777.9s	65	   v3@350 + v4@350                      700 trees | no MLP 0.4363 | with MLP (w=0.75) 0.4397
+1777.9s	66	   v3@400 + v4@400                      800 trees | no MLP 0.4363 | with MLP (w=0.75) 0.4396
+1777.9s	68	--- t1: every model alone at full length, then the 8 best options without the MLP
+1777.9s	69	   v3@454                               454 trees | no MLP 0.4291 | with MLP (w=0.75) 0.4332
+1777.9s	70	   v4@467                               467 trees | no MLP 0.4368 | with MLP (w=0.8) 0.4396
+1777.9s	71	   seed7@530                            530 trees | no MLP 0.4330 | with MLP (w=0.8) 0.4363
+1777.9s	72	   v5s7@486                             486 trees | no MLP 0.4234 | with MLP (w=0.7) 0.4297
+1777.9s	73	   v5@544                               544 trees | no MLP 0.4275 | with MLP (w=0.75) 0.4325
+1777.9s	74	   ...
+1777.9s	75	   v4@467 + seed7@530                   997 trees | no MLP 0.4379 | with MLP (w=0.8) 0.4400
+1777.9s	76	   v4@467 + seed7@500                   967 trees | no MLP 0.4377 | with MLP (w=0.8) 0.4399
+1777.9s	77	   v4@450 + seed7@450                   900 trees | no MLP 0.4373 | with MLP (w=0.8) 0.4396
+1777.9s	78	   v4@467                               467 trees | no MLP 0.4368 | with MLP (w=0.8) 0.4396
+1777.9s	79	   v3@454 + v4@467                      921 trees | no MLP 0.4367 | with MLP (w=0.8) 0.4389
+1777.9s	80	   v4@467 + v5@544                     1011 trees | no MLP 0.4365 | with MLP (w=0.8) 0.4389
+1777.9s	81	   v4@450                               450 trees | no MLP 0.4365 | with MLP (w=0.8) 0.4394
+1777.9s	82	   v3@450 + v4@450                      900 trees | no MLP 0.4365 | with MLP (w=0.8) 0.4388
+1778.0s	83	MLP OFF: score on 0-299 = 0.4374 | t0: v3@495 + v4@500 | t1: v4@467 + seed7@500 | 1962 trees, about 34.9 min
+1778.0s	84	MLP ON : score on 0-299 = 0.4397 | t0: v3@495 + v5s7@449 | t1: v4@467 | weights of LightGBM 0.8, 0.8 | 1411 trees, about 35.0 min
+1778.0s	86	The price of the time limit (score on sequences 0-299; compare the differences, not the levels):
+1778.0s	87	   limit   25 min: score 0.4351 | about 24.7 min, 817 trees, MLP off
+1778.0s	88	   limit   30 min: score 0.4388 | about 29.7 min, 817 trees, MLP on
+1778.0s	89	   limit   35 min: score 0.4397 | about 35.0 min, 1411 trees, MLP on
+1778.0s	90	   limit   40 min: score 0.4400 | about 39.9 min, 1962 trees, MLP on
+1778.0s	91	   limit   45 min: score 0.4401 | about 40.3 min, 2014 trees, MLP on
+1778.0s	92	   limit   50 min: score 0.4401 | about 40.3 min, 2014 trees, MLP on
+1778.0s	93	   limit   60 min: score 0.4401 | about 40.3 min, 2014 trees, MLP on
+1778.0s	94	   limit     none: score 0.4401 | about 40.3 min, 2014 trees, MLP on
+1778.0s	95	   -> our 35-minute line costs 0.0004 against no limit
+1778.0s	97	FINAL ->  t0: v3@495 + v5s7@449 | t1: v4@467 | MLP ON, weights of LightGBM [0.8, 0.8]
+1778.9s	98	v3 on 0-299: WP 0.4311 (t0 0.4331, t1 0.4291) | on the locked 300-749: WP 0.4367 (t0 0.4301, t1 0.4433)
+1778.9s	99	CHOSEN ON 0-299: FINAL vs v3       WP 0.4397 (t0 0.4398, t1 0.4396) | gain: score +0.0086 [+0.0058, +0.0116] | t0 +0.0068 [+0.0030, +0.0111] | t1 +0.0105 [+0.0063, +0.0145]
+1778.9s	100	LOCKED 300-749: FINAL vs v3        WP 0.4447 (t0 0.4373, t1 0.4521) | gain: score +0.0080 [+0.0053, +0.0107] | t0 +0.0072 [+0.0049, +0.0099] | t1 +0.0088 [+0.0046, +0.0134]
+1779.4s	101	blend 1 on the locked 300-749: WP 0.4429 (t0 0.4337, t1 0.4520)
+1779.4s	102	CHOSEN ON 0-299: FINAL vs blend 1  WP 0.4397 (t0 0.4398, t1 0.4396) | gain: score +0.0020 [+0.0005, +0.0037] | t0 +0.0032 [+0.0004, +0.0067] | t1 +0.0007 [-0.0006, +0.0019]
+1779.4s	103	LOCKED 300-749: FINAL vs blend 1   WP 0.4447 (t0 0.4373, t1 0.4521) | gain: score +0.0018 [+0.0009, +0.0028] | t0 +0.0036 [+0.0018, +0.0053] | t1 +0.0001 [-0.0011, +0.0012]
+1779.4s	105	locked gain over blend 1 is REAL (range above 0)
+1779.7s	157	LightGBM: t0 = average of 2 model(s), trees [495, 449], features [600, 700] | t1 = average of 1 model(s), trees [467], features [640] | 1411 trees in total | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 1000 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg', 'range', 'lag')
+1792.3s	158	row-by-row vs batch max diff: 2.38e-07  ->  OK
+1792.3s	159	FINAL model: 317 us/row | 31.7 ms per 100 rows | projected 31.7 min for 300 sequences (estimate was 35.0) | 11.2 MB
+(Kaggle log of 09_blend, second version, 15 Nov. Debugger warnings, the "Writing *.py" lines, the per-50-sequence progress lines and the model_info.json printout are left out; model_info.json is saved next to this file.)

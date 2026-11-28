@@ -1,0 +1,12 @@
+{
+ "version": "full_train_plus_val_v4",
+ "files": [
+  "model_full16_t1_v4.txt",
+  "model_full16_t0_v4_250.txt"
+ ],
+ "trees": {
+  "model_full16_t1_v4.txt": 467,
+  "model_full16_t0_v4_250.txt": 250
+ },
+ "n_seq": 5940
+}

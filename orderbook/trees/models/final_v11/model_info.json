@@ -1,0 +1,107 @@
+{
+ "version": "final_v11",
+ "description": "v10 (v9 models + budget governor) + pattern memory: a transition table (previous i0 price pattern -> current pattern, average target, train + validation; built by 29_memory_full). Where the key is known: p += w * (table - p). Locked validation gain (28_pattern_memory, train-only table): +0.0005 [+0.0001, +0.0009].",
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "governor": {
+  "limit_min": 45,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.8
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 250
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1.txt",
+      "trees": 350
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  "hard_min": 50,
+  "decide_after": 20,
+  "emergency": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.75
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 150
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1.txt",
+      "trees": 200
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  }
+ },
+ "linear": {
+  "file": "linear.npz",
+  "weights": [
+   [
+    0.65,
+    0.25,
+    0.1
+   ],
+   [
+    0.8,
+    0.2,
+    0.0
+   ]
+  ]
+ },
+ "memory": {
+  "file": "memory.npz",
+  "kind": "transition",
+  "shrink": [
+   50.0,
+   10.0
+  ],
+  "w": [
+   0.1,
+   0.05
+  ]
+ }
+}

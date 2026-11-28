@@ -1,0 +1,46 @@
+{
+ "version": "v4_fast_agg_640f",
+ "val_wp": 0.4333513034404111,
+ "val_t0": 0.4281780290784275,
+ "val_t1": 0.43852457780239473,
+ "locked_wp": 0.4383947034969977,
+ "locked_t0": 0.4285162695900308,
+ "locked_t1": 0.44827313740396457,
+ "locked_v3": [
+  0.4367127795434471,
+  0.43014097372460675,
+  0.44328458536228754
+ ],
+ "size_mb": 7.271284,
+ "trees": [
+  522,
+  467
+ ],
+ "n_train_seq": 5190,
+ "train_stride": 20,
+ "params": {
+  "objective": "regression",
+  "learning_rate": 0.07,
+  "num_leaves": 63,
+  "min_data_in_leaf": 1000,
+  "feature_fraction": 0.5,
+  "bagging_fraction": 0.7,
+  "bagging_freq": 1,
+  "lambda_l2": 10.0,
+  "metric": "None",
+  "verbose": -1,
+  "seed": 42,
+  "num_threads": 4
+ },
+ "n_features": 640,
+ "add_groups": [
+  "fast",
+  "agg"
+ ],
+ "n_rank_seq": 800,
+ "use_mlp": false,
+ "blend_w_lgb": [
+  1.0,
+  1.0
+ ]
+}

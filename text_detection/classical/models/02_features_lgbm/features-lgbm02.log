@@ -1,0 +1,103 @@
+13.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.3s 3 0.00s - to python to disable frozen modules.
+13.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+14.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+14.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+14.3s 7 0.00s - to python to disable frozen modules.
+14.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.0s 9 Writing tdata.py
+16.1s 10 Writing tmetric.py
+16.1s 11 Writing tsplit.py
+16.1s 12 Writing tnorm.py
+16.1s 13 Writing tmodel.py
+16.1s 14 Writing tfeat.py
+16.3s 15 Writing taug.py
+16.3s 16 Writing tfmodel.py
+16.4s 17 Writing official_metric.py
+25.5s 18 cores: 4
+54.3s 19 train 725,550 | test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv (4,367 texts) | sample_submission 14,552 ids
+579.1s 20 features: (725550, 43) in 525s
+587.8s 21 
+587.8s 22 ===== split ('news', 'mistral-chat'): fit rows 423,336 (sub 122,904), early-stop rows 14,157, val rows 192,535 =====
+588.3s 23 part   rows  human  machine   setA   setB  sources  domains  generators
+588.3s 24 train 472099  15229   456870 305350 166749     9850        7          11
+588.3s 25 val 192535   5501   187034 123235  69300     3521        8          12
+855.6s 26 A_sub: 375 trees, 9s
+1154.2s 27 A_all: 327 trees, 299s
+1372.5s 28 B_sub: 523 trees, augmented 61,459 copies, 218s
+1384.7s 29 {'name': 'A_sub', 'tpr@5%fpr': 0.8972, 'auroc': 0.9804, 'n': 192535, 'tpr_paraphrase': np.float64(0.4685), 'fpr_insert_par(h)': np.float64(0.4389), 'tpr_unseen_dom': np.float64(0.8274), 'tpr_unseen_gen': np.float64(0.9842)}
+1385.4s 30 {'name': 'A_all', 'tpr@5%fpr': 0.89, 'auroc': 0.9794, 'n': 192535, 'tpr_paraphrase': np.float64(0.4676), 'fpr_insert_par(h)': np.float64(0.4333), 'tpr_unseen_dom': np.float64(0.8165), 'tpr_unseen_gen': np.float64(0.9833)}
+1385.9s 31 {'name': 'B_sub', 'tpr@5%fpr': 0.8503, 'auroc': 0.9733, 'n': 192535, 'tpr_paraphrase': np.float64(0.5191), 'fpr_insert_par(h)': np.float64(0.2222), 'tpr_unseen_dom': np.float64(0.7434), 'tpr_unseen_gen': np.float64(0.9785)}
+1385.9s 32 
+1385.9s 33 A_sub feature importance (gain share), top 20:
+1385.9s 34 para_pw            0.3667
+1385.9s 35 ttr200             0.1192
+1385.9s 36 log_words          0.0577
+1385.9s 37 n_chars            0.0453
+1385.9s 38 line_len_mean      0.0360
+1385.9s 39 rep_bigram         0.0304
+1385.9s 40 lines_pw           0.0289
+1385.9s 41 hapax200           0.0248
+1385.9s 42 zlib_ratio         0.0169
+1385.9s 43 sent_len_std       0.0167
+1385.9s 44 rarity_std         0.0163
+1385.9s 45 sent_len_cv        0.0148
+1385.9s 46 comma_pw           0.0144
+1385.9s 47 dblspace_pw        0.0137
+1385.9s 48 pronoun_i_share    0.0135
+1385.9s 49 rarity_mean        0.0130
+1385.9s 50 starts_space       0.0127
+1385.9s 51 other_punct_pw     0.0115
+1385.9s 52 rarity_p10         0.0108
+1385.9s 53 rep_trigram        0.0106
+2542.5s 54 TF-IDF: 76,145 texts, 1156s
+2543.1s 55 {'name': 'TFIDF', 'tpr@5%fpr': 0.6507, 'auroc': 0.9121, 'n': 192535, 'tpr_paraphrase': np.float64(0.4673), 'fpr_insert_par(h)': np.float64(0.0611), 'tpr_unseen_dom': np.float64(0.447), 'tpr_unseen_gen': np.float64(0.9026)}
+2553.1s 56 
+2553.1s 57 -- blends (half 1 chooses the weight, half 2 judges) --
+2553.1s 58 features model  tfidf_w (chosen on half 1)  half1  half2 blend  half2 model alone  half2 gain
+2553.1s 59 A_sub                         0.2 0.9291       0.9137             0.8910      0.0226
+2553.1s 60 A_all                         0.2 0.9229       0.9035             0.8862      0.0173
+2553.1s 61 B_sub                         0.3 0.8967       0.8721             0.8455      0.0266
+2553.1s 62 
+2553.1s 63 -- split 1 summary (whole validation) --
+2553.1s 64 name  tpr@5%fpr  auroc      n  tpr_paraphrase  fpr_insert_par(h)  tpr_unseen_dom  tpr_unseen_gen
+2553.1s 65 A_sub     0.8972 0.9804 192535          0.4685             0.4389          0.8274          0.9842
+2553.1s 66 A_all     0.8900 0.9794 192535          0.4676             0.4333          0.8165          0.9833
+2553.1s 67 B_sub     0.8503 0.9733 192535          0.5191             0.2222          0.7434          0.9785
+2553.1s 68 TFIDF     0.6507 0.9121 192535          0.4673             0.0611          0.4470          0.9026
+2553.1s 69 A_sub+TFIDF w0.2     0.9215 0.9852 192535          0.5364             0.3111          0.8623          0.9912
+2553.1s 70 A_all+TFIDF w0.2     0.9154 0.9844 192535          0.5333             0.2944          0.8518          0.9910
+2553.1s 71 B_sub+TFIDF w0.3     0.8847 0.9787 192535          0.5828             0.1556          0.7965          0.9819
+2554.0s 72 
+2554.0s 73 ===== split ('reddit', 'gpt4'): fit rows 448,140 (sub 122,220), early-stop rows 15,048, val rows 191,730 =====
+2554.5s 74 part   rows  human  machine   setA   setB  sources  domains  generators
+2554.5s 75 train 503316  15252   488064 325083 178233     9851        7          11
+2554.5s 76 val 191730   5478   186252 123200  68530     3520        8          12
+2813.9s 77 A_sub: 344 trees, 8s
+3036.8s 78 B_sub: 509 trees, augmented 61,090 copies, 223s
+3044.4s 79 {'name': 'A_sub', 'tpr@5%fpr': 0.9261, 'auroc': 0.9858, 'n': 191730, 'tpr_paraphrase': np.float64(0.6786), 'fpr_insert_par(h)': np.float64(0.6517), 'tpr_unseen_dom': np.float64(0.8651), 'tpr_unseen_gen': np.float64(0.9958)}
+3045.1s 80 {'name': 'B_sub', 'tpr@5%fpr': 0.9084, 'auroc': 0.9825, 'n': 191730, 'tpr_paraphrase': np.float64(0.7318), 'fpr_insert_par(h)': np.float64(0.3427), 'tpr_unseen_dom': np.float64(0.8411), 'tpr_unseen_gen': np.float64(0.9963)}
+3045.1s 81 
+3045.1s 82 -- split 2 summary --
+3045.1s 83 name  tpr@5%fpr  auroc      n  tpr_paraphrase  fpr_insert_par(h)  tpr_unseen_dom  tpr_unseen_gen
+3045.1s 84 A_sub     0.9261 0.9858 191730          0.6786             0.6517          0.8651          0.9958
+3045.1s 85 B_sub     0.9084 0.9825 191730          0.7318             0.3427          0.8411          0.9963
+3049.9s 86 A training rows: sub (split 1: A_all 0.89 vs A_sub 0.8972)
+3222.3s 87 final A: 186,570 rows, 413 trees, 3.5 MB, 37,583 parameters
+3651.6s 88 final B: 373,140 rows, 576 trees, 4.1 MB, 52,416 parameters
+4207.2s 89 final TF-IDF: 25.0 MB, 600,001 parameters
+4229.0s 90 submission_A.csv: 14,552 rows (4,367 with text)
+4250.2s 91 submission_B.csv: 14,552 rows (4,367 with text)
+4250.2s 92 submission.csv = model A (higher split-1 validation grade)
+4263.3s 93 inference (features + rarity + trees + TF-IDF, all from raw text): 0.663s per 100 texts -> 1.6 min for all 14,552 test ids
+4263.3s 94 total size of final files: 32.6 MB; parameters: {'A': 37583, 'B': 52416, 'TFIDF': 600001} (limits: 800 MB, 200M parameters)
+4263.3s 95 total notebook time 70.6 min
+4269.6s 96 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+4269.6s 97 cells[i][c] = re.sub('\\\\\|', '|', cell)
+4269.9s 98 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+4269.9s 99 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+4271.0s 100 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+4271.1s 101 [NbConvertApp] Writing 77976 bytes to __notebook__.ipynb
+4274.8s 102 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+4275.8s 103 [NbConvertApp] Writing 551078 bytes to __results__.html

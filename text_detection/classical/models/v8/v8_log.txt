@@ -1,0 +1,19 @@
+test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 842s
+TF-IDF all (validation side): 76,145 texts, 948s
+TF-IDF chat (validation side): 76,145 texts, 916s
+       candidate  chat_only_val  all_val  paraphrase_tpr features trees
+        PCH_tfCH         0.9845   0.8401          0.6755       35   281
+     mlex_tfCH30         0.9766   0.8074          0.6235       30   431
+             ENS         0.9755   0.8371          0.6240        -     -
+       mlex_tfCH         0.9729   0.8029          0.5956       30   431
+    mlex_m3_tfCH         0.9700   0.8027          0.5691       27   447
+            P_tf         0.9582   0.9482          0.5796       35   353
+PCH_m_lexical_tf         0.9548   0.8123          0.5577       30   431
+validation cannot judge pruning-type changes (analysis 23 Nov): the public LB decides
+final P: 389 trees, 186,570 training rows
+final PCH: 310 trees, 186,570 training rows
+final MLEX: 475 trees, 186,570 training rows
+final MLEX_M3: 492 trees, 186,570 training rows
+Spearman P_tf vs v4 submission_P_tf.csv: 1.0
+rank agreement with PCH_m_lexical_tf on test: {'P_tf': np.float64(0.937), 'PCH_tfCH': np.float64(0.945), 'PCH_m_lexical_tf': np.float64(1.0), 'mlex_tfCH': np.float64(0.996), 'mlex_tfCH30': np.float64(0.991), 'mlex_m3_tfCH': np.float64(0.942), 'ENS': np.float64(0.986)}
+wrote 7 submission files | submission.csv = mlex_tfCH | saved models 64.1 MB | total 86.8 min

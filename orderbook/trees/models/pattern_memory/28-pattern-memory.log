@@ -1,0 +1,13 @@
+(Kaggle log of 28_pattern_memory, 17 Nov; about 29 min. Inputs: competition data, iml-v4-models, iml-v5-submission (holds the same train-only v3 t0 model; baseline locked WP 0.4446 = notebooks 24/27, so the comparison is valid), mlp-swa-train. Debugger/nbconvert lines left out.)
+table pattern       : 245,001 keys
+table pattern_trade : 740,761 keys
+table transition    : 640,897 keys
+table pattern_age   : 245,888 keys
+coverage of validation rows: pattern 99.7%, pattern_trade 99.4%, transition 99.2%, pattern_age 99.7%
+v10 recipe (train-only parts): 0-299 0.4384 | locked WP 0.4446 (t0 0.4361, t1 0.4531)
+t0 A transition shrink 50: w 0.10 -> on 0-299 0.4383 (+0.0009)   [best t0; next: A pattern shrink 500 +0.0004]
+t1 A transition shrink 10: w 0.05 -> on 0-299 0.4396 (+0.0002)   [best t1; B transition +0.0000; A pattern* w 0.00]
+chosen (best of A and B): t0 A ('transition', 50.0) w 0.1 | t1 A ('transition', 10.0) w 0.05
+LOCKED 300-749: chosen WP 0.4451 (t0 0.4362, t1 0.4539) | gain: score +0.0005 [+0.0001, +0.0009] | t0 +0.0001 [-0.0006, +0.0008] | t1 +0.0009 [+0.0004, +0.0014]
+LOCKED 300-749: B only (leftover-error tables) WP 0.4445 | gain: score -0.0000 [-0.0002, +0.0001] | t0 -0.0003 [-0.0007, +0.0000] | t1 +0.0002 [+0.0001, +0.0004]
+per instrument (locked): step 0.125 (55 seqs) +0.0009 | 0.241 (63) -0.0003 | 0.469 (147) -0.0000 | 0.657 (185) +0.0002

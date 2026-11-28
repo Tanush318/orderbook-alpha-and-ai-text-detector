@@ -1,0 +1,221 @@
+11.0s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.0s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.0s 3 0.00s - to python to disable frozen modules.
+11.0s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.9s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.9s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.9s 7 0.00s - to python to disable frozen modules.
+11.9s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+20.9s 9 lightgbm 4.6.0 | scikit-learn 1.6.1 | CPUs: 4
+21.0s 10 /kaggle/input/datasets/kaggle-user/tabular/train.parquet /kaggle/input/datasets/kaggle-user/tabular/validation.parquet
+21.0s 11 Writing metric.py
+21.1s 12 Writing features.py
+21.1s 13 Writing data.py
+21.2s 14 Writing mlp.py
+21.3s 15 Writing model.py
+21.3s 16 Writing postproc.py
+21.3s 17 Writing memory.py
+62.3s 18 100 sequences loaded
+97.8s 19 200 sequences loaded
+134.0s 20 300 sequences loaded
+170.8s 21 400 sequences loaded
+207.3s 22 500 sequences loaded
+243.7s 23 600 sequences loaded
+279.7s 24 700 sequences loaded
+315.5s 25 800 sequences loaded
+350.7s 26 900 sequences loaded
+386.2s 27 1000 sequences loaded
+421.4s 28 1100 sequences loaded
+456.6s 29 1200 sequences loaded
+491.8s 30 1300 sequences loaded
+527.2s 31 1400 sequences loaded
+562.4s 32 1500 sequences loaded
+597.8s 33 1600 sequences loaded
+633.2s 34 1700 sequences loaded
+668.6s 35 1800 sequences loaded
+704.1s 36 1900 sequences loaded
+739.7s 37 2000 sequences loaded
+775.0s 38 2100 sequences loaded
+819.0s 39 2200 sequences loaded
+860.5s 40 2300 sequences loaded
+899.4s 41 2400 sequences loaded
+936.7s 42 2500 sequences loaded
+973.9s 43 2600 sequences loaded
+1010.3s 44 2700 sequences loaded
+1047.5s 45 2800 sequences loaded
+1088.9s 46 2900 sequences loaded
+1126.9s 47 3000 sequences loaded
+1163.2s 48 3100 sequences loaded
+1199.0s 49 3200 sequences loaded
+1236.7s 50 3300 sequences loaded
+1272.5s 51 3400 sequences loaded
+1307.6s 52 3500 sequences loaded
+1344.9s 53 3600 sequences loaded
+1380.8s 54 3700 sequences loaded
+1417.9s 55 3800 sequences loaded
+1466.6s 56 3900 sequences loaded
+1507.1s 57 4000 sequences loaded
+1548.1s 58 4100 sequences loaded
+1588.1s 59 4200 sequences loaded
+1628.3s 60 4300 sequences loaded
+1668.1s 61 4400 sequences loaded
+1707.7s 62 4500 sequences loaded
+1749.3s 63 4600 sequences loaded
+1788.0s 64 4700 sequences loaded
+1825.1s 65 4800 sequences loaded
+1861.8s 66 4900 sequences loaded
+1898.3s 67 5000 sequences loaded
+1936.9s 68 5100 sequences loaded
+1975.5s 69 train part: (6451170, 600) 15.5 GB 1952s
+1975.5s 70 5190 training sequences only (twin), 6,451,170 rows
+7296.3s 71 model_t0.txt: t0, 1319 trees, learning rate 0.03, 5033s, 9.7 MB
+7370.9s 72 100 sequences loaded
+7442.1s 73 200 sequences loaded
+7513.0s 74 300 sequences loaded
+7579.1s 75 400 sequences loaded
+7636.7s 76 500 sequences loaded
+7694.6s 77 600 sequences loaded
+7752.9s 78 700 sequences loaded
+7818.8s 79 800 sequences loaded
+7878.3s 80 900 sequences loaded
+7937.9s 81 1000 sequences loaded
+7997.1s 82 1100 sequences loaded
+8056.3s 83 1200 sequences loaded
+8114.8s 84 1300 sequences loaded
+8174.0s 85 1400 sequences loaded
+8232.5s 86 1500 sequences loaded
+8289.5s 87 1600 sequences loaded
+8346.6s 88 1700 sequences loaded
+8403.8s 89 1800 sequences loaded
+8464.4s 90 1900 sequences loaded
+8521.5s 91 2000 sequences loaded
+8579.6s 92 2100 sequences loaded
+8637.9s 93 2200 sequences loaded
+8697.3s 94 2300 sequences loaded
+8756.2s 95 2400 sequences loaded
+8815.1s 96 2500 sequences loaded
+8873.6s 97 2600 sequences loaded
+8933.5s 98 2700 sequences loaded
+8991.5s 99 2800 sequences loaded
+9053.9s 100 2900 sequences loaded
+9113.2s 101 3000 sequences loaded
+9171.6s 102 3100 sequences loaded
+9229.5s 103 3200 sequences loaded
+9288.0s 104 3300 sequences loaded
+9345.7s 105 3400 sequences loaded
+9402.7s 106 3500 sequences loaded
+9460.0s 107 3600 sequences loaded
+9517.8s 108 3700 sequences loaded
+9575.2s 109 3800 sequences loaded
+9633.8s 110 3900 sequences loaded
+9697.6s 111 4000 sequences loaded
+9758.2s 112 4100 sequences loaded
+9816.0s 113 4200 sequences loaded
+9874.3s 114 4300 sequences loaded
+9933.1s 115 4400 sequences loaded
+9990.7s 116 4500 sequences loaded
+10048.3s 117 4600 sequences loaded
+10105.9s 118 4700 sequences loaded
+10163.9s 119 4800 sequences loaded
+10221.5s 120 4900 sequences loaded
+10281.2s 121 5000 sequences loaded
+10338.2s 122 5100 sequences loaded
+10391.2s 123 train part: (6451170, 640) 16.5 GB 3094s
+10391.2s 124 5190 training sequences only (twin), 6,451,170 rows
+16180.5s 125 model_t1.txt: t1, 1337 trees, learning rate 0.03, 5370s, 9.8 MB
+16223.8s 126 100 sequences loaded
+16264.3s 127 200 sequences loaded
+16305.2s 128 300 sequences loaded
+16347.5s 129 400 sequences loaded
+16388.5s 130 500 sequences loaded
+16428.9s 131 600 sequences loaded
+16469.3s 132 700 sequences loaded
+16509.1s 133 800 sequences loaded
+16548.5s 134 900 sequences loaded
+16591.6s 135 1000 sequences loaded
+16630.9s 136 1100 sequences loaded
+16670.3s 137 1200 sequences loaded
+16709.9s 138 1300 sequences loaded
+16749.7s 139 1400 sequences loaded
+16789.9s 140 1500 sequences loaded
+16829.6s 141 1600 sequences loaded
+16869.4s 142 1700 sequences loaded
+16908.7s 143 1800 sequences loaded
+16948.3s 144 1900 sequences loaded
+16987.7s 145 2000 sequences loaded
+17030.8s 146 2100 sequences loaded
+17071.0s 147 2200 sequences loaded
+17110.9s 148 2300 sequences loaded
+17151.0s 149 2400 sequences loaded
+17193.7s 150 2500 sequences loaded
+17234.4s 151 2600 sequences loaded
+17274.5s 152 2700 sequences loaded
+17315.0s 153 2800 sequences loaded
+17355.1s 154 2900 sequences loaded
+17395.1s 155 3000 sequences loaded
+17435.5s 156 3100 sequences loaded
+17475.5s 157 3200 sequences loaded
+17514.8s 158 3300 sequences loaded
+17558.9s 159 3400 sequences loaded
+17599.4s 160 3500 sequences loaded
+17644.3s 161 3600 sequences loaded
+17685.4s 162 3700 sequences loaded
+17725.8s 163 3800 sequences loaded
+17766.2s 164 3900 sequences loaded
+17807.1s 165 4000 sequences loaded
+17847.4s 166 4100 sequences loaded
+17888.4s 167 4200 sequences loaded
+17929.0s 168 4300 sequences loaded
+17969.4s 169 4400 sequences loaded
+18009.7s 170 4500 sequences loaded
+18052.5s 171 4600 sequences loaded
+18092.4s 172 4700 sequences loaded
+18133.1s 173 4800 sequences loaded
+18174.0s 174 4900 sequences loaded
+18213.7s 175 5000 sequences loaded
+18259.7s 176 5100 sequences loaded
+18297.0s 177 train part (only) (5164050, 600) | 2116s
+18333.8s 178 5,164,050 rows, standardized, 2153s
+18368.9s 179 pass  1 done, 35s
+18400.2s 180 pass  2 done, 66s
+18431.3s 181 pass  3 done, 97s
+18469.0s 182 pass  4 done, 135s
+18509.1s 183 pass  5 done, 175s
+18551.2s 184 pass  6 done, 217s
+18594.8s 185 pass  7 done, 261s
+18639.7s 186 pass  8 done, 306s
+18687.8s 187 pass  9 done, 354s
+18746.3s 188 pass 10 done, 412s
+18746.3s 189 weights averaged over 5 passes
+18746.3s 190 saved mlp.npz 0.796062 MB
+18746.8s 191 numpy == scikit-learn: max diff 0.0e+00
+19210.6s 192 train.parquet: 1000 sequences, 463s
+19666.4s 193 train.parquet: 2000 sequences, 919s
+20128.9s 194 train.parquet: 3000 sequences, 1382s
+20592.8s 195 train.parquet: 4000 sequences, 1846s
+21054.1s 196 train.parquet: 5000 sequences, 2307s
+21141.8s 197 saved linear.npz (56 kB) | 2395s
+21277.8s 198 50 validation sequences, 135s
+21408.7s 199 100 validation sequences, 266s
+21538.5s 200 150 validation sequences, 396s
+21670.4s 201 200 validation sequences, 528s
+21810.3s 202 250 validation sequences, 668s
+21938.5s 203 300 validation sequences, 796s
+22068.2s 204 350 validation sequences, 926s
+22197.8s 205 400 validation sequences, 1055s
+22329.7s 206 450 validation sequences, 1187s
+22459.9s 207 500 validation sequences, 1317s
+22590.2s 208 550 validation sequences, 1448s
+22713.6s 209 600 validation sequences, 1571s
+22836.8s 210 650 validation sequences, 1694s
+22838.4s 211 v13 twin (no memory): 100-299 0.4372 (t0 0.4353, t1 0.4391)
+22838.4s 212 v13 twin (no memory): LOCKED 300-749 0.4465 (t0 0.4370, t1 0.4559)  [the deleted cache gave 0.4474]
+22838.4s 213 saved v13_preds.npz (181 MB) | ALL DONE in 6.34 h
+22849.4s 214 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+22849.4s 215 cells[i][c] = re.sub('\\\\\|', '|', cell)
+22850.0s 216 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+22850.0s 217 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+22852.2s 218 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+22852.5s 219 [NbConvertApp] Writing 148690 bytes to __notebook__.ipynb
+22857.3s 220 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+22858.9s 221 [NbConvertApp] Writing 793375 bytes to __results__.html

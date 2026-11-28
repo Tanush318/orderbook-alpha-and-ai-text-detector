@@ -1,0 +1,119 @@
+12.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.6s 3 0.00s - to python to disable frozen modules.
+12.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.5s 7 0.00s - to python to disable frozen modules.
+13.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+24.1s 9 lightgbm 4.6.0 | CPUs: 4
+24.9s 10 scikit-learn 1.6.1 | /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz /kaggle/input/datasets/kaggle-user/mlp-swa-train/mlp_swa_train.npz ['/kaggle/input/datasets/kaggle-user/iml-v4-models', '/kaggle/input/datasets/kaggle-user/iml-v5-submission']
+25.0s 11 Writing metric.py
+25.0s 12 Writing features.py
+25.0s 13 Writing data.py
+25.0s 14 Writing mlp.py
+25.1s 15 Writing model.py
+25.1s 16 Writing postproc.py
+28.2s 17 top raw columns: ['i0_p3', 'i0_p20', 'i0_v4', 'i0_p21', 'i0_dv1', 'i0_v21', 'i0_v15', 'i0_dp2', 'i0_v0', 'i0_dv2', 'i1_dp2', 'i0_v19', 'i1_dv1', 'i0_p17', 'i0_v9', 'i0_dp1', 'i0_p15', 'i0_v13', 'i0_v20', 'i0_v6', 'i0_p8', 'a6', 'i0_v17', 'i0_v5']
+28.2s 18 top-200 features keep 73.0% of the trees' gain
+28.2s 19 440 inputs
+104.0s 20 100 sequences loaded
+177.2s 21 200 sequences loaded
+250.7s 22 300 sequences loaded
+325.0s 23 400 sequences loaded
+398.0s 24 500 sequences loaded
+470.7s 25 600 sequences loaded
+543.2s 26 700 sequences loaded
+616.1s 27 800 sequences loaded
+689.3s 28 900 sequences loaded
+762.8s 29 1000 sequences loaded
+836.9s 30 1100 sequences loaded
+911.2s 31 1200 sequences loaded
+986.0s 32 1300 sequences loaded
+1060.2s 33 1400 sequences loaded
+1134.4s 34 1500 sequences loaded
+1208.0s 35 1600 sequences loaded
+1282.5s 36 1700 sequences loaded
+1356.4s 37 1800 sequences loaded
+1431.0s 38 1900 sequences loaded
+1505.6s 39 2000 sequences loaded
+1580.2s 40 2100 sequences loaded
+1655.0s 41 2200 sequences loaded
+1735.3s 42 2300 sequences loaded
+1813.6s 43 2400 sequences loaded
+1891.4s 44 2500 sequences loaded
+1969.1s 45 2600 sequences loaded
+2046.1s 46 2700 sequences loaded
+2123.4s 47 2800 sequences loaded
+2200.3s 48 2900 sequences loaded
+2279.2s 49 3000 sequences loaded
+2359.8s 50 3100 sequences loaded
+2439.2s 51 3200 sequences loaded
+2517.8s 52 3300 sequences loaded
+2597.2s 53 3400 sequences loaded
+2677.3s 54 3500 sequences loaded
+2756.3s 55 3600 sequences loaded
+2834.9s 56 3700 sequences loaded
+2914.0s 57 3800 sequences loaded
+2994.7s 58 3900 sequences loaded
+3082.9s 59 4000 sequences loaded
+3167.2s 60 4100 sequences loaded
+3248.1s 61 4200 sequences loaded
+3328.5s 62 4300 sequences loaded
+3408.8s 63 4400 sequences loaded
+3489.3s 64 4500 sequences loaded
+3570.9s 65 4600 sequences loaded
+3651.9s 66 4700 sequences loaded
+3733.1s 67 4800 sequences loaded
+3822.6s 68 4900 sequences loaded
+3908.9s 69 5000 sequences loaded
+3996.0s 70 5100 sequences loaded
+4075.0s 71 train (5164050, 440) 9.1 GB 4047s
+4099.1s 72 standardized, 4071s
+4119.3s 73 hist pass  1, 20s
+4138.9s 74 hist pass  2, 39s
+4158.8s 75 hist pass  3, 59s
+4187.1s 76 hist pass  4, 88s
+4215.7s 77 hist pass  5, 116s
+4249.1s 78 hist pass  6, 150s
+4283.3s 79 hist pass  7, 184s
+4318.9s 80 hist pass  8, 220s
+4365.6s 81 hist pass  9, 266s
+4439.0s 82 hist pass 10, 340s
+4455.9s 83 nohist pass  1, 17s
+4472.3s 84 nohist pass  2, 33s
+4488.5s 85 nohist pass  3, 49s
+4511.8s 86 nohist pass  4, 73s
+4540.3s 87 nohist pass  5, 101s
+4572.1s 88 nohist pass  6, 133s
+4610.2s 89 nohist pass  7, 171s
+4660.6s 90 nohist pass  8, 222s
+4727.9s 91 nohist pass  9, 289s
+4812.7s 92 nohist pass 10, 373s
+5048.9s 93 150 sequences, 236s
+5281.8s 94 300 sequences, 469s
+5510.5s 95 450 sequences, 697s
+5739.4s 96 600 sequences, 926s
+5968.2s 97 750 sequences, 1155s
+5968.9s 98 MLP swa     alone on 0-299: WP 0.3964 (t0 0.3951, t1 0.3976)
+5968.9s 99 MLP hist    alone on 0-299: WP 0.3933 (t0 0.3952, t1 0.3913)
+5969.2s 100 MLP nohist  alone on 0-299: WP 0.3890 (t0 0.3912, t1 0.3867)
+5969.4s 101 corr history MLP vs SWA MLP: t0 0.918, t1 0.922
+5970.4s 102 v10 recipe: 0-299 0.4384 | locked WP 0.4446 (t0 0.4361, t1 0.4531)
+5990.2s 103 --- trees + hist MLP + Ridge: weights t0 (0.7, 0.2, 0.1), t1 (0.85, 0.15, 0.0) | on 0-299 0.4369
+5990.2s 104 LOCKED 300-749: hist vs v10 recipe WP 0.4428 (t0 0.4341, t1 0.4514) | gain: score -0.0018 [-0.0028, -0.0009] | t0 -0.0020 [-0.0031, -0.0009] | t1 -0.0016 [-0.0025, -0.0007]
+6009.8s 105 --- trees + nohist MLP + Ridge: weights t0 (0.7, 0.2, 0.1), t1 (0.9, 0.1, 0.0) | on 0-299 0.4367
+6009.8s 106 LOCKED 300-749: nohist vs v10 recipe WP 0.4421 (t0 0.4339, t1 0.4504) | gain: score -0.0025 [-0.0034, -0.0015] | t0 -0.0022 [-0.0033, -0.0011] | t1 -0.0027 [-0.0038, -0.0017]
+6029.4s 107 --- trees + swa MLP + Ridge: weights t0 (0.65, 0.25, 0.1), t1 (0.8, 0.2, 0.0) | on 0-299 0.4384
+6029.4s 108 LOCKED 300-749: swa vs v10 recipe  WP 0.4446 (t0 0.4361, t1 0.4531) | gain: score +0.0000 [+0.0000, +0.0000] | t0 +0.0000 [+0.0000, +0.0000] | t1 +0.0000 [+0.0000, +0.0000]
+6143.4s 109 (record) LOCKED: trees + both MLPs + Ridge [(np.float64(0.6499999999999999), np.float64(0.2), np.float64(0.05), np.float64(0.1)), (np.float64(0.7999999999999999), np.float64(0.2), np.float64(0.0), np.float64(0.0))] WP 0.4445 (t0 0.4360, t1 0.4531) | gain: score -0.0000 [-0.0002, +0.0001] | t0 -0.0001 [-0.0003, +0.0001] | t1 -0.0000 [-0.0000, -0.0000]
+6143.4s 110 
+6143.4s 111 chosen on 0-299: hist, weights [(0.7, 0.2, 0.1), (0.85, 0.15, 0.0)]
+6150.5s 112 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+6150.5s 113 cells[i][c] = re.sub('\\\\\|', '|', cell)
+6150.9s 114 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+6150.9s 115 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+6152.1s 116 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+6152.3s 117 [NbConvertApp] Writing 126072 bytes to __notebook__.ipynb
+6155.7s 118 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+6156.8s 119 [NbConvertApp] Writing 726902 bytes to __results__.html

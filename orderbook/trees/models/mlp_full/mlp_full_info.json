@@ -1,0 +1,10 @@
+{
+ "version": "mlp_full_train_plus_val",
+ "passes": 10,
+ "alpha": 10,
+ "hidden": [
+  256,
+  128
+ ],
+ "n_rows": 5910300
+}

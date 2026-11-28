@@ -1,0 +1,13 @@
+A_local: 310 trees, 33s
+C_nolayout: 784 trees, 31s
+                        name  tpr@5%fpr  auroc     n  paraphrase_tpr  insert_par_fpr(h)  unseen_dom
+                     A_local     0.9172 0.9819 33540           0.462              0.583       0.858
+                  C_nolayout     0.7226 0.9339 33540           0.564              0.048       0.552
+TFIDF(refit-all, optimistic)     0.9928 0.9982 33540           0.988              0.000       0.993
+            A_local+TFIDF0.2     0.9675 0.9939 33540           0.709              0.512       0.938
+         C_nolayout+TFIDF0.2     0.8129 0.9652 33540           0.662              0.048       0.678
+
+check: Spearman(A_local+TFIDF, Kaggle submission_A) on test = 0.971
+Spearman(C+TFIDF, Kaggle A) on test = 0.835
+wrote submission_C_4367.csv
+wrote submission_C_plain_4367.csv

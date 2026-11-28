@@ -1,0 +1,33 @@
+{
+ "version": "final_full_train_plus_val",
+ "description": "same as models/final (v5 try 1 recipe + governor), but every LightGBM model retrained on all 5,190 train + 750 validation sequences with the validated settings and tree counts: t0 = v3 recipe (495 trees), t1 = v4 recipe (467), fallback t0 = v4 recipe (250). MLP unchanged. Fallback: t0 250 trees (weight 0.7), t1 first 350 trees (weight 0.8).",
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "governor": {
+  "limit_min": 40,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.8
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 250
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1.txt",
+      "trees": 350
+     }
+    ]
+   }
+  }
+ }
+}

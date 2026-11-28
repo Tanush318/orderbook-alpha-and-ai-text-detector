@@ -1,0 +1,27 @@
+8.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 3 0.00s - to python to disable frozen modules.
+8.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.5s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.5s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.5s 7 0.00s - to python to disable frozen modules.
+9.5s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.9s 9 lightgbm 4.6.0 | CPUs: 4
+16.9s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet
+17.0s 11 Writing features.py
+17.0s 12 Writing data.py
+17.0s 13 Writing memory.py
+79.5s 14 1000 sequences, 61s
+137.4s 15 2000 sequences, 119s
+197.1s 16 3000 sequences, 178s
+253.8s 17 4000 sequences, 235s
+315.0s 18 5000 sequences, 296s
+371.6s 19 5940 sequences | transition table: 697,900 keys | memory.npz 27.9 MB | 353s
+375.9s 20 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+375.9s 21 cells[i][c] = re.sub('\\\\\|', '|', cell)
+376.2s 22 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+376.2s 23 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+377.0s 24 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+377.1s 25 [NbConvertApp] Writing 60060 bytes to __notebook__.ipynb
+379.9s 26 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+380.6s 27 [NbConvertApp] Writing 485979 bytes to __results__.html

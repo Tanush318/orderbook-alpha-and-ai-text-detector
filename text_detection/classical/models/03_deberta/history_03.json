@@ -1,0 +1,85 @@
+{
+ "best_step": 5335,
+ "best_grade": 0.9818817546090274,
+ "history": [
+  {
+   "step": 1067,
+   "epoch": 0.25,
+   "loss": 0.4090388865495317,
+   "es_grade": 0.9449,
+   "es_auroc": 0.9839,
+   "minutes": 7.9
+  },
+  {
+   "step": 2134,
+   "epoch": 0.5,
+   "loss": 0.18781108867959448,
+   "es_grade": 0.9774,
+   "es_auroc": 0.9935,
+   "minutes": 15.8
+  },
+  {
+   "step": 3201,
+   "epoch": 0.75,
+   "loss": 0.15573187564838611,
+   "es_grade": 0.9743,
+   "es_auroc": 0.9939,
+   "minutes": 23.5
+  },
+  {
+   "step": 4268,
+   "epoch": 1.0,
+   "loss": 0.11216720357991584,
+   "es_grade": 0.9789,
+   "es_auroc": 0.9954,
+   "minutes": 31.3
+  },
+  {
+   "step": 5335,
+   "epoch": 1.25,
+   "loss": 0.06196159909259964,
+   "es_grade": 0.9819,
+   "es_auroc": 0.9965,
+   "minutes": 39.2
+  },
+  {
+   "step": 6402,
+   "epoch": 1.5,
+   "loss": 0.07117003230424879,
+   "es_grade": 0.9805,
+   "es_auroc": 0.9962,
+   "minutes": 47.0
+  },
+  {
+   "step": 7469,
+   "epoch": 1.75,
+   "loss": 0.049360287701988255,
+   "es_grade": 0.9819,
+   "es_auroc": 0.9967,
+   "minutes": 54.9
+  },
+  {
+   "step": 8536,
+   "epoch": 2.0,
+   "loss": 0.04588833571323164,
+   "es_grade": 0.9808,
+   "es_auroc": 0.9969,
+   "minutes": 62.6
+  }
+ ],
+ "total_steps": 8536,
+ "cfg": {
+  "max_len": 512,
+  "bs": 16,
+  "lr": 3e-05,
+  "epochs": 2,
+  "warmup": 0.06,
+  "weight_decay": 0.01,
+  "evals_per_epoch": 4,
+  "aug_share": 0.5,
+  "seed": 42,
+  "max_minutes": 300
+ },
+ "model": "microsoft/deberta-v3-small",
+ "mode": "validate"
+}

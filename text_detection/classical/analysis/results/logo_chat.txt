@@ -1,0 +1,54 @@
+setup 30s | val side 31,263 texts (4,169 humans)
+
+=== step 1: does the judge reproduce the known public-LB order? (feature models, no TF-IDF) ===
+{'config': 'C (no layout)', 'mean': np.float64(0.8385), 'chatgpt': 0.878, 'gpt4': 0.842, 'llama-chat': 0.848, 'mistral-chat': 0.858, 'cohere-chat': 0.708, 'mpt-chat': 0.896} | 44s
+{'config': 'A', 'mean': np.float64(0.9742), 'chatgpt': 0.96, 'gpt4': 0.991, 'llama-chat': 0.984, 'mistral-chat': 0.988, 'cohere-chat': 0.939, 'mpt-chat': 0.983} | 56s
+{'config': 'A + structure', 'mean': np.float64(0.9741), 'chatgpt': 0.961, 'gpt4': 0.991, 'llama-chat': 0.984, 'mistral-chat': 0.989, 'cohere-chat': 0.939, 'mpt-chat': 0.981} | 68s
+{'config': 'A_CH', 'mean': np.float64(0.9771), 'chatgpt': 0.985, 'gpt4': 0.991, 'llama-chat': 0.986, 'mistral-chat': 0.99, 'cohere-chat': 0.943, 'mpt-chat': 0.967} | 75s
+{'config': 'P', 'mean': np.float64(0.9551), 'chatgpt': 0.937, 'gpt4': 0.987, 'llama-chat': 0.981, 'mistral-chat': 0.973, 'cohere-chat': 0.909, 'mpt-chat': 0.945} | 86s
+{'config': 'PCH', 'mean': np.float64(0.9614), 'chatgpt': 0.964, 'gpt4': 0.987, 'llama-chat': 0.983, 'mistral-chat': 0.977, 'cohere-chat': 0.915, 'mpt-chat': 0.942} | 92s
+       config   mean  chatgpt  gpt4  llama-chat  mistral-chat  cohere-chat  mpt-chat  public_LB
+C (no layout) 0.8385    0.878 0.842       0.848         0.858        0.708     0.896    0.42605
+            A 0.9742    0.960 0.991       0.984         0.988        0.939     0.983    0.85832
+A + structure 0.9741    0.961 0.991       0.984         0.989        0.939     0.981    0.86659
+         A_CH 0.9771    0.985 0.991       0.986         0.990        0.943     0.967    0.89451
+            P 0.9551    0.937 0.987       0.981         0.973        0.909     0.945    0.91106
+          PCH 0.9614    0.964 0.987       0.983         0.977        0.915     0.942    0.91830
+rank correlation judge vs public LB: all 6 versions 0.086 | without C -0.600
+(the old split-1 validation ranked A_CH above PCH and A above P: both wrong)
+DONE 1.5 min
+setup 31s | val side 31,263 texts (4,169 humans)
+
+=== step 2: finer layout features on top of PCH (judge = leave-one-chat-model-out) ===
+paragraph features: 15s
+shift of the new features on the test (kept groups average 0.082, dropped 0.126): {'n_paras': np.float32(0.09), 'para_words_mean': np.float32(0.17), 'para_words_cv': np.float32(0.06), 'para_words_max_share': np.float32(0.097), 'sents_per_para': np.float32(0.146), 'first_line_words': np.float32(0.079), 'first_line_no_end_punct': np.float32(0.015), 'inner_breaks_per_para': np.float32(0.112), 'last_para_words_share': np.float32(0.097), 'one_sentence_paras': np.float32(0.073)}
+{'config': 'PCH', 'mean': np.float64(0.9614), 'chatgpt': 0.964, 'gpt4': 0.987, 'llama-chat': 0.983, 'mistral-chat': 0.977, 'cohere-chat': 0.915, 'mpt-chat': 0.942} | 53s
+{'config': 'PCH + paragraph feats', 'mean': np.float64(0.9707), 'chatgpt': 0.975, 'gpt4': 0.99, 'llama-chat': 0.985, 'mistral-chat': 0.988, 'cohere-chat': 0.933, 'mpt-chat': 0.953} | 59s
+{'config': 'PCH + n_paras', 'mean': np.float64(0.9609), 'chatgpt': 0.965, 'gpt4': 0.988, 'llama-chat': 0.984, 'mistral-chat': 0.978, 'cohere-chat': 0.915, 'mpt-chat': 0.936} | 65s
+{'config': 'PCH + para_words_mean', 'mean': np.float64(0.9673), 'chatgpt': 0.972, 'gpt4': 0.988, 'llama-chat': 0.985, 'mistral-chat': 0.985, 'cohere-chat': 0.927, 'mpt-chat': 0.946} | 71s
+{'config': 'PCH + para_words_cv', 'mean': np.float64(0.9601), 'chatgpt': 0.966, 'gpt4': 0.99, 'llama-chat': 0.985, 'mistral-chat': 0.976, 'cohere-chat': 0.906, 'mpt-chat': 0.938} | 78s
+{'config': 'PCH + para_words_max_share', 'mean': np.float64(0.962), 'chatgpt': 0.965, 'gpt4': 0.99, 'llama-chat': 0.984, 'mistral-chat': 0.978, 'cohere-chat': 0.913, 'mpt-chat': 0.941} | 84s
+{'config': 'PCH + sents_per_para', 'mean': np.float64(0.9648), 'chatgpt': 0.969, 'gpt4': 0.989, 'llama-chat': 0.986, 'mistral-chat': 0.982, 'cohere-chat': 0.916, 'mpt-chat': 0.947} | 90s
+{'config': 'PCH + first_line_words', 'mean': np.float64(0.9644), 'chatgpt': 0.969, 'gpt4': 0.988, 'llama-chat': 0.984, 'mistral-chat': 0.983, 'cohere-chat': 0.912, 'mpt-chat': 0.951} | 96s
+{'config': 'PCH + first_line_no_end_punct', 'mean': np.float64(0.964), 'chatgpt': 0.964, 'gpt4': 0.993, 'llama-chat': 0.985, 'mistral-chat': 0.981, 'cohere-chat': 0.914, 'mpt-chat': 0.947} | 102s
+{'config': 'PCH + inner_breaks_per_para', 'mean': np.float64(0.9673), 'chatgpt': 0.973, 'gpt4': 0.987, 'llama-chat': 0.984, 'mistral-chat': 0.984, 'cohere-chat': 0.92, 'mpt-chat': 0.956} | 109s
+{'config': 'PCH + last_para_words_share', 'mean': np.float64(0.9616), 'chatgpt': 0.967, 'gpt4': 0.988, 'llama-chat': 0.984, 'mistral-chat': 0.977, 'cohere-chat': 0.913, 'mpt-chat': 0.942} | 115s
+{'config': 'PCH + one_sentence_paras', 'mean': np.float64(0.9633), 'chatgpt': 0.965, 'gpt4': 0.988, 'llama-chat': 0.985, 'mistral-chat': 0.978, 'cohere-chat': 0.918, 'mpt-chat': 0.945} | 122s
+{'config': 'PCH - punct', 'mean': np.float64(0.9551), 'chatgpt': 0.951, 'gpt4': 0.984, 'llama-chat': 0.98, 'mistral-chat': 0.972, 'cohere-chat': 0.904, 'mpt-chat': 0.939} | 127s
+{'config': 'PCH + structure', 'mean': np.float64(0.9622), 'chatgpt': 0.965, 'gpt4': 0.989, 'llama-chat': 0.983, 'mistral-chat': 0.977, 'cohere-chat': 0.916, 'mpt-chat': 0.942} | 133s
+                       config   mean  chatgpt  gpt4  llama-chat  mistral-chat  cohere-chat  mpt-chat
+        PCH + paragraph feats 0.9707    0.975 0.990       0.985         0.988        0.933     0.953
+        PCH + para_words_mean 0.9673    0.972 0.988       0.985         0.985        0.927     0.946
+  PCH + inner_breaks_per_para 0.9673    0.973 0.987       0.984         0.984        0.920     0.956
+         PCH + sents_per_para 0.9648    0.969 0.989       0.986         0.982        0.916     0.947
+       PCH + first_line_words 0.9644    0.969 0.988       0.984         0.983        0.912     0.951
+PCH + first_line_no_end_punct 0.9640    0.964 0.993       0.985         0.981        0.914     0.947
+     PCH + one_sentence_paras 0.9633    0.965 0.988       0.985         0.978        0.918     0.945
+              PCH + structure 0.9622    0.965 0.989       0.983         0.977        0.916     0.942
+   PCH + para_words_max_share 0.9620    0.965 0.990       0.984         0.978        0.913     0.941
+  PCH + last_para_words_share 0.9616    0.967 0.988       0.984         0.977        0.913     0.942
+                          PCH 0.9614    0.964 0.987       0.983         0.977        0.915     0.942
+                PCH + n_paras 0.9609    0.965 0.988       0.984         0.978        0.915     0.936
+          PCH + para_words_cv 0.9601    0.966 0.990       0.985         0.976        0.906     0.938
+                  PCH - punct 0.9551    0.951 0.984       0.980         0.972        0.904     0.939
+DONE 2.2 min

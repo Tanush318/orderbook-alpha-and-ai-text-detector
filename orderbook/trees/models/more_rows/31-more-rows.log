@@ -1,0 +1,70 @@
+10.6s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+10.6s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+10.6s 3 0.00s - to python to disable frozen modules.
+10.6s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+11.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+11.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+11.6s 7 0.00s - to python to disable frozen modules.
+11.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+21.4s 9 lightgbm 4.6.0 | CPUs: 4
+22.2s 10 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-v5-submission/mlp.npz /kaggle/input/datasets/kaggle-user/mlp-swa-train/mlp_swa_train.npz ['/kaggle/input/datasets/kaggle-user/iml-v4-models', '/kaggle/input/datasets/kaggle-user/iml-v5-submission']
+22.2s 11 Writing metric.py
+22.2s 12 Writing features.py
+22.3s 13 Writing data.py
+22.3s 14 Writing mlp.py
+22.3s 15 Writing model.py
+22.3s 16 Writing postproc.py
+27.0s 17 rows file in /tmp: free disk 1038 GB, needs about 17 GB
+407.8s 18 500 sequences, 995,000 rows, 382s
+799.1s 19 1000 sequences, 1,990,000 rows, 774s
+1186.4s 20 1500 sequences, 2,985,000 rows, 1161s
+1580.2s 21 2000 sequences, 3,980,000 rows, 1555s
+1980.2s 22 2500 sequences, 4,975,000 rows, 1955s
+2383.0s 23 3000 sequences, 5,970,000 rows, 2358s
+2815.6s 24 3500 sequences, 6,965,000 rows, 2790s
+3251.2s 25 4000 sequences, 7,960,000 rows, 3226s
+3698.7s 26 4500 sequences, 8,955,000 rows, 3673s
+4149.1s 27 5000 sequences, 9,950,000 rows, 4124s
+4313.2s 28 train rows 10,328,100 x 795 (float16, 16.4 GB), 4288s
+5175.1s 29 t0: dataset built, 775s
+5291.3s 30 Training until validation scores don't improve for 100 rounds
+6047.0s 31 [100]	es's wpearson: 0.428635
+6626.9s 32 [200]	es's wpearson: 0.435875
+7168.6s 33 [300]	es's wpearson: 0.437635
+7645.3s 34 [400]	es's wpearson: 0.439895
+8102.0s 35 [500]	es's wpearson: 0.441027
+8511.5s 36 [600]	es's wpearson: 0.441329
+8869.2s 37 Early stopping, best iteration is:
+8869.2s 38 [590]	es's wpearson: 0.441507
+8869.2s 39 t0: best number of trees 590, 4469s
+9713.3s 40 t1: dataset built, 843s
+9853.5s 41 Training until validation scores don't improve for 100 rounds
+10619.9s 42 [100]	es's wpearson: 0.408982
+11235.6s 43 [200]	es's wpearson: 0.420663
+11772.2s 44 [300]	es's wpearson: 0.423141
+12274.0s 45 [400]	es's wpearson: 0.424441
+12739.9s 46 [500]	es's wpearson: 0.425604
+13148.4s 47 [600]	es's wpearson: 0.427111
+13536.3s 48 Early stopping, best iteration is:
+13536.3s 49 [593]	es's wpearson: 0.427543
+13537.5s 50 t1: best number of trees 593, 4666s
+13837.4s 51 150 sequences, 298s
+14128.4s 52 300 sequences, 589s
+14424.2s 53 450 sequences, 885s
+14722.9s 54 600 sequences, 1183s
+15040.2s 55 750 sequences, 1501s
+15042.8s 56 100-299: blend, every-10th-row trees vs old WP 0.4358 (t0 0.4347, t1 0.4370) | gain: score -0.0011 [-0.0036, +0.0012] | t0 +0.0008 [-0.0043, +0.0062] | t1 -0.0031 [-0.0063, +0.0001]
+15042.8s 57 100-299: trees alone, new vs old   WP 0.4318 (t0 0.4288, t1 0.4348) | gain: score -0.0013 [-0.0048, +0.0021] | t0 +0.0011 [-0.0062, +0.0088] | t1 -0.0037 [-0.0074, +0.0000]
+15043.0s 58 LOCKED 300-749: blend, every-10th-row trees vs old WP 0.4459 (t0 0.4364, t1 0.4554) | gain: score +0.0013 [-0.0009, +0.0042] | t0 +0.0004 [-0.0016, +0.0025] | t1 +0.0023 [-0.0015, +0.0070]
+15043.0s 59 LOCKED 300-749: trees alone, new vs old WP 0.4408 (t0 0.4306, t1 0.4511) | gain: score +0.0016 [-0.0011, +0.0052] | t0 +0.0005 [-0.0022, +0.0036] | t1 +0.0028 [-0.0017, +0.0086]
+15043.2s 60 ALL 100-749: blend, every-10th-row trees vs old WP 0.4430 (t0 0.4360, t1 0.4501) | gain: score +0.0006 [-0.0017, +0.0027] | t0 +0.0005 [-0.0018, +0.0025] | t1 +0.0007 [-0.0026, +0.0042]
+15043.2s 61 ALL 100-749: trees alone, new vs old WP 0.4383 (t0 0.4302, t1 0.4464) | gain: score +0.0008 [-0.0023, +0.0034] | t0 +0.0007 [-0.0025, +0.0037] | t1 +0.0009 [-0.0031, +0.0052]
+15043.2s 62 tree counts: new t0 590, t1 593 | old t0 495, t1 467
+15052.3s 63 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+15052.3s 64 cells[i][c] = re.sub('\\\\\|', '|', cell)
+15052.8s 65 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+15052.8s 66 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+15055.2s 67 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+15055.3s 68 [NbConvertApp] Writing 120460 bytes to __notebook__.ipynb
+15059.3s 69 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+15060.9s 70 [NbConvertApp] Writing 700931 bytes to __results__.html

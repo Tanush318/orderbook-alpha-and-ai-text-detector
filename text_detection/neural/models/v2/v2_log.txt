@@ -1,0 +1,59 @@
+devices: ['cuda:0', 'cuda:1'] ['Tesla T4', 'Tesla T4'] | LM: openai-community/gpt2 | P keeps 35 features | chat models: ['chatgpt', 'gpt4', 'llama-chat', 'mistral-chat', 'cohere-chat', 'mpt-chat']
+test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-unconstrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 666s | look-alike chars 33
+rows: val-train 122,904, val-stop 14,157, validation 49,509, final 186,570 -> 288,131 distinct texts + 4,367 test texts for the LM
+  LM cuda:1: 16/144,064 texts, 2s
+  LM cuda:0: 16/144,067 texts, 2s
+  LM cuda:0: 8,016/144,067 texts, 34s
+  LM cuda:1: 8,016/144,064 texts, 34s
+  LM cuda:0: 16,016/144,067 texts, 79s
+  LM cuda:1: 16,016/144,064 texts, 79s
+  LM cuda:0: 24,016/144,067 texts, 131s
+  LM cuda:1: 24,016/144,064 texts, 131s
+  LM cuda:0: 32,016/144,067 texts, 190s
+  LM cuda:1: 32,016/144,064 texts, 190s
+  LM cuda:0: 40,016/144,067 texts, 255s
+  LM cuda:1: 40,016/144,064 texts, 255s
+  LM cuda:1: 48,016/144,064 texts, 329s
+  LM cuda:0: 48,016/144,067 texts, 329s
+  LM cuda:1: 56,016/144,064 texts, 412s
+  LM cuda:0: 56,016/144,067 texts, 412s
+  LM cuda:1: 64,016/144,064 texts, 500s
+  LM cuda:0: 64,016/144,067 texts, 501s
+  LM cuda:1: 72,016/144,064 texts, 591s
+  LM cuda:0: 72,016/144,067 texts, 593s
+  LM cuda:1: 80,016/144,064 texts, 682s
+  LM cuda:0: 80,016/144,067 texts, 684s
+  LM cuda:1: 88,016/144,064 texts, 773s
+  LM cuda:0: 88,016/144,067 texts, 776s
+  LM cuda:1: 96,016/144,064 texts, 865s
+  LM cuda:0: 96,016/144,067 texts, 869s
+  LM cuda:1: 104,016/144,064 texts, 956s
+  LM cuda:0: 104,016/144,067 texts, 960s
+  LM cuda:1: 112,016/144,064 texts, 1048s
+  LM cuda:0: 112,016/144,067 texts, 1053s
+  LM cuda:1: 120,016/144,064 texts, 1139s
+  LM cuda:0: 120,016/144,067 texts, 1144s
+  LM cuda:1: 128,016/144,064 texts, 1230s
+  LM cuda:0: 128,016/144,067 texts, 1236s
+  LM cuda:1: 136,016/144,064 texts, 1321s
+  LM cuda:0: 136,016/144,067 texts, 1328s
+  LM cuda:1: 144,016/144,064 texts, 1412s
+  LM cuda:0: 144,016/144,067 texts, 1420s
+  LM cuda:0: 16/2,191 texts, 0s
+  LM cuda:1: 16/2,176 texts, 0s
+LM features: 292,498 texts in 26.4 min (185 texts/s) | LM 124,439,808 parameters | missing values 44
+PCH_LM: LM features' share of the model's gain 0.236; top 10: {'para_pw': 0.415, 'lm_fdg': 0.182, 'ttr200': 0.116, 'lines_pw': 0.031, 'hapax200': 0.027, 'starts_space': 0.021, 'line_len_mean': 0.02, 'digit_share': 0.019, 'word_len_mean': 0.014, 'lm_top1': 0.012}
+     name  tpr@5%fpr  auroc     n  chat_only_val  paraphrase_tpr  train_rows
+   PCH_tf     0.8444 0.9336 49509         0.9688          0.6115      122904
+PCH_LM_tf     0.9135 0.9746 49509         0.9896          0.8288      122904
+    LM_tf     0.8247 0.9524 49509         0.8580          0.7467      122904
+trees: {'PCH': 281, 'PCH_LM': 364, 'LM': 461}
+each LM feature alone on validation, AUROC (0.5 = no signal; below 0.5 = higher means more human): {'lm_logp_mean': np.float64(0.756), 'lm_logp_std': np.float64(0.192), 'lm_logp_p10': np.float64(0.797), 'lm_logp_p90': np.float64(0.602), 'lm_ent_mean': np.float64(0.345), 'lm_logrank_mean': np.float64(0.231), 'lm_top1': np.float64(0.718), 'lm_top10': np.float64(0.754), 'lm_fdg': np.float64(0.785)}
+final PCH: 310 trees, 186,570 training rows
+final PCH_LM: 401 trees, 186,570 training rows
+check vs v1 submission_PCH_tf.csv on 4,367 texts: Spearman 0.999999
+rank agreement PCH_tf vs PCH_LM_tf on test: 0.921
+submission_PCH_tf.csv: 4,367 rows
+submission_PCH_LM_tf.csv: 4,367 rows
+sample_submission ids: 14,552 | test-file ids: 4,367 (Kaggle wants exactly the test-file ids)
+submission.csv = PCH_LM_tf | our models 31.6 MB, 664,702 parameters + LM 124,439,808 parameters (~249 MB in fp16) = 125M parameters (limit 1B / 2 GB) | total 60.0 min

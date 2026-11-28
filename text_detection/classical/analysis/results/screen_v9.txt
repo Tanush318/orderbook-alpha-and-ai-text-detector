@@ -1,0 +1,74 @@
+s1: LightGBM x5 seeds done | 158s
+s1: domain classifier accuracy on validation 0.496 | 227s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': 'base (C4, word+char, 1500 chars, 150k+150k, 2/human)', 'grade': 0.9682} | 232s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': 'C 1', 'grade': 0.9677} | 242s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': 'C 16', 'grade': 0.9691} | 289s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': '3000 chars', 'grade': 0.969} | 349s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': '300k+300k vocab', 'grade': 0.9681} | 283s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': '4 machines/human', 'grade': 0.9683} | 297s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': 'char only', 'grade': 0.9672} | 165s
+{'split': 's1', 'test': '(a) TF-IDF', 'variant': 'word only', 'grade': 0.9688} | 31s
+split                      test                                              variant  grade
+   s1                (a) TF-IDF base (C4, word+char, 1500 chars, 150k+150k, 2/human) 0.9682
+   s1                (a) TF-IDF                                                  C 1 0.9677
+   s1                (a) TF-IDF                                                 C 16 0.9691
+   s1                (a) TF-IDF                                           3000 chars 0.9690
+   s1                (a) TF-IDF                                      300k+300k vocab 0.9681
+   s1                (a) TF-IDF                                     4 machines/human 0.9683
+   s1                (a) TF-IDF                                            char only 0.9672
+   s1                (a) TF-IDF                                            word only 0.9688
+   s1         (d) TF-IDF weight                                                w 0.1 0.9609
+   s1         (d) TF-IDF weight                                                w 0.2 0.9682
+   s1         (d) TF-IDF weight                                                w 0.3 0.9716
+   s1         (d) TF-IDF weight                                                w 0.4 0.9711
+   s1          (c) seed bagging                                               1 seed 0.9682
+   s1          (c) seed bagging                                              5 seeds 0.9680
+   s1 (b) per-domain rank blend                                     predicted domain 0.9650
+   s1 (b) per-domain rank blend                            true domain (upper bound) 0.9682
+s2: LightGBM x5 seeds done | 2187s
+s2: domain classifier accuracy on validation 0.526 | 2222s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': 'base (C4, word+char, 1500 chars, 150k+150k, 2/human)', 'grade': 0.8882} | 250s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': 'C 1', 'grade': 0.8829} | 243s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': 'C 16', 'grade': 0.892} | 242s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': '3000 chars', 'grade': 0.8872} | 279s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': '300k+300k vocab', 'grade': 0.8879} | 210s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': '4 machines/human', 'grade': 0.8893} | 140s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': 'char only', 'grade': 0.8804} | 94s
+{'split': 's2', 'test': '(a) TF-IDF', 'variant': 'word only', 'grade': 0.8883} | 24s
+split                      test                                              variant  grade
+   s2                (a) TF-IDF base (C4, word+char, 1500 chars, 150k+150k, 2/human) 0.8882
+   s2                (a) TF-IDF                                                  C 1 0.8829
+   s2                (a) TF-IDF                                                 C 16 0.8920
+   s2                (a) TF-IDF                                           3000 chars 0.8872
+   s2                (a) TF-IDF                                      300k+300k vocab 0.8879
+   s2                (a) TF-IDF                                     4 machines/human 0.8893
+   s2                (a) TF-IDF                                            char only 0.8804
+   s2                (a) TF-IDF                                            word only 0.8883
+   s2         (d) TF-IDF weight                                                w 0.1 0.8611
+   s2         (d) TF-IDF weight                                                w 0.2 0.8882
+   s2         (d) TF-IDF weight                                                w 0.3 0.9061
+   s2         (d) TF-IDF weight                                                w 0.4 0.9161
+   s2          (c) seed bagging                                               1 seed 0.8882
+   s2          (c) seed bagging                                              5 seeds 0.8878
+   s2 (b) per-domain rank blend                                     predicted domain 0.8593
+   s2 (b) per-domain rank blend                            true domain (upper bound) 0.8841
+
+=== summary (mean of both splits) ===
+                     test                                              variant     s1     s2   mean both_splits_up_vs_base
+               (a) TF-IDF                                           3000 chars 0.9690 0.8872 0.9281                   None
+               (a) TF-IDF                                      300k+300k vocab 0.9681 0.8879 0.9280                   None
+               (a) TF-IDF                                     4 machines/human 0.9683 0.8893 0.9288                   None
+               (a) TF-IDF                                                  C 1 0.9677 0.8829 0.9253                   None
+               (a) TF-IDF                                                 C 16 0.9691 0.8920 0.9306                   None
+               (a) TF-IDF base (C4, word+char, 1500 chars, 150k+150k, 2/human) 0.9682 0.8882 0.9282                   None
+               (a) TF-IDF                                            char only 0.9672 0.8804 0.9238                   None
+               (a) TF-IDF                                            word only 0.9688 0.8883 0.9286                   None
+(b) per-domain rank blend                                     predicted domain 0.9650 0.8593 0.9122                   None
+(b) per-domain rank blend                            true domain (upper bound) 0.9682 0.8841 0.9262                   None
+         (c) seed bagging                                               1 seed 0.9682 0.8882 0.9282                   None
+         (c) seed bagging                                              5 seeds 0.9680 0.8878 0.9279                   None
+        (d) TF-IDF weight                                                w 0.1 0.9609 0.8611 0.9110                   None
+        (d) TF-IDF weight                                                w 0.2 0.9682 0.8882 0.9282                   None
+        (d) TF-IDF weight                                                w 0.3 0.9716 0.9061 0.9388                   None
+        (d) TF-IDF weight                                                w 0.4 0.9711 0.9161 0.9436                   None
+DONE 61.8 min

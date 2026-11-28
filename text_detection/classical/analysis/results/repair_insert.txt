@@ -1,0 +1,29 @@
+s1: detector on validation: attacked texts with p>0.5: 0.941 | other texts with p>0.5: 0.0640 (machines 0.0820)
+{'split': 's1', 'repair_if_p>': None, 'grade': 0.9682, 'repaired_share': 0.0, 'fpr_h_insert_par': np.float64(0.786), 'tpr_m_insert_par': np.float64(1.0), 'tpr_m_none': np.float64(0.982)} | 119s
+{'split': 's1', 'repair_if_p>': 0.5, 'grade': 0.9276, 'repaired_share': 0.094, 'fpr_h_insert_par': np.float64(0.083), 'tpr_m_insert_par': np.float64(0.766), 'tpr_m_none': np.float64(0.947)} | 121s
+{'split': 's1', 'repair_if_p>': 0.7, 'grade': 0.9419, 'repaired_share': 0.0657, 'fpr_h_insert_par': np.float64(0.083), 'tpr_m_insert_par': np.float64(0.788), 'tpr_m_none': np.float64(0.961)} | 123s
+{'split': 's1', 'repair_if_p>': 0.9, 'grade': 0.9554, 'repaired_share': 0.0423, 'fpr_h_insert_par': np.float64(0.143), 'tpr_m_insert_par': np.float64(0.82), 'tpr_m_none': np.float64(0.974)} | 124s
+s2: detector on validation: attacked texts with p>0.5: 0.930 | other texts with p>0.5: 0.0417 (machines 0.0529)
+{'split': 's2', 'repair_if_p>': None, 'grade': 0.8882, 'repaired_share': 0.0, 'fpr_h_insert_par': np.float64(0.653), 'tpr_m_insert_par': np.float64(0.972), 'tpr_m_none': np.float64(0.883)} | 235s
+{'split': 's2', 'repair_if_p>': 0.5, 'grade': 0.8647, 'repaired_share': 0.0738, 'fpr_h_insert_par': np.float64(0.189), 'tpr_m_insert_par': np.float64(0.759), 'tpr_m_none': np.float64(0.867)} | 237s
+{'split': 's2', 'repair_if_p>': 0.7, 'grade': 0.8711, 'repaired_share': 0.0574, 'fpr_h_insert_par': np.float64(0.2), 'tpr_m_insert_par': np.float64(0.772), 'tpr_m_none': np.float64(0.871)} | 238s
+{'split': 's2', 'repair_if_p>': 0.9, 'grade': 0.8775, 'repaired_share': 0.0387, 'fpr_h_insert_par': np.float64(0.274), 'tpr_m_insert_par': np.float64(0.799), 'tpr_m_none': np.float64(0.877)} | 239s
+
+split  repair_if_p>  grade  repaired_share  fpr_h_insert_par  tpr_m_insert_par  tpr_m_none
+   s1           NaN 0.9682          0.0000             0.786             1.000       0.982
+   s1           0.5 0.9276          0.0940             0.083             0.766       0.947
+   s1           0.7 0.9419          0.0657             0.083             0.788       0.961
+   s1           0.9 0.9554          0.0423             0.143             0.820       0.974
+   s2           NaN 0.8882          0.0000             0.653             0.972       0.883
+   s2           0.5 0.8647          0.0738             0.189             0.759       0.867
+   s2           0.7 0.8711          0.0574             0.200             0.772       0.871
+   s2           0.9 0.8775          0.0387             0.274             0.799       0.877
+
+mean over both splits:
+               grade  fpr_h_insert_par  tpr_m_insert_par  tpr_m_none
+repair_if_p>                                                        
+0.5           0.8962            0.1360            0.7625      0.9070
+0.7           0.9065            0.1415            0.7800      0.9160
+0.9           0.9164            0.2085            0.8095      0.9255
+NaN           0.9282            0.7195            0.9860      0.9325
+DONE 4.0 min

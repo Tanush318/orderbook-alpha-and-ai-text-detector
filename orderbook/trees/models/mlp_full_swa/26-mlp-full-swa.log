@@ -1,0 +1,98 @@
+8.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.4s 3 0.00s - to python to disable frozen modules.
+8.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.0s 7 0.00s - to python to disable frozen modules.
+9.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+16.3s 9 lightgbm 4.6.0 | CPUs: 4
+16.3s 10 scikit-learn 1.6.1
+16.5s 11 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz
+16.5s 12 Writing metric.py
+16.5s 13 Writing features.py
+16.6s 14 Writing data.py
+16.6s 15 Writing mlp.py
+45.2s 16 100 sequences loaded
+70.5s 17 200 sequences loaded
+95.5s 18 300 sequences loaded
+121.3s 19 400 sequences loaded
+146.4s 20 500 sequences loaded
+171.8s 21 600 sequences loaded
+197.5s 22 700 sequences loaded
+223.0s 23 800 sequences loaded
+247.9s 24 900 sequences loaded
+273.8s 25 1000 sequences loaded
+299.8s 26 1100 sequences loaded
+325.4s 27 1200 sequences loaded
+351.3s 28 1300 sequences loaded
+377.2s 29 1400 sequences loaded
+403.7s 30 1500 sequences loaded
+432.2s 31 1600 sequences loaded
+459.3s 32 1700 sequences loaded
+485.8s 33 1800 sequences loaded
+512.4s 34 1900 sequences loaded
+539.3s 35 2000 sequences loaded
+565.9s 36 2100 sequences loaded
+592.0s 37 2200 sequences loaded
+618.5s 38 2300 sequences loaded
+644.8s 39 2400 sequences loaded
+671.5s 40 2500 sequences loaded
+697.5s 41 2600 sequences loaded
+723.9s 42 2700 sequences loaded
+750.6s 43 2800 sequences loaded
+777.8s 44 2900 sequences loaded
+804.8s 45 3000 sequences loaded
+832.4s 46 3100 sequences loaded
+859.2s 47 3200 sequences loaded
+886.5s 48 3300 sequences loaded
+913.1s 49 3400 sequences loaded
+939.6s 50 3500 sequences loaded
+967.0s 51 3600 sequences loaded
+993.4s 52 3700 sequences loaded
+1025.0s 53 3800 sequences loaded
+1053.5s 54 3900 sequences loaded
+1081.5s 55 4000 sequences loaded
+1109.5s 56 4100 sequences loaded
+1138.0s 57 4200 sequences loaded
+1166.3s 58 4300 sequences loaded
+1194.5s 59 4400 sequences loaded
+1222.3s 60 4500 sequences loaded
+1250.1s 61 4600 sequences loaded
+1277.8s 62 4700 sequences loaded
+1304.6s 63 4800 sequences loaded
+1329.9s 64 4900 sequences loaded
+1355.0s 65 5000 sequences loaded
+1380.6s 66 5100 sequences loaded
+1427.3s 67 100 sequences loaded
+1450.6s 68 200 sequences loaded
+1474.7s 69 300 sequences loaded
+1499.1s 70 400 sequences loaded
+1523.3s 71 500 sequences loaded
+1547.1s 72 600 sequences loaded
+1571.1s 73 700 sequences loaded
+1583.1s 74 train part (5164050, 600) | validation part (746250, 600) | 1565s
+1600.3s 75 5,910,300 rows, standardized, 1582s
+1618.8s 76 pass  1 done, 18s
+1639.8s 77 pass  2 done, 39s
+1656.2s 78 pass  3 done, 56s
+1672.7s 79 pass  4 done, 72s
+1688.9s 80 pass  5 done, 88s
+1705.1s 81 pass  6 done, 105s
+1721.7s 82 pass  7 done, 121s
+1738.1s 83 pass  8 done, 138s
+1754.5s 84 pass  9 done, 154s
+1770.3s 85 pass 10 done, 170s
+1770.3s 86 weights averaged over 5 passes
+1770.3s 87 saved mlp_full_swa.npz 0.796062 MB
+1770.9s 88 numpy == scikit-learn: max diff 0.0e+00
+1777.2s 89 t0: correlation with the tuned MLP 0.9157 | spread ratio 0.946
+1777.2s 90 t1: correlation with the tuned MLP 0.9236 | spread ratio 0.974
+1781.7s 91 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1781.7s 92 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1781.9s 93 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1781.9s 94 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1782.8s 95 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1782.9s 96 [NbConvertApp] Writing 70520 bytes to __notebook__.ipynb
+1785.6s 97 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1786.2s 98 [NbConvertApp] Writing 508988 bytes to __results__.html

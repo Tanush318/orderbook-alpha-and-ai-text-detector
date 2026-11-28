@@ -1,0 +1,9 @@
+final_predict rehearsal with the FINAL version v4 P_tf, 22 Nov 2026 (Kaggle notebook "v4_probes_rehearsal", CPU;
+inputs: competition data + dataset text-final-model-v2 = the 6 v4 files)
+look-alike table: homoglyph_map.json (33 chars)
+models: /kaggle/input/datasets/kaggle-user/text-final-model-v2/v4_P (389 trees, 35 features) + v4_tfidf.pkl, TF-IDF weight 0.2
+test file: /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv (4,367 texts)
+submission.csv: 4,367 rows | prediction 25s = 0.572s per 100 texts
+check vs submission_P_tf.csv on 4,367 shared texts: Spearman 1.000000 (1.0 when this test file = the public one)
+sample_submission ids: 14,552 | covered by submission.csv: 0.300
+total 0.4 min

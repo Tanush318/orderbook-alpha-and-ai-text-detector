@@ -1,0 +1,29 @@
+v13_train_all (notebook 35) Kaggle run, 23 Nov. Key lines of the log (progress lines "N sequences loaded" removed).
+Public score of its submission.csv: 0.44132 (identical to v13_submit -> the training is reproducible).
+
+17.2s   lightgbm 4.6.0 | scikit-learn 1.6.1 | CPUs: 4
+1821.9s train part: (6451170, 600) 15.5 GB 1802s
+2138.7s validation part: (932250, 600) 2.2 GB 2119s
+2138.7s 5190 + 750 sequences, 7,383,420 rows
+8883.9s model_t0.txt: t0, 1319 trees, learning rate 0.03, 6448s, 9.7 MB
+11980.1s train part: (6451170, 640) 16.5 GB 3095s
+12421.9s validation part: (932250, 640) 2.4 GB 3537s
+19794.4s model_t1.txt: t1, 1337 trees, learning rate 0.03, 6946s, 9.8 MB
+22188.9s model_t1_v11.txt: t1, 467 trees, learning rate 0.07, 2394s, 3.4 MB
+23684.3s model_t0_fallback.txt: t0, 250 trees, learning rate 0.07, 1495s, 1.9 MB
+26043.5s MLP: train part (5164050, 600) | validation part (746250, 600) | 2358s
+26075.1s 5,910,300 rows, standardized, 2390s
+26470.2s 10 passes, weights averaged over 5 passes (SWA); saved mlp.npz 0.796062 MB
+26471.0s numpy == scikit-learn: max diff 0.0e+00
+29059.1s saved linear.npz (56 kB) | 2588s
+29390.7s 5940 sequences | transition table: 697,900 keys | memory.npz 27.9 MB | 332s
+29390.9s model_t0.txt 9.67 MB | model_t1.txt 9.79 MB | model_t0_fallback.txt 1.87 MB | model_t1_v11.txt 3.44 MB
+         mlp.npz 0.80 MB | linear.npz 0.06 MB | memory.npz 27.92 MB | model_info.json 0.00 MB | total 53.5 MB (limit 800 MB)
+29414.2s package runs end to end | in-sample WP on 5 validation sequences 0.5126 (t0 0.4922, t1 0.5331)
+29414.2s ALL DONE in 8.17 h
+-- Part G (submission on the public test file) --
+29414.8s LightGBM: t0 [1319], t1 [1337], 2656 trees | weights t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | MEMORY 697,900 keys, w [0.1, 0.05] | 795 features | compiled (numba)
+29415.1s governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency)
+29415.3s sequences in the test file: 75 | batched per sequence on 4 CPU threads
+29701.8s done in 286s, 1,492,575 predictions | governor: no switch (full model for every sequence)
+29711.8s (1492575, 3)

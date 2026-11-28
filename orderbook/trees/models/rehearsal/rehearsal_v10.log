@@ -1,0 +1,14 @@
+(Kaggle log of 15_rehearsal with iml-final-v10, 17 Nov; notebook runtime 41 min 2 s; debugger/nbconvert warnings left out)
+59.8s	stand-in: 6,000,000 rows, 5,970,300 predictions to make, built in 48s
+74.7s	governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency)
+75.1s	sequences in the test file: 300
+78.0s	warm-up done in 2.9s (not counted in the governor's timing)
+272.6s	  25/300 row groups, 195s elapsed, ~2335s projected total
+467.3s	  50/300 row groups, 389s elapsed, ~2336s projected total
+856.7s	  100/300 row groups, 779s elapsed, ~2336s projected total
+1246.5s	  150/300 row groups, 1169s elapsed, ~2337s projected total
+1638.0s	  200/300 row groups, 1560s elapsed, ~2340s projected total
+2031.0s	  250/300 row groups, 1953s elapsed, ~2344s projected total
+2421.5s	  300/300 row groups, 2344s elapsed, ~2344s projected total
+2421.5s	done in 2344s, 5,970,300 predictions | governor: no switch (full model for every sequence)
+2460.3s	REHEARSAL TOTAL: 40.0 min from the start of the model code to submission.csv written (5,970,300 rows) | the 25 Nov window is 60 min

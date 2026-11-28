@@ -1,0 +1,9 @@
+(Kaggle log of v11_submission, 18 Nov; public LB 0.43978 (v10 0.43990); notebook about 11 min; debugger/nbconvert lines left out)
+35.9s	LightGBM t0 [495] / t1 [467] | MLP + LINEAR t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | MEMORY: transition table, 697,900 keys, w [0.1, 0.05] | compiled (numba)
+36.6s	governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency); fallback and emergency also use MEMORY
+36.9s	sequences in the test file: 75
+40.1s	warm-up done in 3.2s (not counted in the governor's timing)
+237.4s	  25/75 row groups, 197s elapsed, ~592s projected total
+434.5s	  50/75 row groups, 394s elapsed, ~592s projected total
+643.2s	  75/75 row groups, 603s elapsed, ~603s projected total
+643.2s	done in 603s, 1,492,575 predictions | governor: no switch (full model for every sequence)

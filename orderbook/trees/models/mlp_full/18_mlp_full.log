@@ -1,0 +1,97 @@
+7.3s	1	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.3s	2	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.3s	3	0.00s - to python to disable frozen modules.
+7.3s	4	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.1s	5	0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.1s	6	0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.1s	7	0.00s - to python to disable frozen modules.
+8.1s	8	0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+15.7s	9	lightgbm 4.6.0 | CPUs: 4
+15.7s	10	scikit-learn 1.6.1
+15.7s	11	/kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/competitions/iml-project-tabular/public_test_features.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz
+15.8s	12	Writing metric.py
+15.8s	13	Writing features.py
+15.8s	14	Writing data.py
+15.8s	15	Writing mlp.py
+54.9s	16	  100 sequences loaded
+89.7s	17	  200 sequences loaded
+124.3s	18	  300 sequences loaded
+159.1s	19	  400 sequences loaded
+193.6s	20	  500 sequences loaded
+228.5s	21	  600 sequences loaded
+263.6s	22	  700 sequences loaded
+298.7s	23	  800 sequences loaded
+333.9s	24	  900 sequences loaded
+369.4s	25	  1000 sequences loaded
+405.3s	26	  1100 sequences loaded
+441.6s	27	  1200 sequences loaded
+477.7s	28	  1300 sequences loaded
+513.8s	29	  1400 sequences loaded
+549.9s	30	  1500 sequences loaded
+586.2s	31	  1600 sequences loaded
+622.4s	32	  1700 sequences loaded
+658.1s	33	  1800 sequences loaded
+695.1s	34	  1900 sequences loaded
+732.0s	35	  2000 sequences loaded
+773.3s	36	  2100 sequences loaded
+812.1s	37	  2200 sequences loaded
+850.7s	38	  2300 sequences loaded
+890.0s	39	  2400 sequences loaded
+929.6s	40	  2500 sequences loaded
+969.4s	41	  2600 sequences loaded
+1008.7s	42	  2700 sequences loaded
+1049.4s	43	  2800 sequences loaded
+1088.9s	44	  2900 sequences loaded
+1127.3s	45	  3000 sequences loaded
+1165.4s	46	  3100 sequences loaded
+1204.4s	47	  3200 sequences loaded
+1244.7s	48	  3300 sequences loaded
+1284.6s	49	  3400 sequences loaded
+1324.1s	50	  3500 sequences loaded
+1366.9s	51	  3600 sequences loaded
+1408.1s	52	  3700 sequences loaded
+1449.2s	53	  3800 sequences loaded
+1490.0s	54	  3900 sequences loaded
+1530.6s	55	  4000 sequences loaded
+1571.3s	56	  4100 sequences loaded
+1611.7s	57	  4200 sequences loaded
+1651.9s	58	  4300 sequences loaded
+1692.5s	59	  4400 sequences loaded
+1734.1s	60	  4500 sequences loaded
+1775.4s	61	  4600 sequences loaded
+1816.6s	62	  4700 sequences loaded
+1854.4s	63	  4800 sequences loaded
+1889.9s	64	  4900 sequences loaded
+1925.9s	65	  5000 sequences loaded
+1961.8s	66	  5100 sequences loaded
+2044.7s	67	  100 sequences loaded
+2085.6s	68	  200 sequences loaded
+2126.8s	69	  300 sequences loaded
+2168.0s	70	  400 sequences loaded
+2208.9s	71	  500 sequences loaded
+2250.0s	72	  600 sequences loaded
+2291.6s	73	  700 sequences loaded
+2312.5s	74	train part (5164050, 600) | validation part (746250, 600) | 2295s
+2345.5s	75	5,910,300 rows, standardized, 2328s
+2368.8s	76	   pass  1 done, 23s
+2391.4s	77	   pass  2 done, 46s
+2414.1s	78	   pass  3 done, 68s
+2443.1s	79	   pass  4 done, 97s
+2473.7s	80	   pass  5 done, 128s
+2506.2s	81	   pass  6 done, 160s
+2540.1s	82	   pass  7 done, 194s
+2575.6s	83	   pass  8 done, 230s
+2618.9s	84	   pass  9 done, 273s
+2680.3s	85	   pass 10 done, 335s
+2680.3s	86	saved mlp_full.npz 0.796062 MB
+2680.8s	87	numpy == scikit-learn: max diff 0.0e+00
+2690.7s	88	t0: correlation with the tuned MLP 0.8922 | spread ratio 1.004
+2690.7s	89	t1: correlation with the tuned MLP 0.9034 | spread ratio 1.043
+2696.3s	90	/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+2696.3s	91	  cells[i][c] = re.sub('\\\\\|', '|', cell)
+2696.5s	92	/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+2696.5s	93	  text = re.sub(r'_', '\_', text) # Escape underscores in display text
+2697.5s	94	[NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+2697.6s	95	[NbConvertApp] Writing 69595 bytes to __notebook__.ipynb
+2700.8s	96	[NbConvertApp] Converting notebook __notebook__.ipynb to html
+2701.7s	97	[NbConvertApp] Writing 504976 bytes to __results__.html

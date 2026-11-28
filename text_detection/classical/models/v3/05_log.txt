@@ -1,0 +1,15 @@
+C leaves out: ['lines_pw', 'para_pw', 'dblspace_pw', 'line_len_mean', 'trail_space', 'starts_space']
+train 725,550 | test 4,367 | features + cleaning 418s
+TF-IDF (training side): 771s
+A: 375 trees; top features: {'para_pw': 0.367, 'ttr200': 0.119, 'log_words': 0.058, 'n_chars': 0.045, 'line_len_mean': 0.036, 'rep_bigram': 0.03, 'lines_pw': 0.029, 'hapax200': 0.025}
+C: 410 trees; top features: {'log_words': 0.116, 'n_chars': 0.101, 'ttr200': 0.087, 'sent_len_std': 0.069, 'rarity_mean': 0.052, 'colon_pw': 0.046, 'comma_pw': 0.045, 'hapax200': 0.045}
+      name  tpr@5%fpr  auroc      n  paraphrase_tpr  insert_par_fpr(h)  unseen_dom
+         A     0.8972 0.9804 192535          0.4685             0.4389      0.8274
+A+TFIDF0.2     0.9215 0.9852 192535          0.5364             0.3111      0.8623
+         C     0.7204 0.9309 192535          0.5627             0.0333      0.5754
+C+TFIDF0.2     0.7777 0.9495 192535          0.6273             0.0278      0.6370
+(validation shares the blank-line artifact with training, so it favours A; the leaderboard decides)
+final A: 413 trees, 37,583 parameters -> submission_A.csv (4,367 rows)
+final C: 452 trees, 41,132 parameters -> submission_C.csv (4,367 rows)
+submission.csv = variant C
+total size of saved models: 32.1 MB | total time 35.5 min

@@ -1,0 +1,33 @@
+v7_train_all.ipynb rerun on Kaggle (Kaggle notebook name: "v8-train"; it is the v7 recipe, no Ridge). Saved from Kaggle 22 Nov 2026.
+Trimmed: debugger warnings and the "N sequences loaded" progress lines (one every ~40-60 s) are left out; every other line is as printed.
+
+18.2s    lightgbm 4.6.0 | scikit-learn 1.6.1 | CPUs: 4
+18.2s    /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet
+18.3s    Writing metric.py / features.py / data.py / mlp.py / model.py
+--- Part A: t0, v3 recipe ---
+2044.7s  train part: (6451170, 600) 15.5 GB 2024s
+2361.8s  validation part: (932250, 600) 2.2 GB 2341s
+2361.8s  5190 + 750 sequences, 7,383,420 rows
+4644.5s  model_t0.txt: t0, 495 trees, 1968s, 3.6 MB
+--- Part B: t1 + fallback, v4 recipe ---
+7838.7s  train part: (6451170, 640) 16.5 GB 3194s
+8293.3s  validation part: (932250, 640) 2.4 GB 3649s
+8293.3s  5190 + 750 sequences, 7,383,420 rows
+10794.4s model_t1.txt: t1, 467 trees, 2035s, 3.4 MB
+12075.6s model_t0_fallback.txt: t0, 250 trees, 1281s, 1.9 MB
+--- Part C: MLP ---
+14448.1s train part (5164050, 600) | validation part (746250, 600) | 2372s
+14481.9s 5,910,300 rows, standardized, 2406s
+14507.5s    pass  1 done, 25s
+14841.2s    pass 10 done, 359s
+14841.2s saved mlp.npz 0.796062 MB
+14841.7s numpy == scikit-learn: max diff 0.0e+00
+--- Part D: model_info.json + check ---
+14842.3s LightGBM: t0 = average of 1 model(s), trees [495], features [600] | t1 = average of 1 model(s), trees [467], features [640] | 962 trees in total | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+14852.8s one validation sequence (in the training data now, so only a code check): 19,901 predictions, all finite: True
+14852.8s   model_t0.txt: 3.65 MB
+14852.8s   model_t1.txt: 3.44 MB
+14852.8s   model_t0_fallback.txt: 1.87 MB
+14852.8s   mlp.npz: 0.80 MB
+14852.8s   model_info.json: 0.00 MB
+14852.8s total 4.1 h

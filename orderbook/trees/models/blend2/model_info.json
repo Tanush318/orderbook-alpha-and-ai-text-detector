@@ -1,0 +1,51 @@
+{
+ "version": "blend2",
+ "ensemble": {
+  "t0": [
+   {
+    "file": "model_t0.txt",
+    "trees": 495,
+    "source": "v3"
+   },
+   {
+    "file": "model_t0_b.txt",
+    "trees": 449,
+    "source": "v5s7"
+   }
+  ],
+  "t1": [
+   {
+    "file": "model_t1.txt",
+    "trees": 467,
+    "source": "v4"
+   }
+  ]
+ },
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "total_trees": 1411,
+ "chosen_on": "validation sequences 0-299",
+ "locked_wp": 0.44469682664176235,
+ "locked_t0": 0.4373172760033857,
+ "locked_t1": 0.452076377280139,
+ "locked_gain_vs_v3": [
+  0.007984047096213143,
+  0.005297509832605416,
+  0.010678071668149746
+ ],
+ "locked_gain_vs_blend1": [
+  0.0018449638210928376,
+  0.0009003940751638074,
+  0.002753299792709538
+ ],
+ "size_mb": 11.195615,
+ "files": [
+  "model_t0.txt",
+  "model_t0_b.txt",
+  "model_t1.txt",
+  "mlp.npz"
+ ]
+}

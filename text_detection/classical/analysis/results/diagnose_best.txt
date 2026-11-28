@@ -1,0 +1,76 @@
+setup 11s
+
+=== domain classifier: out-of-fold accuracy 0.952 (8 domains) | 89s ===
+accuracy per true domain: {'abstracts': 0.983, 'books': 0.951, 'news': 0.957, 'poetry': 0.954, 'recipes': 0.992, 'reddit': 0.938, 'reviews': 0.931, 'wiki': 0.902}
+test: predicted-domain shares {'books': 0.139, 'abstracts': 0.131, 'poetry': 0.131, 'reviews': 0.129, 'reddit': 0.128, 'news': 0.125, 'recipes': 0.115, 'wiki': 0.101}
+test: median top probability 0.988 (training out-of-fold: 0.992); share of test texts with top prob < 0.5: 0.020 (training 0.033)
+
+=== s1: where the best recipe fails (chat-only validation, 203s) ===
+   domain  n_machine   tpr  n_human   fpr
+abstracts        571 1.000      267 0.049
+    books        908 1.000      322 0.050
+     news       7496 0.950     2224 0.049
+   poetry       1038 0.995      332 0.048
+  recipes       1464 0.998      365 0.049
+   reddit       1519 0.974      360 0.050
+  reviews       1218 0.973      225 0.049
+     wiki       1198 0.972      317 0.047
+       model  n_machine   tpr  n_human   fpr
+     chatgpt       1721 0.975        0   NaN
+ cohere-chat       1693 0.939        0   NaN
+        gpt4       1722 0.985        0   NaN
+       human          0   NaN     4412 0.049
+  llama-chat       3448 0.984        0   NaN
+mistral-chat       3399 0.974        0   NaN
+    mpt-chat       3429 0.949        0   NaN
+                attack  n_machine   tpr  n_human   fpr
+  alternative_spelling        594 0.976       68 0.000
+      article_deletion        594 0.976       89 0.022
+             homoglyph        594 0.975       73 0.014
+     insert_paragraphs        594 1.000       84 0.786
+                  none       8878 0.982     3521 0.033
+                number        594 0.975       83 0.012
+            paraphrase        594 0.673       89 0.236
+perplexity_misspelling        594 0.975       78 0.013
+               synonym        594 0.973       85 0.059
+           upper_lower        594 0.975       85 0.024
+            whitespace        594 0.973       80 0.012
+      zero_width_space        594 0.975       77 0.013
+
+=== s2: where the best recipe fails (chat-only validation, 319s) ===
+   domain  n_machine   tpr  n_human   fpr
+abstracts       1251 1.000      328 0.049
+    books       1026 1.000      344 0.049
+     news       1313 0.995      353 0.048
+   poetry       1547 0.987      338 0.047
+  recipes       1887 0.999      374 0.048
+   reddit       7432 0.773     2222 0.050
+  reviews        542 0.952      158 0.044
+     wiki       1097 0.947      345 0.049
+       model  n_machine   tpr  n_human   fpr
+     chatgpt       1779 0.867        0   NaN
+ cohere-chat       1770 0.803        0   NaN
+        gpt4       1762 0.973        0   NaN
+       human          0   NaN     4462 0.049
+  llama-chat       3554 0.974        0   NaN
+mistral-chat       3612 0.920        0   NaN
+    mpt-chat       3618 0.784        0   NaN
+                attack  n_machine   tpr  n_human   fpr
+  alternative_spelling        648 0.909       77 0.013
+      article_deletion        648 0.918       87 0.011
+             homoglyph        648 0.909       80 0.012
+     insert_paragraphs        648 0.972       95 0.653
+                  none       8967 0.883     3520 0.032
+                number        648 0.909       85 0.012
+            paraphrase        648 0.681       83 0.313
+perplexity_misspelling        648 0.907       86 0.035
+               synonym        648 0.900       90 0.067
+           upper_lower        648 0.909       92 0.011
+            whitespace        648 0.921       82 0.037
+      zero_width_space        648 0.909       85 0.000
+
+=== domain-aware LightGBM (chat-only val; laptop TF-IDF) ===
+split  best_recipe  +domain_probs
+   s1       0.9682         0.9655
+   s2       0.8882         0.9072
+DONE 5.3 min

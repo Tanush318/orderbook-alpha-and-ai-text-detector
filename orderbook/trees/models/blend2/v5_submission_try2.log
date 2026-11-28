@@ -1,0 +1,10 @@
+(Kaggle log of the notebook "v5_submission_try2", version 1, 16 Nov; debugger warnings left out)
+17.8s	9	pip exit code: 0 | pyarrow version in use: 23.0.1
+19.2s	13	models: /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_t0.txt /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_t1.txt | info: /kaggle/input/datasets/kaggle-user/iml-v5-submission/model_info.json | mlp: /kaggle/input/datasets/kaggle-user/iml-v5-submission/mlp.npz
+25.7s	16	LightGBM: t0 = average of 2 model(s), trees [495, 449], features [600, 700] | t1 = average of 1 model(s), trees [467], features [640] | 1411 trees in total | MLP: 600 features, blend weight of LightGBM [0.8, 0.8] | 1000 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg', 'range', 'lag')
+334.2s	17	  25/75 row groups, 308s elapsed, ~925s projected total
+644.2s	18	  50/75 row groups, 618s elapsed, ~928s projected total
+954.2s	19	  75/75 row groups, 929s elapsed, ~929s projected total
+954.2s	20	done in 929s, 1,492,575 predictions
+964.2s	21	(1492575, 3)
+Public LB 0.43110. Notebook runtime 16m 15s.

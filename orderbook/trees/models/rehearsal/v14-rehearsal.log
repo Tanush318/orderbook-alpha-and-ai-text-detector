@@ -1,0 +1,14 @@
+v14 rehearsal (15_rehearsal, Kaggle, 23 Nov, dataset iml-final-v14). Key lines.
+64.7s stand-in: 6,000,000 rows, 5,970,300 predictions to make, built in 50s
+71.1s models: /kaggle/input/datasets/kaggle-user/iml-final-v14/model_t0.txt ... model_info.json ... mlp.npz
+81.0s LightGBM: t0 trees [3000], t1 trees [3000] | 6000 trees in total | weights t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | MEMORY 697,900 keys, w [0.1, 0.05] | compiled (numba)
+81.3s governor: limit 45 min (full -> fallback), hard 50 min (fallback -> emergency)
+81.8s sequences in the test file: 300 | batched per sequence on 4 CPU threads
+85.0s warm-up done in 3.2s
+231.5s   25/300 row groups, 147s elapsed, ~1758s projected total
+678.2s  100/300 row groups, 593s elapsed, ~1780s projected total
+1259.8s 200/300 row groups, 1175s elapsed, ~1762s projected total
+1848.8s 300/300 row groups, 1764s elapsed, ~1764s projected total
+1854.8s done in 1770s, 5,970,300 predictions | governor: no switch (full model for every sequence)
+1893.3s (5970300, 3)
+1893.3s REHEARSAL TOTAL: 30.5 min from the start of the model code to submission.csv written (5,970,300 rows) | the 25 Nov window is 60 min

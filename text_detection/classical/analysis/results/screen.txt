@@ -1,0 +1,205 @@
+features for 125,320 texts in 80s (0.64 ms/text)
+rarity features in 31s
+
+=== 1. POWER: each feature alone, Set A texts (no attack) ===
+auc = AUROC pooled; dom_auc = mean over domains of per-domain AUROC (direction fixed by the pooled sign);
+tpr = TPR@5%FPR with per-domain thresholds (the grade), feature used in its better direction
+           feature      group   auc      dir  dom_auc   tpr
+           para_pw     layout 0.848 +machine    0.847 0.695
+          lines_pw     layout 0.590 +machine    0.699 0.516
+     line_len_mean     layout 0.416   +human    0.695 0.510
+        rarity_std     rarity 0.348   +human    0.689 0.266
+        rarity_p10     rarity 0.648 +machine    0.679 0.255
+         oov_share     rarity 0.351   +human    0.664 0.028
+      sent_len_std  sentences 0.357   +human    0.648 0.179
+       sent_len_cv  sentences 0.375   +human    0.631 0.171
+      sent_len_max  sentences 0.396   +human    0.615 0.135
+       rarity_mean     rarity 0.606 +machine    0.614 0.233
+     word_len_mean      words 0.574 +machine    0.606 0.212
+  upper_char_share       case 0.424   +human    0.586 0.126
+   long_word_share      words 0.555 +machine    0.585 0.173
+  short_word_share      words 0.434   +human    0.578 0.194
+   pronoun_i_share    lexical 0.450   +human    0.571 0.019
+         log_words     length 0.455   +human    0.570 0.294
+       dblspace_pw     layout 0.431   +human    0.568 0.000
+    cap_word_share       case 0.443   +human    0.566 0.114
+       digit_share      punct 0.448   +human    0.562 0.042
+      word_len_std      words 0.539 +machine    0.561 0.136
+          hapax200    lexical 0.560 +machine    0.560 0.276
+         log_sents  sentences 0.441   +human    0.559 0.136
+allcaps_word_share       case 0.448   +human    0.557 0.000
+          paren_pw      punct 0.454   +human    0.555 0.000
+           n_chars     length 0.471   +human    0.552 0.276
+            ttr200    lexical 0.549 +machine    0.547 0.283
+       rep_trigram repetition 0.541 +machine    0.546 0.198
+           dash_pw      punct 0.449   +human    0.544 0.000
+           semi_pw      punct 0.456   +human    0.543 0.000
+  lower_sent_start       case 0.459   +human    0.542 0.000
+           excl_pw      punct 0.537 +machine    0.534 0.124
+      starts_space     layout 0.463   +human    0.532 0.118
+       trail_space     layout 0.472   +human    0.527 0.000
+          colon_pw      punct 0.531 +machine    0.527 0.129
+    other_punct_pw      punct 0.482   +human    0.526 0.000
+   uniq_sent_share repetition 0.476   +human    0.524 0.074
+     sent_len_mean  sentences 0.497   +human    0.524 0.091
+      rep_word_max repetition 0.523 +machine    0.520 0.132
+        stop_share    lexical 0.490   +human    0.520 0.129
+           apos_pw      punct 0.485   +human    0.518 0.017
+          quest_pw      punct 0.485   +human    0.517 0.000
+        zlib_ratio repetition 0.513 +machine    0.517 0.215
+         period_pw      punct 0.486   +human    0.507 0.102
+          quote_pw      punct 0.488   +human    0.504 0.000
+ pronoun_you_share    lexical 0.497   +human    0.503 0.000
+        rep_bigram repetition 0.500 +machine    0.500 0.185
+          comma_pw      punct 0.492   +human    0.494 0.104
+
+=== 2. ROBUSTNESS: attacked text vs its own original (pairs via adv_source_id) ===
+cell = Spearman rank correlation between the feature on the original and on the attacked copy (1 = untouched)
+48,288 pairs
+                    alternative_spelling  article_deletion  homoglyph  insert_paragraphs  number  paraphrase  perplexity_misspelling  synonym  upper_lower  whitespace  zero_width_space   min            worst_attack
+n_chars                             1.00              1.00        1.0               1.00    1.00        0.87                    1.00     1.00         1.00        1.00               1.0  0.87              paraphrase
+log_words                           1.00              1.00        1.0               1.00    1.00        0.87                    1.00     1.00         1.00        1.00               1.0  0.87              paraphrase
+word_len_mean                       1.00              1.00        1.0               1.00    1.00        0.81                    1.00     0.97         1.00        1.00               1.0  0.81              paraphrase
+word_len_std                        1.00              1.00        1.0               1.00    1.00        0.87                    1.00     0.95         1.00        1.00               1.0  0.87              paraphrase
+long_word_share                     1.00              1.00        1.0               1.00    1.00        0.85                    1.00     0.94         1.00        1.00               1.0  0.85              paraphrase
+short_word_share                    1.00              0.99        1.0               1.00    1.00        0.66                    1.00     0.98         1.00        1.00               1.0  0.66              paraphrase
+ttr200                              1.00              1.00        1.0               1.00    1.00        0.82                    1.00     0.99         1.00        1.00               1.0  0.82              paraphrase
+hapax200                            1.00              1.00        1.0               1.00    1.00        0.81                    1.00     0.98         1.00        1.00               1.0  0.81              paraphrase
+stop_share                          1.00              0.99        1.0               1.00    1.00        0.73                    1.00     0.99         1.00        1.00               1.0  0.73              paraphrase
+pronoun_i_share                     1.00              1.00        1.0               1.00    1.00        0.91                    1.00     0.96         1.00        1.00               1.0  0.91              paraphrase
+pronoun_you_share                   1.00              1.00        1.0               1.00    1.00        0.82                    1.00     0.96         1.00        1.00               1.0  0.82              paraphrase
+log_sents                           1.00              1.00        1.0               1.00    1.00        0.92                    1.00     1.00         1.00        1.00               1.0  0.92              paraphrase
+sent_len_mean                       1.00              1.00        1.0               1.00    1.00        0.71                    1.00     1.00         1.00        1.00               1.0  0.71              paraphrase
+sent_len_std                        1.00              1.00        1.0               0.99    1.00        0.58                    1.00     1.00         1.00        1.00               1.0  0.58              paraphrase
+sent_len_cv                         1.00              1.00        1.0               0.99    1.00        0.67                    1.00     1.00         1.00        1.00               1.0  0.67              paraphrase
+sent_len_max                        1.00              1.00        1.0               1.00    1.00        0.56                    1.00     1.00         1.00        1.00               1.0  0.56              paraphrase
+comma_pw                            1.00              1.00        1.0               1.00    1.00        0.47                    1.00     1.00         1.00        1.00               1.0  0.47              paraphrase
+period_pw                           1.00              1.00        1.0               1.00    1.00        0.67                    1.00     1.00         1.00        1.00               1.0  0.67              paraphrase
+excl_pw                             1.00              1.00        1.0               1.00    1.00        0.62                    1.00     1.00         1.00        1.00               1.0  0.62              paraphrase
+quest_pw                            1.00              1.00        1.0               1.00    1.00        0.87                    1.00     1.00         1.00        1.00               1.0  0.87              paraphrase
+semi_pw                             1.00              1.00        1.0               1.00    1.00        0.30                    1.00     1.00         1.00        1.00               1.0  0.30              paraphrase
+colon_pw                            1.00              1.00        1.0               1.00    1.00        0.60                    1.00     1.00         1.00        1.00               1.0  0.60              paraphrase
+apos_pw                             1.00              1.00        1.0               1.00    1.00        0.58                    1.00     1.00         1.00        1.00               1.0  0.58              paraphrase
+quote_pw                            1.00              1.00        1.0               1.00    1.00        0.57                    1.00     1.00         1.00        1.00               1.0  0.57              paraphrase
+paren_pw                            1.00              1.00        1.0               1.00    1.00        0.65                    1.00     1.00         1.00        1.00               1.0  0.65              paraphrase
+dash_pw                             1.00              1.00        1.0               1.00    1.00        0.56                    1.00     1.00         1.00        1.00               1.0  0.56              paraphrase
+digit_share                         1.00              1.00        1.0               1.00    1.00        0.85                    1.00     1.00         1.00        1.00               1.0  0.85              paraphrase
+other_punct_pw                      1.00              1.00        1.0               1.00    1.00        0.45                    1.00     1.00         1.00        1.00               1.0  0.45              paraphrase
+upper_char_share                    1.00              1.00        1.0               1.00    1.00        0.77                    1.00     0.99         0.98        1.00               1.0  0.77              paraphrase
+cap_word_share                      1.00              1.00        1.0               1.00    1.00        0.77                    1.00     1.00         0.98        1.00               1.0  0.77              paraphrase
+allcaps_word_share                  1.00              1.00        1.0               1.00    1.00        0.70                    1.00     0.97         0.99        1.00               1.0  0.70              paraphrase
+lower_sent_start                    1.00              1.00        1.0               1.00    1.00        0.29                    1.00     0.63         0.35        1.00               1.0  0.29              paraphrase
+lines_pw                            1.00              1.00        1.0               0.74    1.00        0.12                    1.00     1.00         1.00        1.00               1.0  0.12              paraphrase
+para_pw                             1.00              1.00        1.0               0.51    1.00         NaN                    0.99     0.98         1.00        1.00               1.0  0.51       insert_paragraphs
+dblspace_pw                         1.00              1.00        1.0               0.89    1.00        0.03                    0.98     0.96         1.00        0.23               1.0  0.03              paraphrase
+line_len_mean                       1.00              1.00        1.0               0.76    1.00        0.14                    1.00     1.00         1.00        1.00               1.0  0.14              paraphrase
+trail_space                         1.00              1.00        1.0               0.15    1.00         NaN                    0.51     0.15         1.00        0.21               1.0  0.15                 synonym
+starts_space                        1.00              1.00        1.0               1.00    1.00         NaN                    0.51      NaN         1.00        1.00               1.0  0.51  perplexity_misspelling
+zlib_ratio                          1.00              1.00        1.0               1.00    1.00        0.84                    1.00     0.99         1.00        1.00               1.0  0.84              paraphrase
+rep_bigram                          1.00              0.99        1.0               1.00    1.00        0.79                    1.00     0.98         1.00        1.00               1.0  0.79              paraphrase
+rep_trigram                         1.00              0.98        1.0               1.00    1.00        0.72                    1.00     0.95         1.00        1.00               1.0  0.72              paraphrase
+uniq_sent_share                     1.00              0.96        1.0               1.00    0.78        0.75                    1.00     0.97         0.93        1.00               1.0  0.75              paraphrase
+rep_word_max                        1.00              1.00        1.0               1.00    1.00        0.71                    1.00     0.87         1.00        1.00               1.0  0.71              paraphrase
+rarity_mean                         1.00              0.99        1.0               1.00    1.00        0.75                    1.00     0.98         1.00        1.00               1.0  0.75              paraphrase
+rarity_std                          1.00              1.00        1.0               1.00    1.00        0.86                    0.99     0.97         1.00        1.00               1.0  0.86              paraphrase
+rarity_p10                          0.99              1.00        1.0               1.00    1.00        0.84                    0.99     0.94         1.00        1.00               1.0  0.84              paraphrase
+oov_share                           0.86              1.00        1.0               1.00    1.00        0.65                    0.96     0.90         1.00        1.00               1.0  0.65              paraphrase
+
+=== 3. MODELS (train side -> validation side of each split; TPR@5%FPR = official grade) ===
+               split                model name  tpr@5%fpr  auroc     n
+(news, mistral-chat)     LGB all features          0.9239 0.9828 33540
+(news, mistral-chat)       without length          0.9358 0.9800 33540
+(news, mistral-chat)        without words          0.9231 0.9830 33540
+(news, mistral-chat)      without lexical          0.9106 0.9799 33540
+(news, mistral-chat)    without sentences          0.9304 0.9839 33540
+(news, mistral-chat)        without punct          0.9209 0.9810 33540
+(news, mistral-chat)         without case          0.9235 0.9834 33540
+(news, mistral-chat)       without layout          0.7156 0.9335 33540
+(news, mistral-chat)   without repetition          0.9247 0.9828 33540
+(news, mistral-chat)       without rarity          0.9178 0.9823 33540
+         split                model name  tpr@5%fpr  auroc     n
+(reddit, gpt4)     LGB all features          0.9460 0.9890 34737
+(reddit, gpt4)       without length          0.9379 0.9877 34737
+(reddit, gpt4)        without words          0.9373 0.9883 34737
+(reddit, gpt4)      without lexical          0.9156 0.9831 34737
+(reddit, gpt4)    without sentences          0.9369 0.9877 34737
+(reddit, gpt4)        without punct          0.9300 0.9861 34737
+(reddit, gpt4)         without case          0.9437 0.9891 34737
+(reddit, gpt4)       without layout          0.7722 0.9481 34737
+(reddit, gpt4)   without repetition          0.9457 0.9887 34737
+(reddit, gpt4)       without rarity          0.9227 0.9835 34737
+
+ablation summary (TPR change when the group is REMOVED; negative = the group helps):
+split               ('news', 'mistral-chat')  ('reddit', 'gpt4')
+model                                                           
+without case                         -0.0004             -0.0023
+without layout                       -0.2083             -0.1738
+without length                        0.0119             -0.0081
+without lexical                      -0.0133             -0.0304
+without punct                        -0.0030             -0.0160
+without rarity                       -0.0061             -0.0233
+without repetition                    0.0008             -0.0003
+without sentences                     0.0065             -0.0091
+without words                        -0.0008             -0.0087
+
+LightGBM gain importance (split 1), top 25:
+para_pw            0.3700
+ttr200             0.1138
+log_words          0.0566
+line_len_mean      0.0414
+n_chars            0.0404
+lines_pw           0.0269
+hapax200           0.0246
+oov_share          0.0218
+rep_bigram         0.0202
+rep_trigram        0.0177
+zlib_ratio         0.0168
+pronoun_i_share    0.0157
+sent_len_cv        0.0144
+rarity_std         0.0142
+comma_pw           0.0138
+rarity_p10         0.0138
+other_punct_pw     0.0120
+rarity_mean        0.0116
+starts_space       0.0110
+word_len_std       0.0108
+word_len_mean      0.0108
+sent_len_std       0.0099
+long_word_share    0.0097
+dblspace_pw        0.0097
+digit_share        0.0096
+
+=== 4. TF-IDF + LR vs features vs blend (split 1) ===
+TF-IDF fitted on 37,101 texts in 108s
+                                model name  tpr@5%fpr  auroc     n
+                          TF-IDF + LR          0.6786 0.9157 33540
+                         LGB features          0.9239 0.9828 33540
+blend 0.3 TF-IDF + 0.7 LGB (rank avg)          0.9339 0.9883 33540
+blend 0.5 TF-IDF + 0.5 LGB (rank avg)          0.9059 0.9820 33540
+blend 0.7 TF-IDF + 0.3 LGB (rank avg)          0.8302 0.9669 33540
+
+per attack (TPR on machine texts / FPR on human texts):
+                       TF-IDF + LR        LGB features        blend 0.5 TF-IDF + 0.5 LGB (rank avg)       
+                               tpr    fpr          tpr    fpr                                   tpr    fpr
+attack                                                                                                    
+alternative_spelling         0.693  0.059        0.936  0.044                                 0.921  0.088
+article_deletion             0.710  0.056        0.936  0.011                                 0.929  0.079
+homoglyph                    0.699  0.082        0.939  0.055                                 0.924  0.110
+insert_paragraphs            0.699  0.083        0.968  0.595                                 0.932  0.202
+none                         0.683  0.043        0.942  0.034                                 0.917  0.039
+number                       0.701  0.036        0.939  0.024                                 0.925  0.060
+paraphrase                   0.494  0.090        0.488  0.225                                 0.585  0.101
+perplexity_misspelling       0.699  0.090        0.931  0.038                                 0.918  0.077
+synonym                      0.602  0.035        0.934  0.082                                 0.890  0.047
+upper_lower                  0.699  0.094        0.933  0.047                                 0.925  0.094
+whitespace                   0.699  0.025        0.942  0.025                                 0.925  0.050
+zero_width_space             0.699  0.052        0.939  0.039                                 0.924  0.078
+
+per slice:
+                 TF-IDF + LR LGB features blend 0.5 TF-IDF + 0.5 LGB (rank avg)
+                         tpr          tpr                                   tpr
+slice                                                                          
+seen                   0.830        0.977                                 0.959
+unseen_both            0.682        0.871                                 0.906
+unseen_domain          0.483        0.866                                 0.837
+unseen_generator       0.907        0.980                                 0.987

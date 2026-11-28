@@ -1,0 +1,14 @@
+{
+ "t0": {
+  "store": "A",
+  "kind": "transition",
+  "shrink": 50.0,
+  "w": 0.1
+ },
+ "t1": {
+  "store": "A",
+  "kind": "transition",
+  "shrink": 10.0,
+  "w": 0.05
+ }
+}

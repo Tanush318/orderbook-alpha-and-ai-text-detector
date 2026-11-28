@@ -1,0 +1,17 @@
+{
+ "version": "unc_v1",
+ "gru_file": "B3_gru256_raw.pt",
+ "rnn": "gru",
+ "hidden": 256,
+ "layers": 2,
+ "ema": false,
+ "a": [
+  0.55,
+  0.45
+ ],
+ "s": [
+  0.8532712593803536,
+  0.8648148135074093
+ ],
+ "note": "final = clip((1-a)*v13 + a*s*gru, -2, 2) per target; a chosen on validation 100-299; s = std(v13)/std(gru) there"
+}

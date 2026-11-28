@@ -1,0 +1,43 @@
+8.8s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.8s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.8s 3 0.00s - to python to disable frozen modules.
+8.8s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.6s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.6s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.6s 7 0.00s - to python to disable frozen modules.
+9.6s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+59.1s 9 stand-in: 6,000,000 rows, 5,970,300 predictions to make, built in 47s
+68.9s 10 pip exit code: 0 | pyarrow version in use: 23.0.1
+68.9s 11 Writing features.py
+68.9s 12 Writing mlp.py
+69.0s 13 Writing model.py
+69.2s 14 models: /kaggle/input/datasets/kaggle-user/iml-final-v8/model_t0.txt /kaggle/input/datasets/kaggle-user/iml-final-v8/model_t1.txt | info: /kaggle/input/datasets/kaggle-user/iml-final-v8/model_info.json | mlp: /kaggle/input/datasets/kaggle-user/iml-final-v8/mlp.npz
+69.2s 15 test features: standin_full_test.parquet
+69.2s 16 sample submission: standin_sample_submission.csv
+77.7s 17 LightGBM: t0 = average of 1 model(s), trees [495], features [600] | t1 = average of 1 model(s), trees [467], features [640] | 962 trees in total | MLP + LINEAR: weights trees/MLP/linear t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+78.1s 18 governor: limit 40 min | fallback: LightGBM: t0 = average of 1 model(s), trees [250], features [640] | t1 = average of 1 model(s), trees [350], features [640] | 600 trees in total | MLP: 600 features, blend weight of LightGBM [0.7, 0.8] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg') | feature code: compiled (numba)
+78.4s 19 sequences in the test file: 300
+160.9s 20 GOVERNOR: projected 41.2 min > 40 min -> the remaining 290 sequences use the fallback model
+241.3s 21 25/300 row groups, 163s elapsed, ~1954s projected total
+374.8s 22 50/300 row groups, 296s elapsed, ~1778s projected total
+507.6s 23 75/300 row groups, 429s elapsed, ~1717s projected total
+639.7s 24 100/300 row groups, 561s elapsed, ~1684s projected total
+772.7s 25 125/300 row groups, 694s elapsed, ~1666s projected total
+906.4s 26 150/300 row groups, 828s elapsed, ~1656s projected total
+1039.4s 27 175/300 row groups, 961s elapsed, ~1647s projected total
+1172.0s 28 200/300 row groups, 1094s elapsed, ~1640s projected total
+1304.1s 29 225/300 row groups, 1226s elapsed, ~1634s projected total
+1436.9s 30 250/300 row groups, 1358s elapsed, ~1630s projected total
+1570.3s 31 275/300 row groups, 1492s elapsed, ~1628s projected total
+1706.5s 32 300/300 row groups, 1628s elapsed, ~1628s projected total
+1706.5s 33 done in 1628s, 5,970,300 predictions | governor switched: yes, after 10 of 300 sequences
+1745.9s 34 (5970300, 3)
+1745.9s 35 REHEARSAL TOTAL: 28.1 min from the start of the model code to submission.csv written (5,970,300 rows) | the 25 Nov window is 60 min
+1751.2s 36 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1751.2s 37 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1751.4s 38 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1751.4s 39 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1752.4s 40 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1752.5s 41 [NbConvertApp] Writing 83431 bytes to __notebook__.ipynb
+1756.2s 42 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1757.0s 43 [NbConvertApp] Writing 550586 bytes to __results__.html

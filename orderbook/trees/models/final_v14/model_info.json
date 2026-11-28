@@ -1,0 +1,108 @@
+{
+ "version": "final_v14",
+ "description": "v13 with learning rate 0.02 main trees, 3000 per target (train + validation, notebooks 36_train_v14_t0/t1; everything else = v13). Laptop check 23 Nov (train-only twins, same rows): locked +0.0016 [+0.0000, +0.0037] over v13's trees, 5-fold CV over validation 100-749 +0.0016 [+0.0005, +0.0032]; tree count 3000 chosen on 100-299 and by every CV fold. Batched per sequence on 4 CPU threads. Fallback / emergency tiers keep v11's trees.",
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "governor": {
+  "limit_min": 45,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.8
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 250
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1_v11.txt",
+      "trees": 350
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  "hard_min": 50,
+  "decide_after": 20,
+  "emergency": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.75
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 150
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1_v11.txt",
+      "trees": 200
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  }
+ },
+ "linear": {
+  "file": "linear.npz",
+  "weights": [
+   [
+    0.65,
+    0.25,
+    0.1
+   ],
+   [
+    0.8,
+    0.2,
+    0.0
+   ]
+  ]
+ },
+ "memory": {
+  "file": "memory.npz",
+  "kind": "transition",
+  "shrink": [
+   50.0,
+   10.0
+  ],
+  "w": [
+   0.1,
+   0.05
+  ]
+ },
+ "batch_threads": 4
+}

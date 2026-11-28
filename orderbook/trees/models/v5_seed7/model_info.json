@@ -1,0 +1,48 @@
+{
+ "version": "v5s7_700f",
+ "seed": 7,
+ "val_wp": 0.42354535411217464,
+ "val_t0": 0.4251395094182117,
+ "val_t1": 0.4219511988061375,
+ "locked_wp": 0.4397334647107135,
+ "locked_t0": 0.42880674011768233,
+ "locked_t1": 0.4506601893037447,
+ "compared_with": "v4",
+ "locked_base": [
+  0.4383947034969977,
+  0.4285162695900308,
+  0.44827313740396457
+ ],
+ "size_mb": 6.87425,
+ "trees": [
+  449,
+  486
+ ],
+ "n_train_seq": 5190,
+ "train_stride": 20,
+ "params": {
+  "objective": "regression",
+  "learning_rate": 0.07,
+  "num_leaves": 63,
+  "min_data_in_leaf": 1000,
+  "feature_fraction": 0.5,
+  "bagging_fraction": 0.7,
+  "bagging_freq": 1,
+  "lambda_l2": 10.0,
+  "metric": "None",
+  "verbose": -1,
+  "seed": 7,
+  "num_threads": 4
+ },
+ "n_features": 700,
+ "add_groups": [
+  "lag",
+  "range"
+ ],
+ "n_rank_seq": 800,
+ "use_mlp": false,
+ "blend_w_lgb": [
+  1.0,
+  1.0
+ ]
+}

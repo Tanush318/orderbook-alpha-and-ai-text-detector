@@ -1,0 +1,63 @@
+mode: validate | model: microsoft/deberta-v3-small | device: cuda Tesla T4
+config: {'max_len': 512, 'bs': 16, 'lr': 3e-05, 'epochs': 2, 'warmup': 0.06, 'weight_decay': 0.01, 'evals_per_epoch': 4, 'aug_share': 0.5, 'seed': 42, 'max_minutes': 300}
+train 68,280 texts (13,656 human) | early-stop 7,865 | validation 38,507
+cleaned in 19s
+parameters: 141,895,681 (limit 200,000,000 for ALL models together)
+tokens per text (2,000 training texts): median 244 | 95% 467 | share longer than 512: 0.007
+{'step': 1067, 'epoch': 0.25, 'loss': 0.4090388865495317, 'es_grade': 0.9449, 'es_auroc': 0.9839, 'minutes': 7.9}
+{'step': 2134, 'epoch': 0.5, 'loss': 0.18781108867959448, 'es_grade': 0.9774, 'es_auroc': 0.9935, 'minutes': 15.8}
+{'step': 3201, 'epoch': 0.75, 'loss': 0.15573187564838611, 'es_grade': 0.9743, 'es_auroc': 0.9939, 'minutes': 23.5}
+{'step': 4268, 'epoch': 1.0, 'loss': 0.11216720357991584, 'es_grade': 0.9789, 'es_auroc': 0.9954, 'minutes': 31.3}
+{'step': 5335, 'epoch': 1.25, 'loss': 0.06196159909259964, 'es_grade': 0.9819, 'es_auroc': 0.9965, 'minutes': 39.2}
+{'step': 6402, 'epoch': 1.5, 'loss': 0.07117003230424879, 'es_grade': 0.9805, 'es_auroc': 0.9962, 'minutes': 47.0}
+{'step': 7469, 'epoch': 1.75, 'loss': 0.049360287701988255, 'es_grade': 0.9819, 'es_auroc': 0.9967, 'minutes': 54.9}
+{'step': 8536, 'epoch': 2.0, 'loss': 0.04588833571323164, 'es_grade': 0.9808, 'es_auroc': 0.9969, 'minutes': 62.6}
+best early-stopping grade 0.9819 at step 5335 of 8536
+validation scored in 351s
+{'name': 'deberta', 'tpr@5%fpr': 0.9237, 'auroc': 0.9826, 'n': 38507}
+set  n_machine    tpr  n_human    fpr
+  A      21126 0.9334     3521 0.0463
+  B      11880 0.9065     1980 0.0510
+           slice  n_machine    tpr  n_human    fpr
+            seen      14522 0.9811     2742 0.0467
+     unseen_both       1940 0.9603        0    NaN
+   unseen_domain      14614 0.8526     2759 0.0493
+unseen_generator       1930 0.9933        0    NaN
+                attack  n_machine    tpr  n_human    fpr
+  alternative_spelling       1046 0.9168      180 0.0444
+      article_deletion       1063 0.9257      180 0.0500
+             homoglyph       1087 0.9347      180 0.0389
+     insert_paragraphs       1104 0.9411      180 0.0389
+                  none      21126 0.9334     3521 0.0463
+                number       1063 0.9276      180 0.0389
+            paraphrase       1108 0.7789      180 0.1667
+perplexity_misspelling       1079 0.9268      180 0.0389
+               synonym       1045 0.8325      180 0.0222
+           upper_lower       1075 0.9247      180 0.0444
+            whitespace       1090 0.9367      180 0.0389
+      zero_width_space       1120 0.9259      180 0.0389
+   domain  n_machine    tpr  n_human    fpr
+abstracts       2160 0.9759      360 0.0500
+    books       2442 0.9885      407 0.0491
+     news      16554 0.8652     2759 0.0493
+   poetry       2466 0.9842      411 0.0487
+  recipes       2742 0.9912      457 0.0481
+   reddit       2724 0.9721      454 0.0485
+  reviews       1548 0.9813      258 0.0465
+     wiki       2370 0.9831      395 0.0354
+       model  n_machine    tpr  n_human   fpr
+     chatgpt       1911 0.9937        0   NaN
+      cohere       1943 0.7406        0   NaN
+ cohere-chat       1970 0.7701        0   NaN
+        gpt2       3867 0.9160        0   NaN
+        gpt3       1849 0.8378        0   NaN
+        gpt4       1931 0.9746        0   NaN
+       human          0    NaN     5501 0.048
+  llama-chat       3838 0.9880        0   NaN
+     mistral       3872 0.8840        0   NaN
+mistral-chat       3870 0.9767        0   NaN
+         mpt       3981 0.9651        0   NaN
+    mpt-chat       3974 0.9618        0   NaN
+inference incl. cleaning: 0.960s per 100 texts on cuda -> 2.3 min for all 14,552 test ids
+saved fp16 model: 292.1 MB (limit 800 MB for all models together)
+total notebook time 70.5 min

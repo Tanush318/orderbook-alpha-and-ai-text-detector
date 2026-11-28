@@ -1,0 +1,28 @@
+{
+ "version": "v2_dev_trend",
+ "val_wp": 0.4157728325357898,
+ "val_t0": 0.40754095365827736,
+ "val_t1": 0.4240047114133022,
+ "size_mb": 6.503301,
+ "trees": [
+  369,
+  510
+ ],
+ "n_train_seq": 2400,
+ "train_stride": 20,
+ "params": {
+  "objective": "regression",
+  "learning_rate": 0.07,
+  "num_leaves": 63,
+  "min_data_in_leaf": 1000,
+  "feature_fraction": 0.5,
+  "bagging_fraction": 0.7,
+  "bagging_freq": 1,
+  "lambda_l2": 10.0,
+  "metric": "None",
+  "verbose": -1,
+  "seed": 42,
+  "num_threads": 4
+ },
+ "n_features": 1012
+}

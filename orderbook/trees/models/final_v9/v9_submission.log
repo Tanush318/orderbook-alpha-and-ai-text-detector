@@ -1,0 +1,11 @@
+(Kaggle log of v9_submission, 17 Nov; public LB 0.43990; runtime 10 min 14 s; debugger/nbconvert warnings left out)
+16.5s	models: iml-final-v9 (model_t0.txt, model_t1.txt, model_info.json, mlp.npz)
+23.7s	LightGBM: t0 trees [495] features [600] | t1 trees [467] features [640] | 962 trees | MLP + LINEAR: t0 [0.65, 0.25, 0.1], t1 [0.8, 0.2, 0.0] | 795 features | compiled (numba)
+23.7s	governor: limit 40 min | fallback t0 250 trees, t1 350 trees, MLP blend [0.7, 0.8]
+24.0s	sequences in the test file: 75
+26.8s	warm-up done in 2.8s (not counted in the governor's timing)
+215.7s	  25/75 row groups, 189s elapsed, ~567s projected total
+405.5s	  50/75 row groups, 379s elapsed, ~568s projected total
+593.7s	  75/75 row groups, 567s elapsed, ~567s projected total
+593.7s	done in 567s, 1,492,575 predictions | governor switched: no
+603.4s	(1492575, 3)

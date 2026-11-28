@@ -1,0 +1,108 @@
+{
+ "version": "final_v12",
+ "description": "v11 + new main trees: learning rate 0.05, min 500 rows per leaf, bagging 0.8, all the trees early stopping wanted (t0 1062, t1 868; train + validation, notebooks 33_train_v12_t0/t1). Locked check 22 Nov (train-only): +0.0016 [-0.0002, +0.0032] in the v10 blend. Prediction batched per sequence on 4 CPU threads (same numbers as row by row, 3.5x faster). Fallback / emergency tiers keep v11's trees (model_t0_fallback.txt, model_t1_v11.txt).",
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "governor": {
+  "limit_min": 45,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.8
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 250
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1_v11.txt",
+      "trees": 350
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  },
+  "hard_min": 50,
+  "decide_after": 20,
+  "emergency": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.75
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 150
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1_v11.txt",
+      "trees": 200
+     }
+    ]
+   },
+   "memory": {
+    "file": "memory.npz",
+    "kind": "transition",
+    "shrink": [
+     50.0,
+     10.0
+    ],
+    "w": [
+     0.1,
+     0.05
+    ]
+   }
+  }
+ },
+ "linear": {
+  "file": "linear.npz",
+  "weights": [
+   [
+    0.65,
+    0.25,
+    0.1
+   ],
+   [
+    0.8,
+    0.2,
+    0.0
+   ]
+  ]
+ },
+ "memory": {
+  "file": "memory.npz",
+  "kind": "transition",
+  "shrink": [
+   50.0,
+   10.0
+  ],
+  "w": [
+   0.1,
+   0.05
+  ]
+ },
+ "batch_threads": 4
+}

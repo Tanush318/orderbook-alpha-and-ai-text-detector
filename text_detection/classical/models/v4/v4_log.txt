@@ -1,0 +1,23 @@
+P keeps 35 of 47 features; dropped groups: ['length', 'sentences', 'case', 'repetition']
+test file /kaggle/input/competitions/robust-detection-of-machine-generated-text-Constrained/test_public.csv: 4,367 texts | train 725,550 | features + cleaning 647s | look-alike chars 33
+DeBERTa test scores: /kaggle/input/notebooks/kaggle-user/v2-deb-train/test_scores_03.csv
+   name  tpr@5%fpr  auroc      n  paraphrase_tpr  insert_par_fpr(h)
+A_plain     0.8972 0.9804 192535          0.4685             0.4389
+   A_tf     0.9215 0.9852 192535          0.5364             0.3111
+P_plain     0.9370 0.9803 192535          0.4632             0.7278
+   P_tf     0.9482 0.9860 192535          0.5796             0.5056
+trees: {'A': 375, 'P': 353} | reminder: validation shares the training data's quirks; the public LB decides
+final A: 413 trees
+final P: 389 trees
+Spearman A_tf vs v3 submission_A.csv: 1.0
+rank agreement between candidates on test:
+             A_tf  A_plain   P_tf  A_tf_deb15
+A_tf        1.000    0.986  0.930       0.996
+A_plain     0.986    1.000  0.901       0.973
+P_tf        0.930    0.901  1.000       0.932
+A_tf_deb15  0.996    0.973  0.932       1.000
+submission_A_tf.csv: 4,367 rows
+submission_A_plain.csv: 4,367 rows
+submission_P_tf.csv: 4,367 rows
+submission_A_tf_deb15.csv: 4,367 rows
+submission.csv = A_tf | saved models 31.9 MB, 672,983 parameters (+ DeBERTa 141.9M if used) | total 45.5 min

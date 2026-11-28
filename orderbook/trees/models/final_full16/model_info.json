@@ -1,0 +1,33 @@
+{
+ "version": "final_full16",
+ "description": "as final_full (v6), but trees trained with every 16th row (+25% rows) and the MLP retrained on train + validation (10 passes). Same features, tree counts, weights and governor.",
+ "use_mlp": true,
+ "blend_w_lgb": [
+  0.8,
+  0.8
+ ],
+ "governor": {
+  "limit_min": 40,
+  "fallback": {
+   "use_mlp": true,
+   "blend_w_lgb": [
+    0.7,
+    0.8
+   ],
+   "ensemble": {
+    "t0": [
+     {
+      "file": "model_t0_fallback.txt",
+      "trees": 250
+     }
+    ],
+    "t1": [
+     {
+      "file": "model_t1.txt",
+      "trees": 350
+     }
+    ]
+   }
+  }
+ }
+}

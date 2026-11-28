@@ -1,0 +1,106 @@
+12.3s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+12.3s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+12.3s 3 0.00s - to python to disable frozen modules.
+12.3s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+13.3s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+13.3s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+13.3s 7 0.00s - to python to disable frozen modules.
+13.3s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+23.2s 9 lightgbm 4.6.0 | CPUs: 4
+23.9s 10 /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-mlp-tuned/mlp.npz
+23.9s 11 model folder: /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3
+23.9s 12 model folder: /kaggle/input/datasets/kaggle-user/iml-v4-models
+23.9s 13 Writing metric.py
+23.9s 14 Writing features.py
+23.9s 15 Writing data.py
+24.0s 16 Writing mlp.py
+24.0s 17 Writing model.py
+24.0s 18 Writing postproc.py
+24.6s 19 v3                           t0: 600 features, 495 trees | t1: 600 features, 454 trees
+24.7s 20 iml-v4-models                t0: 640 features, 522 trees | t1: 640 features, 467 trees
+24.7s 21 MLP: 600 features
+24.8s 22 795 features in total, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg')
+115.0s 23 50 sequences predicted, 90s
+203.4s 24 100 sequences predicted, 178s
+292.1s 25 150 sequences predicted, 267s
+381.6s 26 200 sequences predicted, 357s
+470.1s 27 250 sequences predicted, 445s
+558.6s 28 300 sequences predicted, 534s
+649.8s 29 350 sequences predicted, 625s
+739.0s 30 400 sequences predicted, 714s
+827.3s 31 450 sequences predicted, 802s
+917.5s 32 500 sequences predicted, 892s
+1009.8s 33 550 sequences predicted, 985s
+1098.3s 34 600 sequences predicted, 1073s
+1186.4s 35 650 sequences predicted, 1161s
+1278.5s 36 700 sequences predicted, 1254s
+1368.1s 37 750 sequences predicted, 1343s
+1370.7s 38 model  t0_choose  t0_judge  t1_choose  t1_judge
+1370.7s 39 v3     0.4447    0.4277     0.4227    0.4308
+1370.7s 40 iml-v4-models     0.4444    0.4282     0.4305    0.4385
+1370.7s 41 mlp     0.3924    0.3976     0.3929    0.3834
+1370.7s 42 average of all (info)     0.4485    0.4321     0.4301    0.4385
+1370.7s 43 
+1370.7s 44 chosen on sequences 0-99 ->  t0: v3 | t1: iml-v4-models
+1371.6s 45 t0      t1
+1371.6s 46 weight of LightGBM
+1371.6s 47 0.50                0.4378  0.4323
+1371.6s 48 0.55                0.4402  0.4339
+1371.6s 49 0.60                0.4422  0.4351
+1371.6s 50 0.65                0.4437  0.4359
+1371.6s 51 0.70                0.4449  0.4362
+1371.6s 52 0.75                0.4457  0.4361
+1371.6s 53 0.80                0.4462  0.4357
+1371.6s 54 0.85                0.4463  0.4349
+1371.6s 55 0.90                0.4461  0.4337
+1371.6s 56 0.95                0.4455  0.4323
+1371.6s 57 1.00                0.4447  0.4305
+1371.6s 58 
+1371.6s 59 chosen weights of LightGBM ->  t0: 0.85 | t1: 0.7
+1372.6s 60 v3 on 100-299: WP 0.4292 (t0 0.4277, t1 0.4308)
+1372.6s 61 JUDGE 100-299: picked vs v3        WP 0.4331 (t0 0.4277, t1 0.4385) | gain: score +0.0039 [+0.0010, +0.0069] | t0 +0.0000 [+0.0000, +0.0000] | t1 +0.0077 [+0.0020, +0.0139]
+1372.8s 62 JUDGE 100-299: blend vs v3         WP 0.4354 (t0 0.4322, t1 0.4387) | gain: score +0.0062 [+0.0030, +0.0092] | t0 +0.0045 [+0.0027, +0.0063] | t1 +0.0079 [+0.0023, +0.0136]
+1372.8s 63 JUDGE 100-299: blend vs picked     WP 0.4354 (t0 0.4322, t1 0.4387) | gain: score +0.0023 [+0.0000, +0.0046] | t0 +0.0045 [+0.0027, +0.0063] | t1 +0.0001 [-0.0036, +0.0039]
+1372.8s 64 
+1372.8s 65 MLP switched ON (its gain on 100-299: +0.0023 [+0.0000, +0.0046])
+1372.8s 66 
+1372.8s 67 v3 on the locked sequences: WP 0.4367 (t0 0.4301, t1 0.4433)
+1373.0s 68 JUDGE 100-299: FINAL vs v3         WP 0.4354 (t0 0.4322, t1 0.4387) | gain: score +0.0062 [+0.0030, +0.0092] | t0 +0.0045 [+0.0027, +0.0063] | t1 +0.0079 [+0.0023, +0.0136]
+1373.0s 69 LOCKED 300-749: FINAL vs v3        WP 0.4429 (t0 0.4337, t1 0.4520) | gain: score +0.0061 [+0.0032, +0.0091] | t0 +0.0035 [+0.0022, +0.0049] | t1 +0.0087 [+0.0042, +0.0138]
+1373.0s 70 
+1373.0s 71 locked gain is REAL (range above 0)
+1373.1s 72 {
+1373.1s 73 "version": "blend_v3_iml-v4-models_mlp",
+1373.1s 74 "t0_from": "v3",
+1373.1s 75 "t1_from": "iml-v4-models",
+1373.1s 76 "use_mlp": true,
+1373.1s 77 "blend_w_lgb": [
+1373.1s 78 0.85,
+1373.1s 79 0.7
+1373.1s 80 ],
+1373.1s 81 "val_wp": 0.4354193028683333,
+1373.1s 82 "val_t0": 0.43216463863722937,
+1373.1s 83 "val_t1": 0.4386739670994372,
+1373.1s 84 "locked_wp": 0.4428518628206695,
+1373.1s 85 "locked_t0": 0.43369083854593427,
+1373.1s 86 "locked_t1": 0.45201288709540477,
+1373.1s 87 "locked_gain_vs_v3": [
+1373.1s 88 0.006139083275120305,
+1373.1s 89 0.0032473818210085994,
+1373.1s 90 0.009073418625906613
+1373.1s 91 ],
+1373.1s 92 "size_mb": 7.891926
+1373.1s 93 }
+1373.6s 94 LightGBM: t0 model 600 features, t1 model 640 features, trees [495, 467] | MLP: 600 features, blend weight of LightGBM [0.85, 0.7] | 795 features computed per row, groups ('raw', 'ema', 'step', 'dev', 'trend', 'fast', 'agg')
+1391.9s 95 row-by-row vs batch max diff: 3.58e-07  ->  OK
+1391.9s 96 FINAL model: 456 us/row | 45.6 ms per 100 rows | projected 45.6 min for 300 sequences | 7.9 MB
+1398.7s 97 without the MLP: 348 us/row -> projected 34.8 min
+1398.7s 98 NOTE: above our 42-minute line -> use fewer trees (trees_used in model_info.json) or drop the MLP
+1403.0s 99 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+1403.0s 100 cells[i][c] = re.sub('\\\\\|', '|', cell)
+1403.4s 101 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+1403.4s 102 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+1404.4s 103 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+1404.5s 104 [NbConvertApp] Writing 91379 bytes to __notebook__.ipynb
+1407.8s 105 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+1408.7s 106 [NbConvertApp] Writing 563527 bytes to __results__.html

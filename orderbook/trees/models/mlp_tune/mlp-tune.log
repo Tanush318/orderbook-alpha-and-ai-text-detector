@@ -1,0 +1,212 @@
+7.4s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+7.4s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+7.4s 3 0.00s - to python to disable frozen modules.
+7.4s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+8.0s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+8.0s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+8.0s 7 0.00s - to python to disable frozen modules.
+8.0s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+15.1s 9 lightgbm 4.6.0 | CPUs: 4
+15.1s 10 scikit-learn 1.6.1
+15.3s 11 /kaggle/input/competitions/iml-project-tabular/train.parquet /kaggle/input/competitions/iml-project-tabular/validation.parquet /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3/model_t0.txt /kaggle/input/datasets/kaggle-user/iml-tabular-models-mlpafterv3/model_t1.txt
+15.4s 12 Writing metric.py
+15.4s 13 Writing features.py
+15.4s 14 Writing data.py
+15.4s 15 Writing mlp.py
+15.4s 16 Writing model.py
+15.4s 17 Writing postproc.py
+15.8s 18 features: 600 | slow ones: 254
+50.9s 19 100 sequences loaded
+84.6s 20 200 sequences loaded
+117.7s 21 300 sequences loaded
+151.1s 22 400 sequences loaded
+184.8s 23 500 sequences loaded
+217.8s 24 600 sequences loaded
+251.6s 25 700 sequences loaded
+285.0s 26 800 sequences loaded
+318.6s 27 900 sequences loaded
+352.3s 28 1000 sequences loaded
+386.9s 29 1100 sequences loaded
+420.9s 30 1200 sequences loaded
+457.7s 31 1300 sequences loaded
+492.8s 32 1400 sequences loaded
+528.7s 33 1500 sequences loaded
+564.5s 34 1600 sequences loaded
+600.3s 35 1700 sequences loaded
+636.3s 36 1800 sequences loaded
+672.5s 37 1900 sequences loaded
+707.4s 38 2000 sequences loaded
+742.0s 39 2100 sequences loaded
+775.7s 40 2200 sequences loaded
+809.9s 41 2300 sequences loaded
+843.8s 42 2400 sequences loaded
+877.9s 43 2500 sequences loaded
+911.6s 44 2600 sequences loaded
+945.5s 45 2700 sequences loaded
+981.0s 46 2800 sequences loaded
+1015.8s 47 2900 sequences loaded
+1049.9s 48 3000 sequences loaded
+1089.8s 49 3100 sequences loaded
+1125.8s 50 3200 sequences loaded
+1162.7s 51 3300 sequences loaded
+1198.9s 52 3400 sequences loaded
+1234.8s 53 3500 sequences loaded
+1273.1s 54 3600 sequences loaded
+1308.7s 55 3700 sequences loaded
+1343.1s 56 3800 sequences loaded
+1380.8s 57 3900 sequences loaded
+1420.6s 58 4000 sequences loaded
+1460.0s 59 4100 sequences loaded
+1496.8s 60 4200 sequences loaded
+1531.8s 61 4300 sequences loaded
+1570.0s 62 4400 sequences loaded
+1609.8s 63 4500 sequences loaded
+1649.6s 64 4600 sequences loaded
+1689.6s 65 4700 sequences loaded
+1726.4s 66 4800 sequences loaded
+1764.0s 67 4900 sequences loaded
+1802.3s 68 5000 sequences loaded
+1839.9s 69 5100 sequences loaded
+1874.6s 70 train: (5164050, 600) 12.4 GB 1857s
+2012.6s 71 ES: (248700, 600) | REP: (497400, 600) 1995s total
+2040.6s 72 LightGBM v3 alone on REP: WP 0.4285 (t0 0.4265, t1 0.4306) | 2024s total
+2040.8s 73 === 0: first try (reference) ===
+2062.5s 74 pass  1: unseen 0.3873 | train 0.4487 | gap +0.0614
+2083.7s 75 pass  2: unseen 0.3698 | train 0.4770 | gap +0.1073
+2104.8s 76 pass  3: unseen 0.3640 | train 0.5021 | gap +0.1381
+2125.7s 77 pass  4: unseen 0.3630 | train 0.5178 | gap +0.1548
+2129.7s 78 setting  passes  best_pass  unseen  train    gap  rep_alone    w_lgb  es_blend  rep_blend   gain              range real  minutes
+2129.7s 79 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795 0.85/0.7    0.4363      0.431 0.0025 [+0.0001, +0.0051]  YES      1.5
+2129.7s 80 
+2129.7s 81 === 1: alpha 10 ===
+2151.6s 82 pass  1: unseen 0.3801 | train 0.4208 | gap +0.0407
+2173.1s 83 pass  2: unseen 0.3855 | train 0.4314 | gap +0.0460
+2194.8s 84 pass  3: unseen 0.3795 | train 0.4361 | gap +0.0566
+2224.0s 85 pass  4: unseen 0.3708 | train 0.4384 | gap +0.0676
+2258.3s 86 pass  5: unseen 0.3895 | train 0.4526 | gap +0.0631
+2298.1s 87 pass  6: unseen 0.3886 | train 0.4572 | gap +0.0685
+2335.9s 88 pass  7: unseen 0.3924 | train 0.4663 | gap +0.0739
+2374.6s 89 pass  8: unseen 0.3857 | train 0.4714 | gap +0.0856
+2418.1s 90 pass  9: unseen 0.3845 | train 0.4783 | gap +0.0938
+2476.0s 91 pass 10: unseen 0.3926 | train 0.4837 | gap +0.0911
+2580.0s 92 pass 11: unseen 0.3886 | train 0.4875 | gap +0.0990
+2725.7s 93 pass 12: unseen 0.3847 | train 0.4876 | gap +0.1029
+2927.5s 94 pass 13: unseen 0.3889 | train 0.4946 | gap +0.1057
+2949.9s 95 setting  passes  best_pass  unseen  train    gap  rep_alone    w_lgb  es_blend  rep_blend   gain              range real  minutes
+2949.9s 96 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795 0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+2949.9s 97 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899 0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+2949.9s 98 
+2949.9s 99 === 2: alpha 100 ===
+2971.4s 100 pass  1: unseen 0.3756 | train 0.3889 | gap +0.0133
+2993.1s 101 pass  2: unseen 0.3725 | train 0.3853 | gap +0.0127
+3073.9s 102 pass  3: unseen 0.3713 | train 0.3877 | gap +0.0164
+3486.0s 103 pass  4: unseen 0.3684 | train 0.3872 | gap +0.0188
+3489.8s 104 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+3489.8s 105 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+3489.8s 106 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+3489.8s 107 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+3489.8s 108 
+3489.8s 109 === 3: alpha 1000 ===
+3511.1s 110 pass  1: unseen 0.2031 | train 0.2183 | gap +0.0152
+3532.1s 111 pass  2: unseen 0.0000 | train 0.0000 | gap +0.0000
+3782.8s 112 pass  3: unseen 0.0000 | train 0.0000 | gap +0.0000
+4332.2s 113 pass  4: unseen 0.0000 | train 0.0000 | gap +0.0000
+4335.8s 114 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+4335.8s 115 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+4335.8s 116 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+4335.8s 117 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+4335.8s 118 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+4335.8s 119 
+4335.8s 120 === 4: small net, alpha 10 ===
+4345.9s 121 pass  1: unseen 0.3837 | train 0.4213 | gap +0.0377
+4355.3s 122 pass  2: unseen 0.3877 | train 0.4289 | gap +0.0412
+4364.8s 123 pass  3: unseen 0.3779 | train 0.4284 | gap +0.0506
+4374.3s 124 pass  4: unseen 0.3877 | train 0.4384 | gap +0.0507
+4383.9s 125 pass  5: unseen 0.3872 | train 0.4427 | gap +0.0555
+4385.5s 126 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+4385.5s 127 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+4385.5s 128 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+4385.5s 129 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+4385.5s 130 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+4385.5s 131 small net, alpha 10       5          2  0.3877 0.4289 0.0412     0.3851  0.9/0.75    0.4348     0.4296 0.0010 [+0.0001, +0.0020]  YES      0.8
+4385.5s 132 
+4385.5s 133 === 5: one small layer, alpha 100 ===
+4393.9s 134 pass  1: unseen 0.3719 | train 0.3968 | gap +0.0248
+4402.1s 135 pass  2: unseen 0.3845 | train 0.3926 | gap +0.0081
+4410.3s 136 pass  3: unseen 0.3772 | train 0.3935 | gap +0.0163
+4449.4s 137 pass  4: unseen 0.3804 | train 0.3973 | gap +0.0168
+4513.8s 138 pass  5: unseen 0.3782 | train 0.3991 | gap +0.0209
+4515.4s 139 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+4515.4s 140 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+4515.4s 141 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+4515.4s 142 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+4515.4s 143 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+4515.4s 144 small net, alpha 10       5          2  0.3877 0.4289 0.0412     0.3851  0.9/0.75    0.4348     0.4296 0.0010 [+0.0001, +0.0020]  YES      0.8
+4515.4s 145 one small layer, alpha 100       5          2  0.3845 0.3926 0.0081     0.3762  0.9/0.75    0.4347     0.4292 0.0006 [-0.0005, +0.0018]    -      2.2
+4515.4s 146 
+4515.4s 147 === 6: alpha 10, small steps ===
+4537.6s 148 pass  1: unseen 0.3784 | train 0.4173 | gap +0.0389
+4559.2s 149 pass  2: unseen 0.3870 | train 0.4385 | gap +0.0515
+4580.9s 150 pass  3: unseen 0.3879 | train 0.4459 | gap +0.0581
+4602.5s 151 pass  4: unseen 0.3939 | train 0.4521 | gap +0.0581
+4623.9s 152 pass  5: unseen 0.3910 | train 0.4577 | gap +0.0666
+4645.5s 153 pass  6: unseen 0.3934 | train 0.4614 | gap +0.0680
+4666.8s 154 pass  7: unseen 0.3870 | train 0.4695 | gap +0.0825
+4670.4s 155 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+4670.4s 156 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+4670.4s 157 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+4670.4s 158 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+4670.4s 159 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+4670.4s 160 small net, alpha 10       5          2  0.3877 0.4289 0.0412     0.3851  0.9/0.75    0.4348     0.4296 0.0010 [+0.0001, +0.0020]  YES      0.8
+4670.4s 161 one small layer, alpha 100       5          2  0.3845 0.3926 0.0081     0.3762  0.9/0.75    0.4347     0.4292 0.0006 [-0.0005, +0.0018]    -      2.2
+4670.4s 162 alpha 10, small steps       7          4  0.3939 0.4521 0.0581     0.3957   0.9/0.7    0.4353     0.4307 0.0022 [+0.0007, +0.0035]  YES      2.6
+4670.4s 163 
+4670.4s 164 === 7: alpha 10, noise 0.5 ===
+4702.7s 165 pass  1: unseen 0.3852 | train 0.4211 | gap +0.0359
+4735.1s 166 pass  2: unseen 0.3799 | train 0.4231 | gap +0.0432
+4767.6s 167 pass  3: unseen 0.3887 | train 0.4276 | gap +0.0388
+4804.8s 168 pass  4: unseen 0.3897 | train 0.4306 | gap +0.0409
+4848.2s 169 pass  5: unseen 0.3863 | train 0.4344 | gap +0.0481
+4895.6s 170 pass  6: unseen 0.3939 | train 0.4378 | gap +0.0439
+4946.0s 171 pass  7: unseen 0.3865 | train 0.4396 | gap +0.0531
+4998.6s 172 pass  8: unseen 0.3931 | train 0.4456 | gap +0.0525
+5051.3s 173 pass  9: unseen 0.3921 | train 0.4513 | gap +0.0592
+5062.1s 174 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+5062.1s 175 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+5062.1s 176 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+5062.1s 177 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+5062.1s 178 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+5062.1s 179 small net, alpha 10       5          2  0.3877 0.4289 0.0412     0.3851  0.9/0.75    0.4348     0.4296 0.0010 [+0.0001, +0.0020]  YES      0.8
+5062.1s 180 one small layer, alpha 100       5          2  0.3845 0.3926 0.0081     0.3762  0.9/0.75    0.4347     0.4292 0.0006 [-0.0005, +0.0018]    -      2.2
+5062.1s 181 alpha 10, small steps       7          4  0.3939 0.4521 0.0581     0.3957   0.9/0.7    0.4353     0.4307 0.0022 [+0.0007, +0.0035]  YES      2.6
+5062.1s 182 alpha 10, noise 0.5       9          6  0.3939 0.4378 0.0439     0.3910 0.85/0.75    0.4352     0.4306 0.0021 [+0.0006, +0.0034]  YES      6.5
+5062.1s 183 
+5062.1s 184 === 8: alpha 10, no slow features ===
+5093.2s 185 pass  1: unseen 0.3827 | train 0.4192 | gap +0.0365
+5117.8s 186 pass  2: unseen 0.3924 | train 0.4224 | gap +0.0300
+5144.5s 187 pass  3: unseen 0.3783 | train 0.4283 | gap +0.0500
+5181.6s 188 pass  4: unseen 0.3838 | train 0.4295 | gap +0.0458
+5223.8s 189 pass  5: unseen 0.3913 | train 0.4375 | gap +0.0462
+5226.5s 190 setting  passes  best_pass  unseen  train    gap  rep_alone     w_lgb  es_blend  rep_blend   gain              range real  minutes
+5226.5s 191 first try (reference)       4          1  0.3873 0.4487 0.0614     0.3795  0.85/0.7    0.4363     0.4310 0.0025 [+0.0001, +0.0051]  YES      1.5
+5226.5s 192 alpha 10      13         10  0.3926 0.4837 0.0911     0.3899  0.85/0.7    0.4378     0.4319 0.0033 [+0.0010, +0.0055]  YES     13.7
+5226.5s 193 alpha 100       4          1  0.3756 0.3889 0.0133     0.3742 0.95/0.85    0.4337     0.4291 0.0006 [+0.0001, +0.0011]  YES      9.0
+5226.5s 194 alpha 1000       4          1  0.2031 0.2183 0.0152     0.2017   1.0/1.0    0.4333     0.4285 0.0000 [+0.0000, +0.0000]    -     14.1
+5226.5s 195 small net, alpha 10       5          2  0.3877 0.4289 0.0412     0.3851  0.9/0.75    0.4348     0.4296 0.0010 [+0.0001, +0.0020]  YES      0.8
+5226.5s 196 one small layer, alpha 100       5          2  0.3845 0.3926 0.0081     0.3762  0.9/0.75    0.4347     0.4292 0.0006 [-0.0005, +0.0018]    -      2.2
+5226.5s 197 alpha 10, small steps       7          4  0.3939 0.4521 0.0581     0.3957   0.9/0.7    0.4353     0.4307 0.0022 [+0.0007, +0.0035]  YES      2.6
+5226.5s 198 alpha 10, noise 0.5       9          6  0.3939 0.4378 0.0439     0.3910 0.85/0.75    0.4352     0.4306 0.0021 [+0.0006, +0.0034]  YES      6.5
+5226.5s 199 alpha 10, no slow features       5          2  0.3924 0.4224 0.0300     0.3796 0.85/0.75    0.4353     0.4290 0.0005 [-0.0012, +0.0018]    -      2.7
+5226.5s 200 
+5229.2s 201 === SUMMARY ===
+5229.2s 202 LightGBM v3 alone on REP: WP 0.4285 (t0 0.4265, t1 0.4306)
+5229.2s 203 chosen on ES: 'alpha 10' -> MLP alone 0.3899, blend 0.4319, gain +0.0033 [+0.0010, +0.0055] real=YES
+5229.2s 204 MLP speed: 133 us/row -> adds 13.3 min to the full test | mlp.npz 0.80 MB
+5233.9s 205 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+5233.9s 206 cells[i][c] = re.sub('\\\\\|', '|', cell)
+5234.1s 207 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+5234.1s 208 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+5235.1s 209 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+5235.2s 210 [NbConvertApp] Writing 95886 bytes to __notebook__.ipynb
+5238.0s 211 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+5238.9s 212 [NbConvertApp] Writing 562328 bytes to __results__.html
